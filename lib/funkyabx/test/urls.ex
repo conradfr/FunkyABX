@@ -1,4 +1,6 @@
 defmodule FunkyABX.Urls do
+  require Logger
+
   @parsers ["gearspace_thread", "other_url"]
   @headers ["gearspace_headers", "other_headers"]
   @timeout 300_000
@@ -86,12 +88,9 @@ defmodule FunkyABX.Urls do
         receive_timeout: @timeout,
         connect_options: [timeout: @timeout, transport_opts: [verify: :verify_none]]
       )
-      |> IO.inspect()
       |> Map.get(:body, "")
-      |> IO.inspect()
       |> Floki.parse_document!()
       |> Floki.find("p > a")
-      |> IO.inspect()
       |> Enum.map(fn x ->
         file =
           x
@@ -107,7 +106,9 @@ defmodule FunkyABX.Urls do
         {title, "https://gearspace.com/" <> file}
       end)
     rescue
-      e -> nil
+      e ->
+        Logger.warning("Gearspace thread fetch failed (#{url}): #{Exception.message(e)}")
+        nil
     end
   end
 end

@@ -578,11 +578,16 @@ defmodule FunkyABXWeb.LocalTestFormLive do
   end
 
   defp add_url_maybe(socket, url) when is_binary(url) do
-    parsed_upload_url = Urls.parse_url_tracks(url)
+    case Urls.parse_url_tracks(url) do
+      # invalid url or failed fetch
+      nil ->
+        socket
 
-    socket
-    |> add_track_from_url(parsed_upload_url)
-    |> push_event("revalidate", %{})
+      parsed_upload_url ->
+        socket
+        |> add_track_from_url(parsed_upload_url)
+        |> push_event("revalidate", %{})
+    end
   end
 
   defp add_url_maybe(socket, _url), do: socket

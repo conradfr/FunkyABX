@@ -117,14 +117,17 @@ defmodule FunkyABX.Tracks do
   def url_to_title(_url, initial_value) when is_binary(initial_value) and initial_value != "",
     do: initial_value
 
-  def url_to_title(url, _initial_value) do
+  def url_to_title(url, _initial_value) when is_binary(url) do
     url
     |> URI.parse()
     |> Map.get(:path)
+    |> Kernel.||("")
     |> URI.decode()
     |> Path.basename()
     |> filename_to_title()
   end
+
+  def url_to_title(_url, _initial_value), do: ""
 
   def filename_to_title(filename, initial_value \\ nil)
 
