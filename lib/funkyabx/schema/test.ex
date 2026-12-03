@@ -63,6 +63,7 @@ defmodule FunkyABX.Test do
     field(:view_count, :integer, default: 0)
     field(:last_viewed_at, :naive_datetime)
     field(:archived, :boolean, default: false)
+    field(:restore_requested_at, :naive_datetime)
     has_many(:tracks, Track, on_replace: :delete_if_exists, preload_order: [asc: :position])
     has_many(:invitations, Invitation, on_replace: :delete_if_exists)
     has_many(:rank_details, RankDetails)
@@ -253,7 +254,7 @@ defmodule FunkyABX.Test do
 
   def changeset_archived(test, attrs \\ %{}) do
     test
-    |> cast(attrs, [:archived, :last_viewed_at])
+    |> cast(attrs, [:archived, :last_viewed_at, :restore_requested_at])
   end
 
   def changeset_tracks(test) do

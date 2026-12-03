@@ -82,9 +82,11 @@ defmodule FunkyABX.Tests.Abx do
     picked =
       tracks
       |> Enum.random()
+      # reset fake_id so the hash differs from the original track's
       |> Map.put(:fake_id, nil)
-      |> Map.put(:to_guess, true)
       |> Tracks.prep_track()
+      # not a Track field, added after prep_track/1 to keep the struct type valid
+      |> Map.put(:to_guess, true)
       |> Map.put(:title, "X")
 
     tracks ++ [picked]

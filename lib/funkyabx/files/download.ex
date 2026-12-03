@@ -42,15 +42,10 @@ defmodule FunkyABX.Download do
   end
 
   defp local_path(url) when is_binary(url) do
-    with %URI{} = url_parsed <- URI.parse(url) do
-      url_parsed
-      |> Map.get(:path, url)
-      |> local_path_compose()
-    else
-      _ ->
-        url
-        |> local_path_compose()
-    end
+    url
+    |> URI.parse()
+    |> Map.get(:path, url)
+    |> local_path_compose()
   end
 
   defp local_path_compose(path) do
@@ -60,12 +55,9 @@ defmodule FunkyABX.Download do
   end
 
   def clean_url(url) do
-    with %URI{} = url_parsed <- URI.parse(url) do
-      url_parsed
-      |> Map.get(:path, url)
-    else
-      _ -> url
-    end
+    url
+    |> URI.parse()
+    |> Map.get(:path, url)
   end
 
   def filter(url) do

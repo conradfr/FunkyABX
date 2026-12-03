@@ -96,7 +96,6 @@ config :funkyabx, FunkyABXWeb.Gettext,
   locales: ~w(en fr es ja)
 
 config :ex_cldr,
-  locales: ["en", "fr", "es", "ja"],
   default_locale: "en",
   default_backend: FunkyABX.Cldr
 
@@ -111,8 +110,12 @@ config :mime, :types, %{
 
 config :funkyabx, Oban,
   repo: FunkyABX.Repo,
-  plugins: [Oban.Plugins.Pruner],
-  queues: [default: 2, closing: 2, user_delete: 1]
+  queues: [
+    default: 2,
+    closing: 1,
+    user_delete: 1,
+    test_archiver: 1
+  ]
 
 # Import environment specific config. This must remain at the bottom
 # of this file so it overrides the configuration defined above.

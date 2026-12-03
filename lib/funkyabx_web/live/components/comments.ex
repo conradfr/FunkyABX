@@ -2,6 +2,7 @@ defmodule CommentsComponent do
   use FunkyABXWeb, :live_component
   alias FunkyABX.Repo
   use PhoenixHTMLHelpers
+  require Logger
 
   alias FunkyABX.{Test, Comment}
   alias FunkyABX.Accounts.User
@@ -192,11 +193,15 @@ defmodule CommentsComponent do
     insert =
       case is_edit do
         false ->
+          Logger.info("Comment posted (#{test.slug})")
+
           socket.assigns.comment
           |> Comment.changeset(comment_params)
           |> Repo.insert()
 
         true ->
+          Logger.info("Comment updated (#{test.slug})")
+
           socket.assigns.comment
           |> Comment.changeset(comment_params)
           |> Repo.update()
@@ -270,6 +275,8 @@ defmodule CommentsComponent do
         self(),
         {:put_flash, [:success, dgettext("comments", "Your comment has been deleted.")]}
       )
+
+      Logger.info("Comment deleted")
 
       {:noreply, assign(socket, :comments, Comments.get_comments(socket.assigns.test))}
     else

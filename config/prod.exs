@@ -18,3 +18,13 @@ config :logger, level: :info
 
 # Runtime production configuration, including reading
 # of environment variables, is done on config/runtime.exs.
+
+config :funkyabx, Oban,
+  plugins: [
+    {Oban.Plugins.Pruner, max_age: 300},
+    {Oban.Plugins.Cron,
+     crontab: [
+       {"*/15 * * * *", FunkyABX.TestRestoreWorker},
+       {"0 5 * * *", FunkyABX.TestCronArchiverWorker}
+     ]}
+  ]

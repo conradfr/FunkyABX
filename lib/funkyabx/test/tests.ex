@@ -50,6 +50,7 @@ defmodule FunkyABX.Tests do
         where:
           t.type == ^type and
             t.public == true and is_nil(t.deleted_at) and
+            t.archived == false and
             t.inserted_at < ago(@min_test_created_minutes, "minute"),
         order_by: [desc: t.inserted_at],
         limit: ^how_many,
@@ -72,6 +73,7 @@ defmodule FunkyABX.Tests do
         where:
           t.type == ^type and
             t.public == true and is_nil(t.deleted_at) and
+            t.archived == false and
             t.inserted_at < ago(@min_test_created_minutes, "minute"),
         select: count()
 
@@ -345,6 +347,28 @@ defmodule FunkyABX.Tests do
     |> Repo.update()
   end
 
+  # ---------- RESTORE (from glacier) ----------
+
+  def request_restore(%Test{archived: true, restore_requested_at: nil} = test) do
+    params = %{
+      restore_requested_at: NaiveDateTime.utc_now() |> NaiveDateTime.truncate(:second)
+    }
+
+    with {:ok, test} <-
+           test
+           |> Test.changeset_archived(params)
+           |> Repo.update() do
+      # start a run now instead of waiting for the next cron tick
+      FunkyABX.TestRestoreWorker.new(%{})
+      |> Oban.insert()
+
+      {:ok, test}
+    end
+  end
+
+  # not archived or restore already in progress
+  def request_restore(%Test{} = test), do: {:ok, test}
+
   # ---------- VIEWED ----------
 
   # we don't update old tests with no view counter
@@ -397,7 +421,7 @@ defmodule FunkyABX.Tests do
         session_id
       end
     rescue
-      e in ArgumentError ->
+      ArgumentError ->
         Logger.warning("Error parsing session_id #{session_id}")
         session_id
     end

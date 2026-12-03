@@ -2,8 +2,12 @@ defmodule FunkyABXWeb.TestFormLive do
   import Ecto.Changeset
   require Logger
   use FunkyABXWeb, :live_view
+
   import Phoenix.HTML.Form
 
+  on_mount FunkyABXWeb.TestRestoreHook
+
+  alias FunkyABXWeb.TestArchivedComponent
   alias Ecto.UUID
   alias Phoenix.LiveView.JS
   alias FunkyABX.Repo
@@ -19,8 +23,11 @@ defmodule FunkyABXWeb.TestFormLive do
   def render(assigns) do
     ~H"""
     <Layouts.app flash={@flash}>
+      <TestArchivedComponent.notice test={@test} />
+
       <.form
         :let={f}
+        :if={@test == nil or (@test.archived == false and @test.restore_requested_at == nil)}
         class="mb-2"
         for={@changeset}
         phx-change="validate"
@@ -1689,8 +1696,6 @@ defmodule FunkyABXWeb.TestFormLive do
         |> push_event("revalidate", %{})
     end
   end
-
-  defp add_url_maybe(socket, _url), do: socket
 
   defp add_track_from_url(socket, url) when is_list(url) do
     Enum.reduce(url, socket, fn x, acc ->

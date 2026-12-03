@@ -32,10 +32,10 @@ msgstr ""
 msgid "About"
 msgstr ""
 
-#: lib/funkyabx_web/live/test_form_live.ex:328
-#: lib/funkyabx_web/live/test_form_live.ex:340
-#: lib/funkyabx_web/live/test_form_live.ex:353
-#: lib/funkyabx_web/live/test_form_live.ex:1019
+#: lib/funkyabx_web/live/test_form_live.ex:333
+#: lib/funkyabx_web/live/test_form_live.ex:345
+#: lib/funkyabx_web/live/test_form_live.ex:358
+#: lib/funkyabx_web/live/test_form_live.ex:1027
 #, elixir-autogen, elixir-format
 msgid "Are you sure?"
 msgstr ""
@@ -83,11 +83,11 @@ msgid "Cookies are used to store a test identifier when it's created without an 
 msgstr ""
 
 #: lib/funkyabx_web/live/components/invitation.ex:72
-#: lib/funkyabx_web/live/test_form_live.ex:150
-#: lib/funkyabx_web/live/test_form_live.ex:184
-#: lib/funkyabx_web/live/test_form_live.ex:212
-#: lib/funkyabx_web/live/test_form_live.ex:254
-#: lib/funkyabx_web/live/test_form_live.ex:284
+#: lib/funkyabx_web/live/test_form_live.ex:155
+#: lib/funkyabx_web/live/test_form_live.ex:189
+#: lib/funkyabx_web/live/test_form_live.ex:217
+#: lib/funkyabx_web/live/test_form_live.ex:259
+#: lib/funkyabx_web/live/test_form_live.ex:289
 #, elixir-autogen, elixir-format
 msgid "Copy to clipboard"
 msgstr ""
@@ -264,11 +264,11 @@ msgstr ""
 msgid "No data usage is collected or sold."
 msgstr ""
 
-#: lib/funkyabx_web/live/test_form_live.ex:160
-#: lib/funkyabx_web/live/test_form_live.ex:194
-#: lib/funkyabx_web/live/test_form_live.ex:224
-#: lib/funkyabx_web/live/test_form_live.ex:264
-#: lib/funkyabx_web/live/test_form_live.ex:298
+#: lib/funkyabx_web/live/test_form_live.ex:165
+#: lib/funkyabx_web/live/test_form_live.ex:199
+#: lib/funkyabx_web/live/test_form_live.ex:229
+#: lib/funkyabx_web/live/test_form_live.ex:269
+#: lib/funkyabx_web/live/test_form_live.ex:303
 #, elixir-autogen, elixir-format
 msgid "Open in a new tab"
 msgstr ""
@@ -278,7 +278,7 @@ msgstr ""
 msgid "Optional"
 msgstr ""
 
-#: lib/funkyabx_web/live/test_form_live.ex:833
+#: lib/funkyabx_web/live/test_form_live.ex:838
 #, elixir-autogen, elixir-format
 msgid "Or drag and drop files here"
 msgstr ""
@@ -289,7 +289,7 @@ msgstr ""
 msgid "Previous"
 msgstr ""
 
-#: lib/funkyabx_web/live/test_form_live.ex:1054
+#: lib/funkyabx_web/live/test_form_live.ex:1060
 #, elixir-autogen, elixir-format
 msgid "Reference / unprocessed track that will not be part of the test but playable alongside the others."
 msgstr ""
@@ -299,7 +299,7 @@ msgstr ""
 msgid "Send"
 msgstr ""
 
-#: lib/funkyabx_web/live/test_form_live.ex:1102
+#: lib/funkyabx_web/live/test_form_live.ex:1108
 #, elixir-autogen, elixir-format
 msgid "Send an invitation"
 msgstr ""
@@ -339,7 +339,7 @@ msgstr ""
 msgid "Tests pagination"
 msgstr ""
 
-#: lib/funkyabx_web/live/test_form_live.ex:862
+#: lib/funkyabx_web/live/test_form_live.ex:867
 #, elixir-autogen, elixir-format
 msgid "The file will be downloaded once you submit, not served from the original url"
 msgstr ""
@@ -361,12 +361,12 @@ msgid "Tracks:"
 msgstr ""
 
 #: lib/funkyabx_web/live/local_test_form_live.ex:401
-#: lib/funkyabx_web/live/test_form_live.ex:1090
+#: lib/funkyabx_web/live/test_form_live.ex:1096
 #, elixir-autogen, elixir-format
 msgid "Updating ..."
 msgstr ""
 
-#: lib/funkyabx_web/live/test_form_live.ex:124
+#: lib/funkyabx_web/live/test_form_live.ex:129
 #, elixir-autogen, elixir-format
 msgid "Use rotate=0 and loop=0 to set rotating and looping as off by default"
 msgstr ""

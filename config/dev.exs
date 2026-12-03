@@ -87,6 +87,10 @@ config :phoenix_live_view,
 # Disable swoosh api client as it is only required for production adapters.
 config :swoosh, :api_client, false
 
+# Bucket name in the host (cdn-funkyabx-dev.s3.fr-par.scw.cloud), but the :bucket config holds
+# the real name, needed by CopyObject (x-amz-copy-source).
+config :ex_aws, :s3, virtual_host: true
+
 config :funkyabx,
   bucket: "",
   cdn_prefix: System.get_env("CDN_PREFIX") || "https://localhost:4001/uploads/",

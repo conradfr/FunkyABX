@@ -57,7 +57,6 @@ msgid "edit comment"
 msgstr "modifier le commentaire"
 
 #: lib/funkyabx_web/live/components/comments.ex:117
-#, elixir-autogen, elixir-format, fuzzy
 msgid "Comment"
 msgstr "Commentaires"
 

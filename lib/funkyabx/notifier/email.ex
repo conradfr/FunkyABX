@@ -40,7 +40,8 @@ defmodule FunkyABX.Notifier.Email do
          %Test{} = test <- Repo.preload(test, [:user]),
          %Comment{} = comment <- Repo.preload(comment, [:user]),
          %User{} = user <- test.user,
-         true <- test.user == nil or comment.user == nil or test.user.id != comment.user.id do
+         # don't notify the owner of their own comment
+         true <- comment.user == nil or user.id != comment.user.id do
       url =
         if test.type == :listening do
           FunkyABXWeb.Endpoint.url() <> ~p"/test/#{test.slug}"
@@ -100,6 +101,30 @@ defmodule FunkyABX.Notifier.Email do
       FunkyABX
       """
     )
+  end
+
+  def test_restored(%Test{} = test) do
+    with test <- Repo.preload(test, [:user]),
+         %User{} = user <- test.user do
+      url = FunkyABXWeb.Endpoint.url() <> ~p"/test/#{test.slug}"
+
+      deliver(
+        user.email,
+        "Test restored - " <> test.title,
+        """
+        Hi #{user.email},
+
+        Your test #{test.title} has been restored from the archive, following a request by you or someone else.
+
+        Your test is now accessible again, at #{url}
+
+        Regards,
+        FunkyABX
+        """
+      )
+    else
+      _ -> false
+    end
   end
 
   def contact(%Contact{} = contact) do

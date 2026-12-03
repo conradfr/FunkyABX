@@ -2,6 +2,10 @@ defmodule FunkyABXWeb.TestLive do
   require Logger
   use FunkyABXWeb, :live_view
 
+  on_mount FunkyABXWeb.TestRestoreHook
+
+  alias FunkyABXWeb.TestArchivedComponent
+
   alias Ecto.UUID
   alias FunkyABXWeb.PlayerComponent
   alias FunkyABX.{Utils, Tests, Tracks, Invitations}
@@ -13,291 +17,300 @@ defmodule FunkyABXWeb.TestLive do
   def render(assigns) do
     ~H"""
     <Layouts.app flash={@flash}>
-      <div :if={@test_already_taken == true} class="alert alert-info mb-4">
-        <i class="bi bi-x-circle"></i>&nbsp;&nbsp;
-        <span :if={@test.allow_retake == true}>
-          {raw(
+      <TestArchivedComponent.notice test={@test} />
+      <div :if={@test.archived == false and @test.restore_requested_at == nil}>
+        <div :if={@test_already_taken == true} class="alert alert-info mb-4">
+          <i class="bi bi-x-circle"></i>&nbsp;&nbsp;
+          <span :if={@test.allow_retake == true}>
+            {raw(
+              dgettext(
+                "test",
+                "You have already taken this test (or chosen to not take it). What do you to do? <a href=\"%{results_url}\">Check the results</a> or <a href=\"#\" phx-click='[[\"dispatch\",{\"event\":\"delete_test\",\"to\":\"#test-header\"}]]'>delete your previous test and take it again</a>.",
+                results_url: ~p"/results/#{@test.slug}" <> Utils.embedize_url(@embed)
+              )
+            )}
+          </span>
+          <span :if={@test.allow_retake == false}>
+            {raw(
+              dgettext(
+                "test",
+                "You have already taken this test (or chosen to not take it). <a href=\"%{results_url}\">Check the results</a>.",
+                results_url: ~p"/results/#{@test.slug}" <> Utils.embedize_url(@embed)
+              )
+            )}
+          </span>
+        </div>
+
+        <div :if={@test_closed == true} class="alert alert-info mb-4">
+          <i class="bi bi-x-circle"></i>&nbsp;&nbsp; {raw(
             dgettext(
               "test",
-              "You have already taken this test (or chosen to not take it). What do you to do? <a href=\"%{results_url}\">Check the results</a> or <a href=\"#\" phx-click='[[\"dispatch\",{\"event\":\"delete_test\",\"to\":\"#test-header\"}]]'>delete your previous test and take it again</a>.",
-              results_url: ~p"/results/#{@test.slug}" <> Utils.embedize_url(@embed)
+              "This test is closed. <a href=\"%{link}\">Check the results</a>.",
+              link: ~p"/results/#{@test.slug}" <> Utils.embedize_url(@embed)
             )
           )}
-        </span>
-        <span :if={@test.allow_retake == false}>
-          {raw(
-            dgettext(
-              "test",
-              "You have already taken this test (or chosen to not take it). <a href=\"%{results_url}\">Check the results</a>.",
-              results_url: ~p"/results/#{@test.slug}" <> Utils.embedize_url(@embed)
-            )
-          )}
-        </span>
-      </div>
+        </div>
 
-      <div :if={@test_closed == true} class="alert alert-info mb-4">
-        <i class="bi bi-x-circle"></i>&nbsp;&nbsp; {raw(
-          dgettext(
-            "test",
-            "This test is closed. <a href=\"%{link}\">Check the results</a>.",
-            link: ~p"/results/#{@test.slug}" <> Utils.embedize_url(@embed)
-          )
-        )}
-      </div>
-
-      <%= if @test.type != :listening or @embed != :player do %>
-        <div class="row" id="test-global" phx-hook="Global">
-          <div class="col-12">
-            <div class="d-flex justify-content-between">
-              <div class="flex-grow-1">
-                <h3 class="mb-2 header-funky" id="test-header" phx-hook="Test" data-testid={@test.id}>
-                  {@test.title}
-                </h3>
-                <h5 :if={@test.author != nil} class="header-funky-simple">
-                  {dgettext("test", "By %{author}", author: @test.author)}
-                </h5>
-              </div>
-              <div class="text-end">
-                <div
-                  :if={@test.local == false and @test.type != :listening}
-                  class="fs-7 text-body-secondary header-texgyreadventor"
-                >
-                  {raw(
-                    dngettext(
-                      "test",
-                      "Test taken <strong>%{count}</strong> time",
-                      "Test taken <strong>%{count}</strong> times",
-                      @test_taken_times
-                    )
-                  )}
+        <%= if @test.type != :listening or @embed != :player do %>
+          <div class="row" id="test-global" phx-hook="Global">
+            <div class="col-12">
+              <div class="d-flex justify-content-between">
+                <div class="flex-grow-1">
+                  <h3
+                    class="mb-2 header-funky"
+                    id="test-header"
+                    phx-hook="Test"
+                    data-testid={@test.id}
+                  >
+                    {@test.title}
+                  </h3>
+                  <h5 :if={@test.author != nil} class="header-funky-simple">
+                    {dgettext("test", "By %{author}", author: @test.author)}
+                  </h5>
                 </div>
-
-                <div
-                  :if={@test.local == false and @test.view_count != nil}
-                  class="fs-7 text-body-secondary header-texgyreadventor"
-                >
-                  <small>
+                <div class="text-end">
+                  <div
+                    :if={@test.local == false and @test.type != :listening}
+                    class="fs-7 text-body-secondary header-texgyreadventor"
+                  >
                     {raw(
                       dngettext(
                         "test",
-                        "Test played <strong>%{count}</strong> time",
-                        "Test played <strong>%{count}</strong> times",
-                        @test.view_count
+                        "Test taken <strong>%{count}</strong> time",
+                        "Test taken <strong>%{count}</strong> times",
+                        @test_taken_times
                       )
                     )}
-                  </small>
-                </div>
+                  </div>
 
-                <div :if={@test.local == false} class="fs-7 text-white-50 header-texgyreadventor">
-                  <time title={@test.inserted_at} datetime={@test.inserted_at}>
-                    <small>
-                      {raw(
-                        dgettext(
-                          "test",
-                          "Test created on <time datetime=\"%{created_at}\">%{created_at_format}</time>",
-                          created_at: @test.inserted_at,
-                          created_at_format:
-                            format_date(@test.inserted_at, timezone: @timezone, format: :short)
-                        )
-                      )}
-                    </small>
-                  </time>
-                </div>
-
-                <div
-                  :if={
-                    @test.local == false and @test.to_close_at_enabled == true and
-                      Tests.is_closed?(@test) == false
-                  }
-                  class="fs-7 text-white-50 header-texgyreadventor"
-                >
-                  <time
-                    class="header-texgyreadventor text-white-50"
-                    title={@test.to_close_at}
-                    datetime={@test.to_close_at}
+                  <div
+                    :if={@test.local == false and @test.view_count != nil}
+                    class="fs-7 text-body-secondary header-texgyreadventor"
                   >
                     <small>
                       {raw(
-                        dgettext(
+                        dngettext(
                           "test",
-                          "Test closing on <time datetime=\"%{to_close_at}\">%{to_close_at_format}</time>",
-                          to_close_at: @test.to_close_at,
-                          to_close_at_format: format_date_time(@test.to_close_at, timezone: @timezone)
+                          "Test played <strong>%{count}</strong> time",
+                          "Test played <strong>%{count}</strong> times",
+                          @test.view_count
                         )
                       )}
                     </small>
-                  </time>
+                  </div>
+
+                  <div :if={@test.local == false} class="fs-7 text-white-50 header-texgyreadventor">
+                    <time title={@test.inserted_at} datetime={@test.inserted_at}>
+                      <small>
+                        {raw(
+                          dgettext(
+                            "test",
+                            "Test created on <time datetime=\"%{created_at}\">%{created_at_format}</time>",
+                            created_at: @test.inserted_at,
+                            created_at_format:
+                              format_date(@test.inserted_at, timezone: @timezone, format: :short)
+                          )
+                        )}
+                      </small>
+                    </time>
+                  </div>
+
+                  <div
+                    :if={
+                      @test.local == false and @test.to_close_at_enabled == true and
+                        Tests.is_closed?(@test) == false
+                    }
+                    class="fs-7 text-white-50 header-texgyreadventor"
+                  >
+                    <time
+                      class="header-texgyreadventor text-white-50"
+                      title={@test.to_close_at}
+                      datetime={@test.to_close_at}
+                    >
+                      <small>
+                        {raw(
+                          dgettext(
+                            "test",
+                            "Test closing on <time datetime=\"%{to_close_at}\">%{to_close_at_format}</time>",
+                            to_close_at: @test.to_close_at,
+                            to_close_at_format:
+                              format_date_time(@test.to_close_at, timezone: @timezone)
+                          )
+                        )}
+                      </small>
+                    </time>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
-        </div>
 
-        <TestDescriptionComponent.format
-          :if={@test.description != nil}
-          wrapper_class="mt-2 p-3 test-description"
-          description_markdown={@test.description_markdown}
-          description={@test.description}
-        />
+          <TestDescriptionComponent.format
+            :if={@test.description != nil}
+            wrapper_class="mt-2 p-3 test-description"
+            description_markdown={@test.description_markdown}
+            description={@test.description}
+          />
 
-        <div class="fs-8 mt-2 mb-2 cursor-link text-body-secondary" phx-click="toggle_tracklist">
-          <%= if @view_tracklist == false do %>
-            {dgettext("test", "Tracklist")}
-          <% else %>
-            {dgettext("test", "Hide tracklist")}
-          <% end %>&nbsp;&nbsp;<i class={[
-            "bi bi-arrow-right-circle reveal-caret",
-            @view_tracklist == true && "is-open"
-          ]}></i>
-        </div>
-
-        <div class={["reveal", @view_tracklist == true && "is-open"]}>
-          <div class="reveal-inner">
-            <div class="test-tracklist-bg mb-4 p-3 py-2">
-              <div :for={track <- @test.tracks} class="test-tracklist-one">- {track.title}</div>
-              <div
-                :if={@test.type != :listening}
-                class="small text-muted"
-              >
-                <i class="bi bi-info-circle"></i>&nbsp;&nbsp;{dgettext(
-                  "test",
-                  "Tracks in the test are in random order"
-                )}
-              </div>
-            </div>
+          <div class="fs-8 mt-2 mb-2 cursor-link text-body-secondary" phx-click="toggle_tracklist">
+            <%= if @view_tracklist == false do %>
+              {dgettext("test", "Tracklist")}
+            <% else %>
+              {dgettext("test", "Hide tracklist")}
+            <% end %>&nbsp;&nbsp;<i class={[
+              "bi bi-arrow-right-circle reveal-caret",
+              @view_tracklist == true && "is-open"
+            ]}></i>
           </div>
-        </div>
-      <% end %>
 
-      <.live_component
-        module={PlayerComponent}
-        id="player"
-        rotate={@rotate_init}
-        loop={@loop_init}
-        test={@test}
-        tracks={@tracks}
-        current_round={@current_round}
-        choices_taken={@choices_taken}
-        test_already_taken={@test_already_taken}
-      />
-
-      <%= if @test.type != :listening or @embed != :player do %>
-        <div class="mt-3">
-          <div class="d-flex flex-row align-items-center justify-content-between">
-            <div :if={@test.local == true} class="results-actions">
-              <i class="bi bi-arrow-left color-action"></i>&nbsp;<.link
-                navigate={~p"/local_test/edit/#{@test_data}"}
-                replace={true}
-              >{dgettext("test", "Go back to the test form")}</.link>
-            </div>
-
-            <div :if={@test.local == true} class="results-actions">
-              <i class="bi bi-plus color-action"></i>&nbsp;<.link
-                href={~p"/local_test"}
-                class="color-action"
-              >{dgettext("test", "Create a new local test")}</.link>
-            </div>
-
-            <%= unless @test_params.has_choices == false do %>
-              <%= unless @test_already_taken == true or Tests.is_closed?(@test) == true do %>
-                <%= unless @test.local == true do %>
-                  <div class="order-1 order-sm-0 px-1">
-                    <button
-                      phx-click="no_participate"
-                      class="btn btn-sm btn-outline-dark"
-                      data-confirm={
-                        dgettext(
-                          "test",
-                          "Are you sure you want to check the results? You won't be able to participate afterwards."
-                        )
-                      }
-                    >
-                      {dgettext("test", "Check the results without participating")}
-                    </button>
-                  </div>
-                <% end %>
+          <div class={["reveal", @view_tracklist == true && "is-open"]}>
+            <div class="reveal-inner">
+              <div class="test-tracklist-bg mb-4 p-3 py-2">
+                <div :for={track <- @test.tracks} class="test-tracklist-one">- {track.title}</div>
                 <div
-                  :if={@test.type != :listening and @test.local == false}
-                  class="order-0 order-sm-1 flex-fill fs-8 text-white-50 text-center"
+                  :if={@test.type != :listening}
+                  class="small text-muted"
                 >
                   <i class="bi bi-info-circle"></i>&nbsp;&nbsp;{dgettext(
                     "test",
-                    "Tracks are in random order"
+                    "Tracks in the test are in random order"
                   )}
                 </div>
-                <div class="order-2 text-end px-1">
-                  <button
-                    phx-click="submit"
-                    class={"btn btn-primary#{unless (@valid == true), do: " disabled"}"}
-                  >
-                    {dgettext("test", "Submit my choices")}
-                  </button>
-                </div>
-              <% else %>
-                <div class="text-end px-1 flex-fill">
-                  <button
-                    :if={@test.local == false and @test.allow_retake == true}
-                    phx-click={JS.dispatch("delete_test", to: "#test-header")}
-                    class="btn btn-secondary me-2"
-                  >
-                    {dgettext("test", "Take the test again")}
-                  </button>
-
-                  <.link
-                    :if={@test.local == false}
-                    href={~p"/results/#{@test.slug}" <> Utils.embedize_url(@embed)}
-                    class="btn btn-primary"
-                  >
-                    {dgettext("test", "Check the results")}
-                  </.link>
-                </div>
-              <% end %>
-            <% end %>
-
-            <div
-              :if={@test_params.has_choices == false}
-              class={[
-                "px-1",
-                @test.local == false && "w-100 d-flex justify-content-between align-items-center"
-              ]}
-            >
-              <.live_component
-                module={DownloadTestFilesComponent}
-                id="download-files"
-                test={@test}
-                class=""
-              />
-
-              <div>
-                <button
-                  :if={@test.anonymized_track_title == false}
-                  phx-click="hide_and_shuffle_tracks"
-                  class="btn btn-sm btn-outline-dark"
-                >
-                  {dgettext("test", "Hide titles and shuffle tracks")}
-                </button>
-                <button
-                  :if={@test.anonymized_track_title == true}
-                  phx-click="hide_and_shuffle_tracks"
-                  class="btn btn-sm btn-outline-dark"
-                >
-                  {dgettext("test", "Reveal tracks titles")}
-                </button>
               </div>
             </div>
           </div>
-        </div>
-      <% end %>
+        <% end %>
 
-      <.live_component
-        :if={@test.local == false and @test.type == :listening and @test.allow_comments}
-        module={CommentsComponent}
-        id="comments-comp"
-        user={@current_user}
-        test={@test}
-        timezone={@timezone}
-        ip_address={@ip_address}
-      />
+        <.live_component
+          module={PlayerComponent}
+          id="player"
+          rotate={@rotate_init}
+          loop={@loop_init}
+          test={@test}
+          tracks={@tracks}
+          current_round={@current_round}
+          choices_taken={@choices_taken}
+          test_already_taken={@test_already_taken}
+        />
+
+        <%= if @test.type != :listening or @embed != :player do %>
+          <div class="mt-3">
+            <div class="d-flex flex-row align-items-center justify-content-between">
+              <div :if={@test.local == true} class="results-actions">
+                <i class="bi bi-arrow-left color-action"></i>&nbsp;<.link
+                  navigate={~p"/local_test/edit/#{@test_data}"}
+                  replace={true}
+                >{dgettext("test", "Go back to the test form")}</.link>
+              </div>
+
+              <div :if={@test.local == true} class="results-actions">
+                <i class="bi bi-plus color-action"></i>&nbsp;<.link
+                  href={~p"/local_test"}
+                  class="color-action"
+                >{dgettext("test", "Create a new local test")}</.link>
+              </div>
+
+              <%= unless @test_params.has_choices == false do %>
+                <%= unless @test_already_taken == true or Tests.is_closed?(@test) == true do %>
+                  <%= unless @test.local == true do %>
+                    <div class="order-1 order-sm-0 px-1">
+                      <button
+                        phx-click="no_participate"
+                        class="btn btn-sm btn-outline-dark"
+                        data-confirm={
+                          dgettext(
+                            "test",
+                            "Are you sure you want to check the results? You won't be able to participate afterwards."
+                          )
+                        }
+                      >
+                        {dgettext("test", "Check the results without participating")}
+                      </button>
+                    </div>
+                  <% end %>
+                  <div
+                    :if={@test.type != :listening and @test.local == false}
+                    class="order-0 order-sm-1 flex-fill fs-8 text-white-50 text-center"
+                  >
+                    <i class="bi bi-info-circle"></i>&nbsp;&nbsp;{dgettext(
+                      "test",
+                      "Tracks are in random order"
+                    )}
+                  </div>
+                  <div class="order-2 text-end px-1">
+                    <button
+                      phx-click="submit"
+                      class={"btn btn-primary#{unless (@valid == true), do: " disabled"}"}
+                    >
+                      {dgettext("test", "Submit my choices")}
+                    </button>
+                  </div>
+                <% else %>
+                  <div class="text-end px-1 flex-fill">
+                    <button
+                      :if={@test.local == false and @test.allow_retake == true}
+                      phx-click={JS.dispatch("delete_test", to: "#test-header")}
+                      class="btn btn-secondary me-2"
+                    >
+                      {dgettext("test", "Take the test again")}
+                    </button>
+
+                    <.link
+                      :if={@test.local == false}
+                      href={~p"/results/#{@test.slug}" <> Utils.embedize_url(@embed)}
+                      class="btn btn-primary"
+                    >
+                      {dgettext("test", "Check the results")}
+                    </.link>
+                  </div>
+                <% end %>
+              <% end %>
+
+              <div
+                :if={@test_params.has_choices == false}
+                class={[
+                  "px-1",
+                  @test.local == false && "w-100 d-flex justify-content-between align-items-center"
+                ]}
+              >
+                <.live_component
+                  module={DownloadTestFilesComponent}
+                  id="download-files"
+                  test={@test}
+                  class=""
+                />
+
+                <div>
+                  <button
+                    :if={@test.anonymized_track_title == false}
+                    phx-click="hide_and_shuffle_tracks"
+                    class="btn btn-sm btn-outline-dark"
+                  >
+                    {dgettext("test", "Hide titles and shuffle tracks")}
+                  </button>
+                  <button
+                    :if={@test.anonymized_track_title == true}
+                    phx-click="hide_and_shuffle_tracks"
+                    class="btn btn-sm btn-outline-dark"
+                  >
+                    {dgettext("test", "Reveal tracks titles")}
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        <% end %>
+
+        <.live_component
+          :if={@test.local == false and @test.type == :listening and @test.allow_comments}
+          module={CommentsComponent}
+          id="comments-comp"
+          user={@current_user}
+          test={@test}
+          timezone={@timezone}
+          ip_address={@ip_address}
+        />
+      </div>
     </Layouts.app>
     """
   end
