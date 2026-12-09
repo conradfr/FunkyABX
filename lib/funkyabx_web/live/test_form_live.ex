@@ -13,6 +13,7 @@ defmodule FunkyABXWeb.TestFormLive do
   alias FunkyABX.Repo
 
   alias FunkyABX.Tests.FormUtils
+  alias FunkyABX.Tests.Validators
   alias FunkyABX.{Accounts, Utils, Urls, Tests, Files, Tracks, TestClosingWorker}
   alias FunkyABX.{Test, Track}
   alias FunkyABX.Analyzer.Loudness
@@ -1012,6 +1013,9 @@ defmodule FunkyABXWeb.TestFormLive do
                         {input_value(fp, :original_filename)}
                       </div>
                     <% end %>
+                    <div :if={fp.errors[:filename]} class="col-12 mt-1">
+                      {error_tag(fp, :filename)}
+                    </div>
                     <div
                       class="col-sm-2 d-flex justify-content-between flex-row-reverse"
                       style="min-width: 62px"
@@ -1293,7 +1297,10 @@ defmodule FunkyABXWeb.TestFormLive do
       |> consume_and_update_form_tracks_params(socket)
       |> FormUtils.put_tracks_position()
 
-    update_changeset = Test.changeset_update(socket.assigns.changeset, updated_test_params)
+    update_changeset =
+      socket.assigns.changeset
+      |> Test.changeset_update(updated_test_params)
+      |> Validators.validate_tracks_files()
     update = Repo.update(update_changeset)
 
     case update do
@@ -1325,7 +1332,8 @@ defmodule FunkyABXWeb.TestFormLive do
          |> put_flash(:success, dgettext("test", "Your test has been successfully updated!"))}
 
       {:error, %Ecto.Changeset{} = changeset} ->
-        {:noreply, assign(socket, changeset: changeset, tracks_to_delete: [])}
+        {:noreply,
+         assign(socket, changeset: changeset, tracks_to_delete: [], test_submittable: true)}
     end
   end
 
@@ -1339,6 +1347,7 @@ defmodule FunkyABXWeb.TestFormLive do
     insert =
       socket.assigns.test
       |> Test.changeset(updated_test_params)
+      |> Validators.validate_tracks_files()
       |> Repo.insert()
 
     case insert do
@@ -1405,7 +1414,7 @@ defmodule FunkyABXWeb.TestFormLive do
         {:noreply,
          socket
          |> Utils.send_error_toast()
-         |> assign(changeset: changeset)}
+         |> assign(changeset: changeset, test_submittable: true)}
     end
   end
 

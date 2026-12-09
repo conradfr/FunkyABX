@@ -31,14 +31,41 @@ defmodule FunkyABX.Download do
       ]
     )
     |> case do
-      {:ok, _resp} ->
-        {Path.basename(url), file_path}
+      {:ok, %Req.Response{status: status} = resp} when status in 200..299 ->
+        if audio_response?(resp) do
+          {Path.basename(url), file_path}
+        else
+          Logger.warning(
+            "Error (#{url}): not an audio file (#{Enum.join(Req.Response.get_header(resp, "content-type"), ", ")})"
+          )
+
+          File.rm(file_path)
+          nil
+        end
+
+      {:ok, %Req.Response{status: status}} ->
+        Logger.warning("Error (#{url}): HTTP status #{status}")
+        File.rm(file_path)
+        nil
 
       {:error, exception} ->
         Logger.warning("Error (#{url}): #{Exception.message(exception)}")
         File.rm(file_path)
         nil
     end
+  end
+
+  # Hosts often serve audio files as application/octet-stream, binary/octet-stream, etc.
+  # so only the content types that are certainly not audio are rejected (web pages, api responses).
+  @rejected_content_types ["text/", "application/json", "application/xml", "application/xhtml"]
+
+  defp audio_response?(%Req.Response{} = resp) do
+    resp
+    |> Req.Response.get_header("content-type")
+    |> Enum.all?(fn content_type ->
+      content_type = String.downcase(content_type)
+      not Enum.any?(@rejected_content_types, &String.starts_with?(content_type, &1))
+    end)
   end
 
   defp local_path(url) when is_binary(url) do

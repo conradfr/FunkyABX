@@ -188,4 +188,31 @@ defmodule FunkyABX.Tests.Validators do
       changeset
     end
   end
+
+  # Only on submit: during validation tracks added from an url have no file yet, they are downloaded when the form is submitted.
+  # A track still without a file at this point failed its upload or download, the db would refuse it.
+  def validate_tracks_files(changeset) do
+    case Map.fetch(changeset.changes, :tracks) do
+      {:ok, tracks} ->
+        tracks =
+          Enum.map(tracks, fn
+            %Ecto.Changeset{action: action} = track_changeset when action in [:insert, :update] ->
+              validate_required(track_changeset, :filename,
+                message: "This file could not be downloaded or is not an audio file."
+              )
+
+            track_changeset ->
+              track_changeset
+          end)
+
+        %{
+          changeset
+          | changes: Map.put(changeset.changes, :tracks, tracks),
+            valid?: changeset.valid? and Enum.all?(tracks, & &1.valid?)
+        }
+
+      :error ->
+        changeset
+    end
+  end
 end
