@@ -392,7 +392,7 @@ msgstr "ou créer un test local"
 #: lib/funkyabx_web/controllers/page_html/index.html.heex:44
 #, elixir-autogen, elixir-format
 msgid "or take the ABX demo test"
-msgstr "ou passer le test démo"
+msgstr "ou passer le test démo ABX"
 
 #: lib/funkyabx_web/components/menu/user_tests_menu.ex:25
 #: lib/funkyabx_web/live/test_list_live.ex:11

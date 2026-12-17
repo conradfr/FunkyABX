@@ -1301,6 +1301,7 @@ defmodule FunkyABXWeb.TestFormLive do
       socket.assigns.changeset
       |> Test.changeset_update(updated_test_params)
       |> Validators.validate_tracks_files()
+
     update = Repo.update(update_changeset)
 
     case update do
