@@ -7,11 +7,31 @@ defmodule FunkyABXWeb.Layouts do
 
   @release_version_env "RELEASE_ID"
 
+  # {locale, flag, name in its own language}
+  @locales [
+    {"en", "gb", "English"},
+    {"fr", "fr", "Français"},
+    {"es", "es", "Español"},
+    {"ja", "jp", "日本語"},
+    {"zh", "cn", "简体中文"}
+  ]
+
   # Embed all files in layouts/* within this module.
   # The default root.html.heex file contains the HTML
   # skeleton of your application, namely HTML headers
   # and other static content.
   embed_templates "layouts/*"
+
+  defp locales(), do: @locales
+
+  defp current_locale() do
+    List.keyfind(@locales, Gettext.get_locale(), 0, hd(@locales))
+  end
+
+  # the current url is only known client side (LiveView navigation), add it so the visitor stays on the same page
+  defp locale_onclick(locale) do
+    "this.href='/locale/#{locale}?return_to='+encodeURIComponent(location.pathname+location.search); return true;"
+  end
 
   defp get_release_version_query_string() do
     with release_version when is_binary(release_version) <- get_release_version() do

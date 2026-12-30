@@ -4,22 +4,13 @@
     ©2021-{DateTime.utc_now().year}
     <a target="_blank" href="http://www.funkybits.fr">FunkyBits</a>
     - <a href={~p"/about"}>{dgettext("site", "About")}</a>
-    - <% locale_flags = [
-      {"en", "gb", "English"},
-      {"fr", "fr", "Français"},
-      {"es", "es", "Español"},
-      {"ja", "jp", "日本語"},
-      {"zh", "cn", "简体中文"}
-    ]
-
-    current_locale = Gettext.get_locale() %>
-
-    <%= for {locale, flag, locale_name} <- locale_flags, locale != current_locale do %>
+    - <% {current_locale, _flag, _name} = current_locale() %>
+    <%= for {locale, flag, locale_name} <- locales(), locale != current_locale do %>
       <a
         title={locale_name}
         href={~p"/locale/#{locale}"}
         class="me-1"
-        onclick={"this.href='/locale/#{locale}?return_to='+encodeURIComponent(location.pathname+location.search); return true;"}
+        onclick={locale_onclick(locale)}
       >
         <img
           class="gb-flag gb-flag--micro"

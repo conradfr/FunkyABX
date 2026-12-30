@@ -1,0 +1,29 @@
+<% {current_locale, current_flag, _current_name} = current_locale() %>
+<li class="nav-item dropdown">
+  <a
+    class="nav-link dropdown-toggle"
+    href="#"
+    id="navbarDropdownLocaleMenuLink"
+    role="button"
+    data-bs-toggle="dropdown"
+    aria-expanded="false"
+  >
+    <img class="navbar-flag" src={"/images/flags/#{current_flag}.svg"} alt="" />
+  </a>
+  <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdownLocaleMenuLink">
+    <%= for {locale, flag, locale_name} <- locales() do %>
+      <li>
+        <a
+          id={"navbar-locale-#{locale}"}
+          class={["dropdown-item", locale == current_locale && "active"]}
+          aria-current={locale == current_locale && "true"}
+          lang={locale}
+          href={~p"/locale/#{locale}"}
+          onclick={locale_onclick(locale)}
+        >
+          <img class="navbar-flag" src={"/images/flags/#{flag}.svg"} alt="" />&nbsp;&nbsp;{locale_name}
+        </a>
+      </li>
+    <% end %>
+  </ul>
+</li>
