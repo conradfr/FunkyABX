@@ -169,8 +169,8 @@ defmodule FunkyABXWeb.PlayerComponent do
                     <i
                       class="bi bi-info-circle text-body-secondary"
                       data-bs-toggle="tooltip"
-                      data-bs-title="True Peak -1dB, target -18dB"
-                      title="True Peak -1dB, target -18dB"
+                      data-bs-title={dgettext("test", "True Peak -1dB, target -18dB")}
+                      title={dgettext("test", "True Peak -1dB, target -18dB")}
                     ></i>
                   </small>
                 </label>
@@ -223,7 +223,7 @@ defmodule FunkyABXWeb.PlayerComponent do
                 />
               </div>
               <div class="p-2">
-                seconds
+                {dgettext("test", "seconds")}
               </div>
             </div>
           </div>

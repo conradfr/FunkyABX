@@ -23,19 +23,25 @@ defmodule FunkyABXWeb.UserLive.Confirmation do
           >
             <input type="hidden" name={@form[:token].name} value={@form[:token].value} />
             <%= if @current_scope do %>
-              <.button phx-disable-with="Logging in..." class="btn btn-primary w-100">
+              <.button
+                phx-disable-with={dgettext("site", "Logging in...")}
+                class="btn btn-primary w-100"
+              >
                 {dgettext("user", "Log in")}
               </.button>
             <% else %>
               <.button
                 name={@form[:remember_me].name}
                 value="true"
-                phx-disable-with="Logging in..."
+                phx-disable-with={dgettext("site", "Logging in...")}
                 class="btn btn-primary w-100 mb-2"
               >
                 {dgettext("user", "Keep me logged in on this device")}
               </.button>
-              <.button phx-disable-with="Logging in..." class="btn btn-outline-primary w-100 mt-2">
+              <.button
+                phx-disable-with={dgettext("site", "Logging in...")}
+                class="btn btn-outline-primary w-100 mt-2"
+              >
                 {dgettext("user", "Log me in only this time")}
               </.button>
             <% end %>
@@ -56,7 +62,7 @@ defmodule FunkyABXWeb.UserLive.Confirmation do
     else
       {:ok,
        socket
-       |> put_flash(:error, "Magic link is invalid or it has expired.")
+       |> put_flash(:error, dgettext("user", "Magic link is invalid or it has expired."))
        |> push_navigate(to: ~p"/users/log-in")}
     end
   end

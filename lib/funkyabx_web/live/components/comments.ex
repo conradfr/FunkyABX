@@ -123,7 +123,7 @@ defmodule CommentsComponent do
         <button
           type="submit"
           class="btn btn-primary"
-          phx-disable-with="Saving..."
+          phx-disable-with={dgettext("site", "Saving...")}
           disabled={!@changeset.valid?}
         >
           {dgettext("comments", "Post comment")}

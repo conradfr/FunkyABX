@@ -112,7 +112,9 @@
                 {test.title}
               </div>
               <%= if test.author do %>
-                <div class="fst-italic small px-3">By {test.author}</div>
+                <div class="fst-italic small px-3">
+                  {dgettext("test", "By %{author}", author: test.author)}
+                </div>
               <% end %>
               <%= if test.description do %>
                 <div class="mt-2 small px-3">

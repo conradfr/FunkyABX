@@ -448,7 +448,10 @@ defmodule FunkyABXWeb.TestFormLive do
                   {error_tag(f, :type)}
                 </div>
                 <div class="fs-8 mb-2 text-body-secondary ms-4 mb-1">
-                  <i class="bi bi-info-circle"></i>&nbsp;&nbsp;Select at least one option
+                  <i class="bi bi-info-circle"></i>&nbsp;&nbsp;{dgettext(
+                    "test",
+                    "Select at least one option"
+                  )}
                 </div>
                 <div class="form-check">
                   <.input
@@ -765,7 +768,7 @@ defmodule FunkyABXWeb.TestFormLive do
             >
               <i class="bi bi-info-circle"></i>&nbsp;{dgettext("test", "Two tracks minimum")}
             </span>
-            Tracks
+            {dgettext("test", "Tracks")}
           </legend>
 
           <%= if @test_updatable == false do %>
@@ -783,7 +786,10 @@ defmodule FunkyABXWeb.TestFormLive do
               )} <a
                 href="https://en.wikipedia.org/wiki/HTML5_audio#Supported_audio_coding_formats"
                 target="_blank"
-              >(html5 audio)</a>. {dgettext("test", "Wav files are converted to flac (16bits 48k).")}
+              >{dgettext("test", "(html5 audio)")}</a>. {dgettext(
+                "test",
+                "Wav files are converted to flac (16bits 48k)."
+              )}
             </div>
           <% end %>
 
@@ -1088,7 +1094,7 @@ defmodule FunkyABXWeb.TestFormLive do
             <button
               type="submit"
               class="btn btn-lg btn-primary"
-              phx-disable-with="Saving..."
+              phx-disable-with={dgettext("site", "Saving...")}
               disabled={!@changeset.valid? or @test_submittable == false}
             >
               {dgettext("test", "Save test")}

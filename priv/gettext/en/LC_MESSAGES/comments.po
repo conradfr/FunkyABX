@@ -11,71 +11,72 @@ msgstr ""
 "Language: en\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: lib/funkyabx_web/live/components/comments.ex:246
+#: lib/funkyabx_web/live/components/comments.ex:251
 #, elixir-autogen, elixir-format
 msgid "An error occurred."
 msgstr ""
 
-#: lib/funkyabx_web/live/components/comments.ex:47
+#: lib/funkyabx_web/live/components/comments.ex:48
 #, elixir-autogen, elixir-format
 msgid "Are you sure you want to delete this comment?"
 msgstr ""
 
-#: lib/funkyabx_web/live/components/comments.ex:19
+#: lib/funkyabx_web/live/components/comments.ex:20
 #, elixir-autogen, elixir-format
 msgid "Comments"
 msgstr ""
 
-#: lib/funkyabx_web/live/components/comments.ex:59
+#: lib/funkyabx_web/live/components/comments.ex:60
 #, elixir-autogen, elixir-format
 msgid "Posted on <time datetime=\"%{created_at}\">%{created_at_format}</time>"
 msgstr ""
 
-#: lib/funkyabx_web/live/components/comments.ex:271
+#: lib/funkyabx_web/live/components/comments.ex:276
 #, elixir-autogen, elixir-format
 msgid "Your comment has been deleted."
 msgstr ""
 
-#: lib/funkyabx_web/live/components/comments.ex:221
+#: lib/funkyabx_web/live/components/comments.ex:226
 #, elixir-autogen, elixir-format
 msgid "Your comment has been posted."
 msgstr ""
 
-#: lib/funkyabx_web/live/components/comments.ex:230
+#: lib/funkyabx_web/live/components/comments.ex:235
 #, elixir-autogen, elixir-format
 msgid "Your comment has been updated."
 msgstr ""
 
-#: lib/funkyabx_web/live/components/comments.ex:53
+#: lib/funkyabx_web/live/components/comments.ex:54
 #, elixir-autogen, elixir-format
 msgid "delete comment"
 msgstr ""
 
-#: lib/funkyabx_web/live/components/comments.ex:38
+#: lib/funkyabx_web/live/components/comments.ex:39
 #, elixir-autogen, elixir-format
 msgid "edit comment"
 msgstr ""
 
-#: lib/funkyabx_web/live/components/comments.ex:117
+#: lib/funkyabx_web/live/components/comments.ex:118
+#, elixir-autogen, elixir-format
 msgid "Comment"
 msgstr ""
 
-#: lib/funkyabx_web/live/components/comments.ex:108
+#: lib/funkyabx_web/live/components/comments.ex:109
 #, elixir-autogen, elixir-format
 msgid "Name:"
 msgstr ""
 
-#: lib/funkyabx_web/live/components/comments.ex:21
+#: lib/funkyabx_web/live/components/comments.ex:22
 #, elixir-autogen, elixir-format
 msgid "No comments yet."
 msgstr ""
 
-#: lib/funkyabx_web/live/components/comments.ex:92
+#: lib/funkyabx_web/live/components/comments.ex:93
 #, elixir-autogen, elixir-format
 msgid "Post a comment"
 msgstr ""
 
-#: lib/funkyabx_web/live/components/comments.ex:128
+#: lib/funkyabx_web/live/components/comments.ex:129
 #, elixir-autogen, elixir-format
 msgid "Post comment"
 msgstr ""

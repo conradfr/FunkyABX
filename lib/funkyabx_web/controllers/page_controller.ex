@@ -67,16 +67,22 @@ defmodule FunkyABXWeb.PageController do
 
             {:error, _} ->
               conn
-              |> put_flash(:error, "Sorry, an error has occurred. Please try again.")
+              |> put_flash(
+                :error,
+                dgettext("site", "Sorry, an error has occurred. Please try again.")
+              )
           end
         rescue
           _ ->
             conn
-            |> put_flash(:error, "Sorry, an error has occurred. Please try again.")
+            |> put_flash(
+              :error,
+              dgettext("site", "Sorry, an error has occurred. Please try again.")
+            )
         end
       else
         conn
-        |> put_flash(:error, "Sorry, an error has occurred. Please try again.")
+        |> put_flash(:error, dgettext("site", "Sorry, an error has occurred. Please try again."))
       end
 
     changeset = Contact.changeset(%Contact{})

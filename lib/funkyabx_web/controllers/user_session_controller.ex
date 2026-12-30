@@ -5,11 +5,11 @@ defmodule FunkyABXWeb.UserSessionController do
   alias FunkyABXWeb.UserAuth
 
   def create(conn, %{"_action" => "confirmed"} = params) do
-    create(conn, params, "User confirmed successfully.")
+    create(conn, params, dgettext("user", "User confirmed successfully."))
   end
 
   def create(conn, params) do
-    create(conn, params, "Welcome!")
+    create(conn, params, dgettext("user", "Welcome!"))
   end
 
   # magic link login
@@ -56,7 +56,7 @@ defmodule FunkyABXWeb.UserSessionController do
 
     conn
     |> put_session(:user_return_to, ~p"/users/settings")
-    |> create(params, "Password updated successfully!")
+    |> create(params, dgettext("user", "Password updated successfully!"))
   end
 
   def delete(conn, params) do

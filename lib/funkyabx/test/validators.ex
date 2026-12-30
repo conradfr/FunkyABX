@@ -131,7 +131,7 @@ defmodule FunkyABX.Tests.Validators do
     regular_type = get_field(changeset, :regular_type)
     ranking_only_extremities = get_field(changeset, :ranking_only_extremities)
 
-    if rating == true and regular_type == :raking and
+    if rating == true and regular_type == :rank and
          Kernel.length(tracks) < minimum_tracks_count and
          ranking_only_extremities == true do
       add_error(changeset, :type, "Ranking only top/worst tracks is only allowed with 10+ tracks")
@@ -169,7 +169,8 @@ defmodule FunkyABX.Tests.Validators do
       add_error(
         changeset,
         :type,
-        "A test needs to have at least #{min} tracks (reference track excluding)."
+        "A test needs to have at least %{min} tracks (reference track excluding).",
+        min: min
       )
     else
       changeset

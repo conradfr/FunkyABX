@@ -1,5 +1,6 @@
 defmodule FunkyABXWeb.UserAuth do
   use FunkyABXWeb, :verified_routes
+  use Gettext, backend: FunkyABXWeb.Gettext
 
   import Plug.Conn
   import Phoenix.Controller
@@ -223,7 +224,10 @@ defmodule FunkyABXWeb.UserAuth do
     else
       socket =
         socket
-        |> Phoenix.LiveView.put_flash(:error, "You must log in to access this page.")
+        |> Phoenix.LiveView.put_flash(
+          :error,
+          dgettext("user", "You must log in to access this page.")
+        )
         |> Phoenix.LiveView.redirect(to: ~p"/users/log-in")
 
       {:halt, socket}
@@ -238,7 +242,10 @@ defmodule FunkyABXWeb.UserAuth do
     else
       socket =
         socket
-        |> Phoenix.LiveView.put_flash(:error, "You must re-authenticate to access this page.")
+        |> Phoenix.LiveView.put_flash(
+          :error,
+          dgettext("user", "You must re-authenticate to access this page.")
+        )
         |> Phoenix.LiveView.redirect(to: ~p"/users/log-in")
 
       {:halt, socket}
@@ -272,7 +279,7 @@ defmodule FunkyABXWeb.UserAuth do
       conn
     else
       conn
-      |> put_flash(:error, "You must log in to access this page.")
+      |> put_flash(:error, dgettext("user", "You must log in to access this page."))
       |> maybe_store_return_to()
       |> redirect(to: ~p"/users/log-in")
       |> halt()

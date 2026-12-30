@@ -82,7 +82,7 @@ defmodule FunkyABXWeb.CoreComponents do
           type="button"
           class="btn-close btn-sm btn-close-white me-2 m-auto"
           data-bs-dismiss="toast"
-          aria-label="Close"
+          aria-label={dgettext("site", "Close")}
         ></button>
       </div>
     </div>

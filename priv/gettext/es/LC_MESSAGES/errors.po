@@ -100,3 +100,32 @@ msgstr "debe ser mayor o igual a %{number}"
 
 msgid "must be equal to %{number}"
 msgstr "debe ser igual a %{number}"
+
+## From FunkyABX.Tests.Validators
+msgid "Select at least one option."
+msgstr "Selecciona al menos una opción."
+
+msgid "Password can't be empty"
+msgstr "La contraseña no puede estar vacía"
+
+msgid "Ranking only top/worst tracks is only allowed with 10+ tracks"
+msgstr "Clasificar solo las mejores/peores pistas solo es posible a partir de 10 pistas"
+
+msgid "A test needs to have at least %{min} tracks (reference track excluding)."
+msgstr "Un test debe tener al menos %{min} pistas (sin contar la pista de referencia)."
+
+msgid "Only one reference track is allowed."
+msgstr "Solo se permite una pista de referencia."
+
+msgid "This file could not be downloaded or is not an audio file."
+msgstr "Este archivo no se ha podido descargar o no es un archivo de audio."
+
+## From FunkyABX.Accounts.User
+msgid "does not match password"
+msgstr "no coincide con la contraseña"
+
+msgid "must have the @ sign and no spaces"
+msgstr "debe contener el signo @ y ningún espacio"
+
+msgid "did not change"
+msgstr "no ha cambiado"

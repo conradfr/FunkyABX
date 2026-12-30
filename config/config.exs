@@ -93,7 +93,7 @@ config :phoenix, :json_library, Jason
 
 config :funkyabx, FunkyABXWeb.Gettext,
   default_locale: "en",
-  locales: ~w(en fr es ja)
+  locales: ~w(en fr es ja zh)
 
 config :ex_cldr,
   default_locale: "en",

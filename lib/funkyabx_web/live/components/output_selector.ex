@@ -29,7 +29,7 @@ defmodule OutputSelectorComponent do
               <select
                 class="form-select form-select-sm select-output"
                 name="output-select"
-                aria-label="Audio output select"
+                aria-label={dgettext("test", "Audio output select")}
               >
                 <option :for={device <- @devices} value={device.device_id}>
                   {device.label}

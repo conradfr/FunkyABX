@@ -16,7 +16,7 @@ msgstr ""
 msgid "Account Settings"
 msgstr "Configuración de la cuenta"
 
-#: lib/funkyabx_web/live/user_live/settings.ex:90
+#: lib/funkyabx_web/live/user_live/settings.ex:92
 #, elixir-autogen, elixir-format
 msgid "All your tests, results and audio files will be deleted."
 msgstr "Todos tus tests, resultados y archivos de audio serán eliminados."
@@ -26,13 +26,13 @@ msgstr "Todos tus tests, resultados y archivos de audio serán eliminados."
 msgid "Already registered?"
 msgstr "¿Ya estás registrado?"
 
-#: lib/funkyabx_web/live/user_live/settings.ex:175
-#: lib/funkyabx_web/live/user_live/settings.ex:185
+#: lib/funkyabx_web/live/user_live/settings.ex:177
+#: lib/funkyabx_web/live/user_live/settings.ex:187
 #, elixir-autogen, elixir-format
 msgid "An error occurred. Your email address has NOT been updated."
 msgstr "Se produjo un error. Tu dirección de correo electrónico NO ha sido actualizada."
 
-#: lib/funkyabx_web/live/user_live/settings.ex:100
+#: lib/funkyabx_web/live/user_live/settings.ex:102
 #, elixir-autogen, elixir-format
 msgid "Are you sure you want to delete your account and all data associated with?"
 msgstr "¿Estás seguro de que quieres eliminar tu cuenta y todos los datos asociados?"
@@ -42,7 +42,7 @@ msgstr "¿Estás seguro de que quieres eliminar tu cuenta y todos los datos asoc
 msgid "Change email"
 msgstr "Cambiar correo electrónico"
 
-#: lib/funkyabx_web/live/user_live/settings.ex:41
+#: lib/funkyabx_web/live/user_live/settings.ex:43
 #, elixir-autogen, elixir-format
 msgid "Change password"
 msgstr "Cambiar contraseña"
@@ -57,8 +57,8 @@ msgstr "Confirmar contraseña"
 msgid "Create an account"
 msgstr "Crear una cuenta"
 
-#: lib/funkyabx_web/live/user_live/settings.ex:87
-#: lib/funkyabx_web/live/user_live/settings.ex:107
+#: lib/funkyabx_web/live/user_live/settings.ex:89
+#: lib/funkyabx_web/live/user_live/settings.ex:109
 #, elixir-autogen, elixir-format
 msgid "Delete account"
 msgstr "Eliminar cuenta"
@@ -70,6 +70,7 @@ msgstr "¿No tienes una cuenta? Regístrate aquí"
 
 #: lib/funkyabx_web/live/user_live/login.ex:37
 #: lib/funkyabx_web/live/user_live/registration.ex:26
+#: lib/funkyabx_web/live/user_live/settings.ex:29
 #, elixir-autogen, elixir-format
 msgid "Email"
 msgstr "Correo electrónico"
@@ -168,7 +169,111 @@ msgstr "Bienvenido/a %{email}"
 msgid "Your account has been successfully marked for deletion. An email will be sent once confirmed."
 msgstr "Tu cuenta ha sido marcada para su eliminación. Se enviará un correo una vez confirmado."
 
-#: lib/funkyabx_web/live/user_live/settings.ex:168
+#: lib/funkyabx_web/live/user_live/settings.ex:170
 #, elixir-autogen, elixir-format
 msgid "Your email address has been updated."
 msgstr "Tu dirección de correo electrónico ha sido actualizada."
+
+#: lib/funkyabx_web/controllers/user_session_controller.ex:8
+#, elixir-autogen, elixir-format
+msgid "User confirmed successfully."
+msgstr "Usuario confirmado correctamente."
+
+#: lib/funkyabx_web/controllers/user_session_controller.ex:12
+#, elixir-autogen, elixir-format
+msgid "Welcome!"
+msgstr "¡Te damos la bienvenida!"
+
+#: lib/funkyabx_web/controllers/user_session_controller.ex:59
+#, elixir-autogen, elixir-format
+msgid "Password updated successfully!"
+msgstr "¡Contraseña actualizada correctamente!"
+
+#: lib/funkyabx_web/live/user_live/confirmation.ex:59
+#, elixir-autogen, elixir-format
+msgid "Magic link is invalid or it has expired."
+msgstr "El enlace de acceso no es válido o ha caducado."
+
+#: lib/funkyabx_web/live/user_live/registration.ex:89
+#, elixir-autogen, elixir-format
+msgid "Your account has been registered"
+msgstr "Tu cuenta ha sido registrada"
+
+#: lib/funkyabx_web/live/user_live/settings.ex:67
+#, elixir-autogen, elixir-format
+msgid "New password"
+msgstr "Nueva contraseña"
+
+#: lib/funkyabx_web/live/user_live/settings.ex:76
+#, elixir-autogen, elixir-format
+msgid "Confirm new password"
+msgstr "Confirmar la nueva contraseña"
+
+#: lib/funkyabx_web/live/user_live/settings.ex:36
+#, elixir-autogen, elixir-format
+msgid "Change Email"
+msgstr "Cambiar el correo electrónico"
+
+#: lib/funkyabx_web/live/user_live/settings.ex:82
+#, elixir-autogen, elixir-format
+msgid "Save Password"
+msgstr "Guardar la contraseña"
+
+#: lib/funkyabx_web/live/user_live/settings.ex:122
+#, elixir-autogen, elixir-format
+msgid "Email changed successfully."
+msgstr "Correo electrónico cambiado correctamente."
+
+#: lib/funkyabx_web/live/user_live/settings.ex:125
+#, elixir-autogen, elixir-format
+msgid "Email change link is invalid or it has expired."
+msgstr "El enlace de cambio de correo electrónico no es válido o ha caducado."
+
+#: lib/funkyabx_web/user_auth.ex:227
+#: lib/funkyabx_web/user_auth.ex:276
+#, elixir-autogen, elixir-format
+msgid "You must log in to access this page."
+msgstr "Debes iniciar sesión para acceder a esta página."
+
+#: lib/funkyabx_web/user_auth.ex:242
+#, elixir-autogen, elixir-format
+msgid "You must re-authenticate to access this page."
+msgstr "Debes volver a iniciar sesión para acceder a esta página."
+
+#: lib/funkyabx/accounts/user_notifier.ex:28
+#: lib/funkyabx/accounts/user_notifier.ex:42
+#, elixir-autogen, elixir-format
+msgid "Log in instructions"
+msgstr "Instrucciones para iniciar sesión"
+
+#: lib/funkyabx/accounts/user_notifier.ex:29
+#: lib/funkyabx/accounts/user_notifier.ex:43
+#, elixir-autogen, elixir-format
+msgid "Hi %{email},"
+msgstr "Hola %{email}:"
+
+#: lib/funkyabx/accounts/user_notifier.ex:31
+#, elixir-autogen, elixir-format
+msgid "Your account on FunkyABX has been registered."
+msgstr "Tu cuenta en FunkyABX ha sido registrada."
+
+#: lib/funkyabx/accounts/user_notifier.ex:33
+#, elixir-autogen, elixir-format
+msgid "You can log in using your email and password, or use the link below:"
+msgstr "Puedes iniciar sesión con tu correo electrónico y contraseña, o usar el siguiente enlace:"
+
+#: lib/funkyabx/accounts/user_notifier.ex:45
+#, elixir-autogen, elixir-format
+msgid "You can log into your account by visiting the URL below:"
+msgstr "Puedes acceder a tu cuenta visitando el siguiente enlace:"
+
+#: lib/funkyabx/accounts/user_notifier.ex:49
+#, elixir-autogen, elixir-format
+msgid "If you didn't request this email, please ignore this."
+msgstr "Si no has solicitado este correo, ignóralo."
+
+#: lib/funkyabx/accounts/user_notifier.ex:36
+#: lib/funkyabx/accounts/user_notifier.ex:51
+#, elixir-autogen, elixir-format
+msgid "Regards,"
+msgstr "Saludos,"

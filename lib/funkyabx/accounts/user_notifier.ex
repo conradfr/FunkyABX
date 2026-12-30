@@ -1,4 +1,6 @@
 defmodule FunkyABX.Accounts.UserNotifier do
+  use Gettext, backend: FunkyABXWeb.Gettext
+
   alias FunkyABX.Notifier.Email
 
   #  @doc """
@@ -23,30 +25,30 @@ defmodule FunkyABX.Accounts.UserNotifier do
   Deliver instructions to log in with a magic link.
   """
   def deliver_login_instructions(user, url) do
-    Email.deliver(user.email, "Log in instructions", """
-      Hi #{user.email},
+    Email.deliver(user.email, dgettext("user", "Log in instructions"), """
+      #{dgettext("user", "Hi %{email},", email: user.email)}
 
-      Your account on FunkyABX has been registered.
+      #{dgettext("user", "Your account on FunkyABX has been registered.")}
 
-      You can log using your email and password, or use the kink below:
+      #{dgettext("user", "You can log in using your email and password, or use the link below:")}
       #{url}
 
-      Regards,
+      #{dgettext("user", "Regards,")}
       FunkyABX
     """)
   end
 
   def deliver_magic_link_instructions(user, url) do
-    Email.deliver(user.email, "Log in instructions", """
-      Hi #{user.email},
+    Email.deliver(user.email, dgettext("user", "Log in instructions"), """
+      #{dgettext("user", "Hi %{email},", email: user.email)}
 
-      You can log into your account by visiting the URL below:
+      #{dgettext("user", "You can log into your account by visiting the URL below:")}
 
       #{url}
 
-      If you didn't request this email, please ignore this.
+      #{dgettext("user", "If you didn't request this email, please ignore this.")}
 
-      Regards,
+      #{dgettext("user", "Regards,")}
       FunkyABX
     """)
   end

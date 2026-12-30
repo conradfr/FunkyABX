@@ -35,6 +35,7 @@ funkyabx-*.tar
 /priv/static/uploads/
 /priv/static/temp/
 /priv/static/flac/
+/priv/static/images/flags/*.svg
 
 /priv/cert/
 /priv/hero_icons/

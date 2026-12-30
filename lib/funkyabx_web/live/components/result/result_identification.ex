@@ -119,7 +119,7 @@ defmodule FunkyABXWeb.TestResultIdentificationComponent do
               <%= if (j == 0) do %>
                 <div class="my-1 d-flex flex-wrap align-items-center justify-content-end">
                   <div class="p-1 ps-0 text-end text-body-secondary">
-                    <small>Mostly identified as</small>
+                    <small>{dgettext("test", "Mostly identified as")}</small>
                   </div>
                   <div class="p-1 ps-0 text-end text-truncate">
                     <i class={[
@@ -144,7 +144,7 @@ defmodule FunkyABXWeb.TestResultIdentificationComponent do
                   class="track-guess d-flex align-items-center justify-content-end"
                 >
                   <div class="p-1 ps-0 text-end text-body-secondary">
-                    <small>Identified as</small>
+                    <small>{dgettext("test", "Identified as")}</small>
                   </div>
                   <div class="p-1 ps-0 text-end text-truncate">
                     <i class={[

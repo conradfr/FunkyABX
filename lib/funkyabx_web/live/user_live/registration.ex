@@ -49,7 +49,10 @@ defmodule FunkyABXWeb.UserLive.Registration do
             </div>
 
             <div class="mb-3">
-              <.button phx-disable-with="Creating account..." class="btn btn-primary">
+              <.button
+                phx-disable-with={dgettext("site", "Creating account...")}
+                class="btn btn-primary"
+              >
                 {dgettext("user", "Create an account")}
               </.button>
             </div>
@@ -86,7 +89,7 @@ defmodule FunkyABXWeb.UserLive.Registration do
          socket
          |> put_flash(
            :info,
-           "Your account has been registered"
+           dgettext("user", "Your account has been registered")
          )
          |> push_navigate(to: ~p"/users/log-in")}
 

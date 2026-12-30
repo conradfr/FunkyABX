@@ -36,7 +36,9 @@ defmodule FunkyABXWeb.TestListLive do
                 <% end %>
               </td>
               <%= unless test.type == :listening do %>
-                <td class="text-center"><.link href={~p"/results/#{test.slug}"}>results</.link></td>
+                <td class="text-center">
+                  <.link href={~p"/results/#{test.slug}"}>{dgettext("site", "results")}</.link>
+                </td>
               <% else %>
                 <td class="text-center">-</td>
               <% end %>

@@ -34,7 +34,7 @@ defmodule FunkyABXWeb.TestResultsLive do
                   phx-hook="TestResults"
                   data-testid={@test.id}
                 >
-                  {@test.title}
+                  {if(@test.local, do: dgettext("test", "Local test"), else: @test.title)}
                 </h3>
                 <h5 :if={@test.author != nil} class="header-funky-simple">
                   {dgettext("test", "By %{author}", author: @test.author)}

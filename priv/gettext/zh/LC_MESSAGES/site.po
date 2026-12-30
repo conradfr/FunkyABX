@@ -1,0 +1,494 @@
+## "msgid"s in this file come from POT (.pot) files.
+###
+### Do not add, change, or remove "msgid"s manually here as
+### they're tied to the ones in the corresponding POT file
+### (with the same domain).
+###
+### Use "mix gettext.extract --merge" or "mix gettext.merge"
+### to merge POT files into PO files.
+msgid ""
+msgstr ""
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: lib/funkyabx_web/controllers/page_html/index.html.heex:57
+#, elixir-autogen, elixir-format
+msgid "%{global_count} tests created so far..."
+msgstr "目前已创建 %{global_count} 个测试..."
+
+#: lib/funkyabx_web/controllers/page_html/index.html.heex:51
+#, elixir-autogen, elixir-format
+msgid "%{tests} tests and %{local_tests} local tests"
+msgstr "%{tests} 个测试和 %{local_tests} 个本地测试"
+
+#: lib/funkyabx_web/live/gallery_live.ex:42
+#, elixir-autogen, elixir-format
+msgid "ABX tests"
+msgstr "ABX 测试"
+
+#: lib/funkyabx_web/components/layouts/_footer.html.heex:6
+#: lib/funkyabx_web/controllers/page_html/about.html.heex:2
+#, elixir-autogen, elixir-format
+msgid "About"
+msgstr "关于"
+
+#: lib/funkyabx_web/live/test_form_live.ex:334
+#: lib/funkyabx_web/live/test_form_live.ex:346
+#: lib/funkyabx_web/live/test_form_live.ex:359
+#: lib/funkyabx_web/live/test_form_live.ex:1031
+#, elixir-autogen, elixir-format
+msgid "Are you sure?"
+msgstr "确定吗？"
+
+#: lib/funkyabx_web/controllers/page_html/about.html.heex:16
+#, elixir-autogen, elixir-format
+msgid "Audio files are uploaded to the cloud provider <a target=\"_blank\" href=\"https://www.scaleway.com/\">Scaleway</a> in Paris, France. Files are deleted when a test is deleted."
+msgstr "音频文件会上传到位于法国巴黎的云服务商 <a target=\"_blank\" href=\"https://www.scaleway.com/\">Scaleway</a>。删除测试时，文件也会一并删除。"
+
+#: lib/funkyabx_web/live/gallery_live.ex:26
+#, elixir-autogen, elixir-format
+msgid "Audio tests"
+msgstr "音频测试"
+
+#: lib/funkyabx_web/live/components/invitation.ex:91
+#, elixir-autogen, elixir-format
+msgid "Check results"
+msgstr "查看结果"
+
+#: lib/funkyabx_web/controllers/page_html/index.html.heex:68
+#, elixir-autogen, elixir-format
+msgid "Choose the best kind of test for you:<br>stars, ranking, recognition, abx..."
+msgstr "选择最适合您的测试类型：<br>星级评分、排名、识别、ABX..."
+
+#: lib/funkyabx_web/components/core_components.ex:85
+#: lib/funkyabx_web/components/layouts/_navbar.html.heex:29
+#: lib/funkyabx_web/live/components/bs_modal.ex:21
+#: lib/funkyabx_web/live/components/bs_modal.ex:33
+#, elixir-autogen, elixir-format
+msgid "Close"
+msgstr "关闭"
+
+#: lib/funkyabx_web/controllers/page_html/contact.html.heex:49
+#, elixir-autogen, elixir-format
+msgid "Comments, ideas, suggestions, bot spam..."
+msgstr "评论、想法、建议、机器人垃圾信息..."
+
+#: lib/funkyabx_web/components/layouts/_navbar.html.heex:75
+#: lib/funkyabx_web/controllers/page_html/contact.html.heex:2
+#, elixir-autogen, elixir-format
+msgid "Contact"
+msgstr "联系我们"
+
+#: lib/funkyabx_web/controllers/page_html/about.html.heex:23
+#, elixir-autogen, elixir-format
+msgid "Cookies are used to store a test identifier when it's created without an account, and store visitor's choices when a test is taken."
+msgstr "Cookie 用于在未登录创建测试时保存测试标识符，以及在参与测试时保存访客的选择。"
+
+#: lib/funkyabx_web/live/components/invitation.ex:72
+#: lib/funkyabx_web/live/test_form_live.ex:156
+#: lib/funkyabx_web/live/test_form_live.ex:190
+#: lib/funkyabx_web/live/test_form_live.ex:218
+#: lib/funkyabx_web/live/test_form_live.ex:260
+#: lib/funkyabx_web/live/test_form_live.ex:290
+#, elixir-autogen, elixir-format
+msgid "Copy to clipboard"
+msgstr "复制到剪贴板"
+
+#: lib/funkyabx_web/controllers/page_html/index.html.heex:87
+#, elixir-autogen, elixir-format
+msgid "Create a local test »"
+msgstr "创建本地测试 »"
+
+#: lib/funkyabx_web/controllers/page_html/index.html.heex:29
+#, elixir-autogen, elixir-format
+msgid "Create a test"
+msgstr "创建测试"
+
+#: lib/funkyabx_web/controllers/page_html/index.html.heex:75
+#: lib/funkyabx_web/controllers/page_html/index.html.heex:97
+#, elixir-autogen, elixir-format
+msgid "Create a test »"
+msgstr "创建测试 »"
+
+#: lib/funkyabx_web/controllers/page_html/index.html.heex:22
+#, elixir-autogen, elixir-format
+msgid "Create shoutouts to rank your favorite compressors, eqs, saturation plugins, microphones, instruments, etc ... or even whole mixes!"
+msgstr "创建对比测试，为您喜爱的压缩器、均衡器、饱和插件、麦克风、乐器等排名...甚至是整首混音！"
+
+#: lib/funkyabx_web/controllers/page_html/index.html.heex:8
+#, elixir-autogen, elixir-format
+msgid "Demo screenshot"
+msgstr "演示截图"
+
+#: lib/funkyabx_web/controllers/page_html/donate.html.heex:2
+#, elixir-autogen, elixir-format
+msgid "Donate"
+msgstr "捐赠"
+
+#: lib/funkyabx_web/controllers/page_html/donate.html.heex:20
+#, elixir-autogen, elixir-format
+msgid "Donate on Paypal"
+msgstr "通过 PayPal 捐赠"
+
+#: lib/funkyabx_web/live/user_live/login.ex:78
+#, elixir-autogen, elixir-format
+msgid "Email"
+msgstr "邮箱"
+
+#: lib/funkyabx_web/controllers/page_html/contact.html.heex:34
+#, elixir-autogen, elixir-format
+msgid "Email:"
+msgstr "邮箱："
+
+#: lib/funkyabx_web/components/layouts/_navbar.html.heex:66
+#, elixir-autogen, elixir-format
+msgid "FAQ"
+msgstr "常见问题"
+
+#: lib/funkyabx_web/controllers/page_html/about.html.heex:39
+#, elixir-autogen, elixir-format
+msgid "For more information, read the <a href=\"%{faq_url}\">FAQ</a>"
+msgstr "了解更多信息，请阅读<a href=\"%{faq_url}\">常见问题</a>"
+
+#: lib/funkyabx_web/controllers/page_html/index.html.heex:106
+#, elixir-autogen, elixir-format
+msgid "From the gallery"
+msgstr "来自测试库"
+
+#: lib/funkyabx_web/controllers/page_html/donate.html.heex:7
+#, elixir-autogen, elixir-format
+msgid "FunkyABX is a free service but storing and serving audio files is actually not free."
+msgstr "FunkyABX 是免费服务，但存储和提供音频文件其实并不免费。"
+
+#: lib/funkyabx_web/controllers/page_html/about.html.heex:8
+#, elixir-autogen, elixir-format
+msgid "FunkyABX is a independent website to make audio blind tests, made in Paris, France by <a target=\"_blank\" href=\"http://www.funkybits.fr/\">Funkybits</a>."
+msgstr "FunkyABX 是一个用于制作音频盲测的独立网站，由 <a target=\"_blank\" href=\"http://www.funkybits.fr/\">Funkybits</a> 在法国巴黎制作。"
+
+#: lib/funkyabx_web/components/layouts/_navbar.html.heex:46
+#: lib/funkyabx_web/live/gallery_live.ex:171
+#, elixir-autogen, elixir-format
+msgid "Public tests"
+msgstr "公开测试"
+
+#: lib/funkyabx_web/controllers/page_html/donate.html.heex:26
+#: lib/funkyabx_web/controllers/page_html/donate.html.heex:27
+#, elixir-autogen, elixir-format
+msgid "Got spare change?"
+msgstr "有零钱吗？"
+
+#: lib/funkyabx_web/components/layouts/_navbar.html.heex:35
+#, elixir-autogen, elixir-format
+msgid "Home"
+msgstr "首页"
+
+#: lib/funkyabx_web/controllers/page_html/donate.html.heex:13
+#, elixir-autogen, elixir-format
+msgid "If you like this app you can support it with your hard-earned money :)"
+msgstr "如果您喜欢这个应用，可以用您的血汗钱支持它 :)"
+
+#: lib/funkyabx_web/controllers/page_html/index.html.heex:94
+#, elixir-autogen, elixir-format
+msgid "Invitations"
+msgstr "邀请"
+
+#: lib/funkyabx_web/controllers/page_html/index.html.heex:95
+#, elixir-autogen, elixir-format
+msgid "Invites people<br>and view their results"
+msgstr "邀请他人参与<br>并查看他们的结果"
+
+#: lib/funkyabx_web/live/gallery_live.ex:56
+#, elixir-autogen, elixir-format
+msgid "Listening"
+msgstr "试听"
+
+#: lib/funkyabx_web/controllers/page_html/index.html.heex:81
+#, elixir-autogen, elixir-format
+msgid "Local tests"
+msgstr "本地测试"
+
+#: lib/funkyabx_web/live/local_test_form_live.ex:33
+#, elixir-autogen, elixir-format
+msgid "Local tests are ephemeral tests that can't be shared and are using your files locally."
+msgstr "本地测试是临时测试，无法分享，并且直接使用您本地的文件。"
+
+#: lib/funkyabx_web/components/layouts/_navbar.html.heex:23
+#, elixir-autogen, elixir-format
+msgid "Menu"
+msgstr "菜单"
+
+#: lib/funkyabx_web/controllers/page_html/contact.html.heex:44
+#, elixir-autogen, elixir-format
+msgid "Message*:"
+msgstr "留言*："
+
+#: lib/funkyabx_web/components/layouts/_navbar.html.heex:62
+#, elixir-autogen, elixir-format
+msgid "More"
+msgstr "更多"
+
+#: lib/funkyabx_web/live/components/invitation.ex:21
+#: lib/funkyabx_web/live/components/invitation.ex:24
+#, elixir-autogen, elixir-format
+msgid "Name"
+msgstr "名称"
+
+#: lib/funkyabx_web/live/components/invitation.ex:21
+#: lib/funkyabx_web/live/components/invitation.ex:24
+#, elixir-autogen, elixir-format
+msgid "Name or email"
+msgstr "名称或邮箱"
+
+#: lib/funkyabx_web/controllers/page_html/contact.html.heex:28
+#, elixir-autogen, elixir-format
+msgid "Name*:"
+msgstr "名称*："
+
+#: lib/funkyabx_web/components/layouts/_navbar.html.heex:42
+#, elixir-autogen, elixir-format
+msgid "New local test"
+msgstr "新建本地测试"
+
+#: lib/funkyabx_web/components/layouts/_navbar.html.heex:38
+#: lib/funkyabx_web/components/menu/user_tests_menu.ex:110
+#, elixir-autogen, elixir-format
+msgid "New test"
+msgstr "新建测试"
+
+#: lib/funkyabx_web/live/gallery_live.ex:148
+#: lib/funkyabx_web/live/gallery_live.ex:152
+#, elixir-autogen, elixir-format
+msgid "Next"
+msgstr "下一页"
+
+#: lib/funkyabx_web/controllers/page_html/about.html.heex:28
+#, elixir-autogen, elixir-format
+msgid "No data usage is collected or sold."
+msgstr "我们不会收集或出售任何使用数据。"
+
+#: lib/funkyabx_web/live/test_form_live.ex:166
+#: lib/funkyabx_web/live/test_form_live.ex:200
+#: lib/funkyabx_web/live/test_form_live.ex:230
+#: lib/funkyabx_web/live/test_form_live.ex:270
+#: lib/funkyabx_web/live/test_form_live.ex:304
+#, elixir-autogen, elixir-format
+msgid "Open in a new tab"
+msgstr "在新标签页中打开"
+
+#: lib/funkyabx_web/controllers/page_html/contact.html.heex:38
+#, elixir-autogen, elixir-format
+msgid "Optional"
+msgstr "可选"
+
+#: lib/funkyabx_web/live/test_form_live.ex:839
+#, elixir-autogen, elixir-format
+msgid "Or drag and drop files here"
+msgstr "或将文件拖放到此处"
+
+#: lib/funkyabx_web/live/gallery_live.ex:137
+#: lib/funkyabx_web/live/gallery_live.ex:141
+#, elixir-autogen, elixir-format
+msgid "Previous"
+msgstr "上一页"
+
+#: lib/funkyabx_web/live/test_form_live.ex:1064
+#, elixir-autogen, elixir-format
+msgid "Reference / unprocessed track that will not be part of the test but playable alongside the others."
+msgstr "参考/未处理的音轨，不参与测试，但可与其他音轨一同播放。"
+
+#: lib/funkyabx_web/controllers/page_html/contact.html.heex:61
+#, elixir-autogen, elixir-format
+msgid "Send"
+msgstr "发送"
+
+#: lib/funkyabx_web/live/test_form_live.ex:1112
+#, elixir-autogen, elixir-format
+msgid "Send an invitation"
+msgstr "发送邀请"
+
+#: lib/funkyabx_web/controllers/page_html/about.html.heex:31
+#, elixir-autogen, elixir-format
+msgid "Source code of this project is available <a target=\"_blank\" href=\"https://github.com/conradfr/FunkyABX\">on Github</a>."
+msgstr "本项目的源代码可<a target=\"_blank\" href=\"https://github.com/conradfr/FunkyABX\">在 Github 上</a>获取。"
+
+#: lib/funkyabx_web/components/layouts/_navbar.html.heex:70
+#, elixir-autogen, elixir-format
+msgid "Support the site"
+msgstr "支持本站"
+
+#: lib/funkyabx_web/controllers/page_html/index.html.heex:40
+#, elixir-autogen, elixir-format
+msgid "Take the demo test"
+msgstr "参与演示测试"
+
+#: lib/funkyabx_web/controllers/page_html/index.html.heex:143
+#, elixir-autogen, elixir-format
+msgid "Take the test"
+msgstr "参与测试"
+
+#: lib/funkyabx_web/components/menu/user_tests_menu.ex:41
+#, elixir-autogen, elixir-format
+msgid "Test played"
+msgstr "测试已播放"
+
+#: lib/funkyabx_web/controllers/page_html/index.html.heex:65
+#, elixir-autogen, elixir-format
+msgid "Test type"
+msgstr "测试类型"
+
+#: lib/funkyabx_web/live/gallery_live.ex:131
+#, elixir-autogen, elixir-format
+msgid "Tests pagination"
+msgstr "测试分页"
+
+#: lib/funkyabx_web/live/test_form_live.ex:868
+#, elixir-autogen, elixir-format
+msgid "The file will be downloaded once you submit, not served from the original url"
+msgstr "文件将在您提交后下载，而不是从原始网址直接提供"
+
+#: lib/funkyabx_web/controllers/error_html/404.html.heex:7
+#, elixir-autogen, elixir-format
+msgid "This page does not exist or has been deleted."
+msgstr "此页面不存在或已被删除。"
+
+#: lib/funkyabx_web/live/components/test/track_abx.ex:82
+#, elixir-autogen, elixir-format
+msgid "Track %{choice}"
+msgstr "音轨 %{choice}"
+
+#: lib/funkyabx_web/controllers/page_html/index.html.heex:136
+#: lib/funkyabx_web/live/gallery_live.ex:94
+#, elixir-autogen, elixir-format
+msgid "Tracks:"
+msgstr "音轨："
+
+#: lib/funkyabx_web/live/local_test_form_live.ex:411
+#: lib/funkyabx_web/live/test_form_live.ex:1100
+#, elixir-autogen, elixir-format
+msgid "Updating ..."
+msgstr "正在更新..."
+
+#: lib/funkyabx_web/live/test_form_live.ex:130
+#, elixir-autogen, elixir-format
+msgid "Use rotate=0 and loop=0 to set rotating and looping as off by default"
+msgstr "使用 rotate=0 和 loop=0 可将轮换和循环默认设为关闭"
+
+#: lib/funkyabx_web/controllers/page_html/index.html.heex:83
+#, elixir-autogen, elixir-format
+msgid "Use your local files to create an ephemeral shoutout in seconds"
+msgstr "使用本地文件，几秒钟即可创建临时对比测试"
+
+#: lib/funkyabx_web/live/gallery_live.ex:116
+#, elixir-autogen, elixir-format
+msgid "View test"
+msgstr "查看测试"
+
+#: lib/funkyabx_web/controllers/page_controller.ex:66
+#, elixir-autogen, elixir-format
+msgid "Your message has been sent."
+msgstr "您的消息已发送。"
+
+#: lib/funkyabx_web/controllers/page_html/index.html.heex:34
+#, elixir-autogen, elixir-format
+msgid "or create a local test"
+msgstr "或创建本地测试"
+
+#: lib/funkyabx_web/controllers/page_html/index.html.heex:44
+#, elixir-autogen, elixir-format
+msgid "or take the ABX demo test"
+msgstr "或参与 ABX 演示测试"
+
+#: lib/funkyabx_web/components/menu/user_tests_menu.ex:25
+#: lib/funkyabx_web/live/test_list_live.ex:11
+#: lib/funkyabx_web/live/test_list_live.ex:68
+#, elixir-autogen, elixir-format
+msgid "My tests"
+msgstr "我的测试"
+
+#: lib/funkyabx_web/components/menu/user_tests_menu.ex:120
+#, elixir-autogen, elixir-format
+msgid "All my tests"
+msgstr "我的所有测试"
+
+#: lib/funkyabx_web/components/menu/taken_tests_menu.ex:50
+#, elixir-autogen, elixir-format
+msgid "No test taken (yet !)"
+msgstr "（还）没有参与过测试！"
+
+#: lib/funkyabx_web/components/menu/user_tests_menu.ex:98
+#, elixir-autogen, elixir-format
+msgid "No tests (yet!)"
+msgstr "（还）没有测试！"
+
+#: lib/funkyabx_web/components/menu/taken_tests_menu.ex:21
+#, elixir-autogen, elixir-format
+msgid "Tests taken"
+msgstr "参与过的测试"
+
+#: lib/funkyabx_web/components/menu/user_tests_menu.ex:53
+#: lib/funkyabx_web/components/menu/user_tests_menu.ex:75
+#, elixir-autogen, elixir-format
+msgid "edit"
+msgstr "编辑"
+
+#: lib/funkyabx_web/components/menu/taken_tests_menu.ex:41
+#: lib/funkyabx_web/components/menu/user_tests_menu.ex:63
+#: lib/funkyabx_web/components/menu/user_tests_menu.ex:67
+#: lib/funkyabx_web/components/menu/user_tests_menu.ex:85
+#: lib/funkyabx_web/components/menu/user_tests_menu.ex:89
+#: lib/funkyabx_web/live/test_list_live.ex:40
+#, elixir-autogen, elixir-format
+msgid "results"
+msgstr "结果"
+
+#: lib/funkyabx_web/components/layouts/_navbar.html.heex:4
+#, elixir-autogen, elixir-format
+msgid "Peace"
+msgstr "和平"
+
+#: lib/funkyabx_web/components/layouts/root.html.heex:8
+#, elixir-autogen, elixir-format
+msgid "AB(X) blind tests and audio shoutouts"
+msgstr "AB(X) 盲测与音频对比"
+
+#: lib/funkyabx_web/components/layouts/embed.html.heex:7
+#: lib/funkyabx_web/components/layouts/embed_player.html.heex:7
+#, elixir-autogen, elixir-format
+msgid "ABX & audio blind tests"
+msgstr "ABX 与音频盲测"
+
+#: lib/funkyabx_web/controllers/error_html/500.html.heex:7
+#, elixir-autogen, elixir-format
+msgid "Internal server error :("
+msgstr "服务器内部错误 :("
+
+#: lib/funkyabx_web/controllers/page_controller.ex:70
+#: lib/funkyabx_web/controllers/page_controller.ex:75
+#: lib/funkyabx_web/controllers/page_controller.ex:79
+#, elixir-autogen, elixir-format
+msgid "Sorry, an error has occurred. Please try again."
+msgstr "抱歉，发生错误。请重试。"
+
+#: lib/funkyabx_web/live/components/comments.ex:126
+#: lib/funkyabx_web/live/test_form_live.ex:1091
+#: lib/funkyabx_web/live/user_live/settings.ex:81
+#, elixir-autogen, elixir-format
+msgid "Saving..."
+msgstr "正在保存..."
+
+#: lib/funkyabx_web/live/user_live/settings.ex:35
+#, elixir-autogen, elixir-format
+msgid "Changing..."
+msgstr "正在更改..."
+
+#: lib/funkyabx_web/live/user_live/confirmation.ex:26
+#: lib/funkyabx_web/live/user_live/confirmation.ex:33
+#: lib/funkyabx_web/live/user_live/confirmation.ex:38
+#, elixir-autogen, elixir-format
+msgid "Logging in..."
+msgstr "正在登录..."
+
+#: lib/funkyabx_web/live/user_live/registration.ex:52
+#, elixir-autogen, elixir-format
+msgid "Creating account..."
+msgstr "正在创建账户..."

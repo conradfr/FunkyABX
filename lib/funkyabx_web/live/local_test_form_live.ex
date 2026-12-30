@@ -57,106 +57,6 @@ defmodule FunkyABXWeb.LocalTestFormLive do
                 {dgettext("test", "Blind test")}
                 {error_tag(f, :type)}
               </div>
-              <div class="fs-8 mb-2 text-body-secondary ms-4 mb-1">
-                <i class="bi bi-info-circle"></i>&nbsp;&nbsp;Select at least one option
-              </div>
-              <div class="form-check">
-                <.input
-                  field={f[:rating]}
-                  type="checkbox"
-                  label={dgettext("test", "Rating")}
-                  disabled={get_field(@changeset, :type) !== :regular}
-                />
-
-                <div class="form-check mt-2 ms-4">
-                  <label class="form-check-label">
-                    <input
-                      type="radio"
-                      name={input_name(f, :regular_type)}
-                      class="form-check-input"
-                      value="pick"
-                      checked={get_field(@changeset, :regular_type) == :pick}
-                      disabled={
-                        get_field(@changeset, :rating) != true or
-                          get_field(@changeset, :type) !== :regular
-                      }
-                    />
-                    {dgettext("test", "Picking")}
-                  </label>
-                  <div class="form-text mb-2">
-                    {dgettext("test", "You will have to pick their preferred track")}
-                  </div>
-                </div>
-
-                <div class="form-check ms-4">
-                  <label class="form-check-label">
-                    <input
-                      type="radio"
-                      name={input_name(f, :regular_type)}
-                      class="form-check-input"
-                      value="star"
-                      checked={get_field(@changeset, :regular_type) == :star}
-                      disabled={
-                        get_field(@changeset, :rating) != true or
-                          get_field(@changeset, :type) !== :regular
-                      }
-                    />
-                    {dgettext("test", "Stars")}
-                  </label>
-                  <div class="form-text mb-2">
-                    {dgettext(
-                      "test",
-                      "Each track will have a 1-5 star rating (usually NOT the best choice !)"
-                    )}
-                  </div>
-                </div>
-
-                <div class="form-check ms-4">
-                  <label class="form-check-label">
-                    <input
-                      type="radio"
-                      name={input_name(f, :regular_type)}
-                      class="form-check-input"
-                      value="rank"
-                      checked={get_field(@changeset, :regular_type) == :rank}
-                      disabled={
-                        get_field(@changeset, :rating) != true or
-                          get_field(@changeset, :type) !== :regular
-                      }
-                    />
-                    {dgettext("test", "Ranking")}
-                  </label>
-                  <div class="form-text mb-2">
-                    {dgettext("test", "You will be asked to rank the tracks")}
-                  </div>
-                  <div>
-                    <.input
-                      field={f[:ranking_only_extremities]}
-                      type="checkbox"
-                      label={dgettext("test", "Only rank the top/bottom three tracks")}
-                      disabled={
-                        get_field(@changeset, :rating) != true or
-                          get_field(@changeset, :type) !== :regular or
-                          Kernel.length(get_field(@changeset, :tracks)) < 10
-                      }
-                    />
-                    <div class="form-text mb-2">
-                      {dgettext("test", "Only for tests with 10+ tracks")}
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="form-check">
-                <.input
-                  field={f[:identification]}
-                  type="checkbox"
-                  label={dgettext("test", "Recognition test")}
-                  disabled={get_field(@changeset, :type) !== :regular}
-                />
-                <div class="form-text mb-2">
-                  {dgettext("test", "People will have to identify the anonymized tracks")}
-                </div>
-              </div>
 
               <div class="form-check disabled mt-4 mb-2">
                 <label class="form-check-label">
@@ -172,29 +72,6 @@ defmodule FunkyABXWeb.LocalTestFormLive do
                 </label>
                 <div class="form-text mb-2">
                   {dgettext("test", "People will have to guess which track is cloned for n rounds")}
-                </div>
-                <div class="row ms-0 mb-1">
-                  <label for="test[nb_of_rounds]" class="col-6 col-sm-4 col-form-label ps-0">
-                    {dgettext("test", "Number of rounds:")}
-                  </label>
-                  <div class="col-6 col-sm-2">
-                    <.input
-                      field={f[:nb_of_rounds]}
-                      type="number"
-                      class="form-control"
-                      title={dgettext("test", "Must be between be 1 to 10")}
-                      required={get_field(@changeset, :type) == :abx}
-                      disabled={get_field(@changeset, :type) !== :abx}
-                    />
-                  </div>
-                </div>
-                <div class="mt-2 ms-0 mb-3">
-                  <.input
-                    field={f[:anonymized_track_title]}
-                    type="checkbox"
-                    label={dgettext("test", "Hide tracks' title")}
-                    disabled={get_field(@changeset, :type) !== :abx}
-                  />
                 </div>
               </div>
 
@@ -213,6 +90,141 @@ defmodule FunkyABXWeb.LocalTestFormLive do
               </div>
             </div>
           </fieldset>
+        </div>
+        <div :if={get_field(@changeset, :type) != :listening} class="col-md-6 col-sm-12">
+          <h4 class="mt-1 header-typographica">{dgettext("test", "Test options")}</h4>
+
+          <div :if={get_field(@changeset, :type) == :regular} class="form-unit px-3 py-3 rounded-3">
+            <div class="fs-8 mb-2 text-body-secondary ms-4 mb-1">
+              <i class="bi bi-info-circle"></i>&nbsp;&nbsp;{dgettext(
+                "test",
+                "Select at least one option"
+              )}
+            </div>
+            <div class="form-check">
+              <.input
+                field={f[:rating]}
+                type="checkbox"
+                label={dgettext("test", "Rating")}
+                disabled={get_field(@changeset, :type) !== :regular}
+              />
+
+              <div class="form-check mt-2 ms-4">
+                <label class="form-check-label">
+                  <input
+                    type="radio"
+                    name={input_name(f, :regular_type)}
+                    class="form-check-input"
+                    value="pick"
+                    checked={get_field(@changeset, :regular_type) == :pick}
+                    disabled={
+                      get_field(@changeset, :rating) != true or
+                        get_field(@changeset, :type) !== :regular
+                    }
+                  />
+                  {dgettext("test", "Picking")}
+                </label>
+                <div class="form-text mb-2">
+                  {dgettext("test", "You will have to pick their preferred track")}
+                </div>
+              </div>
+
+              <div class="form-check ms-4">
+                <label class="form-check-label">
+                  <input
+                    type="radio"
+                    name={input_name(f, :regular_type)}
+                    class="form-check-input"
+                    value="star"
+                    checked={get_field(@changeset, :regular_type) == :star}
+                    disabled={
+                      get_field(@changeset, :rating) != true or
+                        get_field(@changeset, :type) !== :regular
+                    }
+                  />
+                  {dgettext("test", "Stars")}
+                </label>
+                <div class="form-text mb-2">
+                  {dgettext(
+                    "test",
+                    "Each track will have a 1-5 star rating (usually NOT the best choice !)"
+                  )}
+                </div>
+              </div>
+
+              <div class="form-check ms-4">
+                <label class="form-check-label">
+                  <input
+                    type="radio"
+                    name={input_name(f, :regular_type)}
+                    class="form-check-input"
+                    value="rank"
+                    checked={get_field(@changeset, :regular_type) == :rank}
+                    disabled={
+                      get_field(@changeset, :rating) != true or
+                        get_field(@changeset, :type) !== :regular
+                    }
+                  />
+                  {dgettext("test", "Ranking")}
+                </label>
+                <div class="form-text mb-2">
+                  {dgettext("test", "You will be asked to rank the tracks")}
+                </div>
+                <div>
+                  <.input
+                    field={f[:ranking_only_extremities]}
+                    type="checkbox"
+                    label={dgettext("test", "Only rank the top/bottom three tracks")}
+                    disabled={
+                      get_field(@changeset, :rating) != true or
+                        get_field(@changeset, :type) !== :regular or
+                        Kernel.length(get_field(@changeset, :tracks)) < 10
+                    }
+                  />
+                  <div class="form-text mb-2">
+                    {dgettext("test", "Only for tests with 10+ tracks")}
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="form-check">
+              <.input
+                field={f[:identification]}
+                type="checkbox"
+                label={dgettext("test", "Recognition test")}
+                disabled={get_field(@changeset, :type) !== :regular}
+              />
+              <div class="form-text mb-2">
+                {dgettext("test", "People will have to identify the anonymized tracks")}
+              </div>
+            </div>
+          </div>
+
+          <div :if={get_field(@changeset, :type) == :abx} class="form-unit px-3 py-3 rounded-3">
+            <div class="row ms-0 mb-1">
+              <label for="test[nb_of_rounds]" class="col-6 col-sm-4 col-form-label ps-0">
+                {dgettext("test", "Number of rounds:")}
+              </label>
+              <div class="col-6 col-sm-2">
+                <.input
+                  field={f[:nb_of_rounds]}
+                  type="number"
+                  class="form-control"
+                  title={dgettext("test", "Must be between be 1 to 10")}
+                  required={get_field(@changeset, :type) == :abx}
+                  disabled={get_field(@changeset, :type) !== :abx}
+                />
+              </div>
+            </div>
+            <div class="mt-2 ms-0 mb-3">
+              <.input
+                field={f[:anonymized_track_title]}
+                type="checkbox"
+                label={dgettext("test", "Hide tracks' title")}
+                disabled={get_field(@changeset, :type) !== :abx}
+              />
+            </div>
+          </div>
         </div>
       </div>
 
@@ -435,7 +447,7 @@ defmodule FunkyABXWeb.LocalTestFormLive do
     {:ok,
      socket
      |> assign(%{
-       page_title: "Local test",
+       page_title: dgettext("test", "Local test"),
        action: "save",
        changeset: changeset,
        test: test,
@@ -496,7 +508,7 @@ defmodule FunkyABXWeb.LocalTestFormLive do
     case test.valid? do
       true ->
         Logger.info(
-          "Test created (local) (#{fetch_field!(test, :type)} / #{length(fetch_field!(test, :tracks))} tracks)"
+          "Test created (local) (#{log_test_type(test)} / #{length(fetch_field!(test, :tracks))} tracks)"
         )
 
         Tests.increment_local_test_counter()
@@ -686,5 +698,15 @@ defmodule FunkyABXWeb.LocalTestFormLive do
 
     socket
     |> assign(changeset: changeset)
+  end
+
+  defp log_test_type(test) do
+    case fetch_field!(test, :type) do
+      :regular ->
+        "regular / regular_type: #{inspect(fetch_field!(test, :regular_type))} / identification: #{fetch_field!(test, :identification)}"
+
+      type ->
+        type
+    end
   end
 end

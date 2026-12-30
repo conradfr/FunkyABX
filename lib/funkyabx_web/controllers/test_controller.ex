@@ -37,7 +37,7 @@ defmodule FunkyABXWeb.TestController do
         |> put_resp_cookie(@cookie_prefix <> test.id, Base.encode64(test.password))
         |> redirect(to: referer)
       else
-        render(conn, :password, test: test, error_message: "Wrong password :(")
+        render(conn, :password, test: test, error_message: dgettext("test", "Wrong password :("))
       end
     else
       _ ->

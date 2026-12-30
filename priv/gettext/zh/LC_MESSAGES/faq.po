@@ -1,0 +1,137 @@
+## "msgid"s in this file come from POT (.pot) files.
+###
+### Do not add, change, or remove "msgid"s manually here as
+### they're tied to the ones in the corresponding POT file
+### (with the same domain).
+###
+### Use "mix gettext.extract --merge" or "mix gettext.merge"
+### to merge POT files into PO files.
+msgid ""
+msgstr ""
+"Language: zh\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: lib/funkyabx_web/controllers/page_html/faq.html.heex:145
+#, elixir-autogen, elixir-format
+msgid "A test has copyrighted material I want removed."
+msgstr "某个测试包含我希望移除的受版权保护的内容。"
+
+#: lib/funkyabx_web/controllers/page_html/faq.html.heex:176
+#, elixir-autogen, elixir-format
+msgid "Alternatively you can host your own FunkyABX version by using the <a target=\"_blank\" href=\"https://github.com/conradfr/FunkyABX\">Github repo</a>."
+msgstr "您也可以使用 <a target=\"_blank\" href=\"https://github.com/conradfr/FunkyABX\">Github 仓库</a>自行托管 FunkyABX。"
+
+#: lib/funkyabx_web/controllers/page_html/faq.html.heex:34
+#, elixir-autogen, elixir-format
+msgid "Audio files are uploaded to the cloud provider <a target=\"_blank\" href=\"https://www.scaleway.com/\">Scaleway</a> in Paris, France. Files are deleted when a test is deleted."
+msgstr "音频文件会上传到位于法国巴黎的云服务商 <a target=\"_blank\" href=\"https://www.scaleway.com/\">Scaleway</a>。删除测试时，文件也会一并删除。"
+
+#: lib/funkyabx_web/controllers/page_html/faq.html.heex:162
+#, elixir-autogen, elixir-format
+msgid "Can I use an alternative hosting provider for my audio files?"
+msgstr "我的音频文件可以使用其他托管服务商吗？"
+
+#: lib/funkyabx_web/controllers/page_html/faq.html.heex:89
+#, elixir-autogen, elixir-format
+msgid "Differences without an account:"
+msgstr "没有账户时的区别："
+
+#: lib/funkyabx_web/controllers/page_html/faq.html.heex:77
+#, elixir-autogen, elixir-format
+msgid "Do I need to create an account?"
+msgstr "我需要创建账户吗？"
+
+#: lib/funkyabx_web/controllers/page_html/faq.html.heex:58
+#, elixir-autogen, elixir-format
+msgid "Everything is free. There's no ads and no usage data is collected and sold."
+msgstr "一切都是免费的。没有广告，也不会收集或出售任何使用数据。"
+
+#: lib/funkyabx_web/controllers/page_html/faq.html.heex:2
+#, elixir-autogen, elixir-format
+msgid "FAQ"
+msgstr "常见问题"
+
+#: lib/funkyabx_web/controllers/page_html/faq.html.heex:41
+#, elixir-autogen, elixir-format
+msgid "Files used for local tests are not transmitted to any servers. Even their filenames are not stored anywhere."
+msgstr "本地测试使用的文件不会传输到任何服务器，甚至文件名也不会存储在任何地方。"
+
+#: lib/funkyabx_web/controllers/page_html/faq.html.heex:16
+#, elixir-autogen, elixir-format
+msgid "FunkyABX is an independent website to make audio blind tests with different ranking methods."
+msgstr "FunkyABX 是一个独立网站，用于制作采用不同排名方式的音频盲测。"
+
+#: lib/funkyabx_web/controllers/page_html/faq.html.heex:51
+#, elixir-autogen, elixir-format
+msgid "How much does it cost?"
+msgstr "费用是多少？"
+
+#: lib/funkyabx_web/controllers/page_html/faq.html.heex:65
+#, elixir-autogen, elixir-format
+msgid "If you find this webapp useful you can help cover the hosting costs by donating your spare change <a href=\"%{url}\">here</a>."
+msgstr "如果您觉得这个网站有用，可以<a href=\"%{url}\">在此</a>捐出一些零钱，帮助承担托管费用。"
+
+#: lib/funkyabx_web/controllers/page_html/faq.html.heex:169
+#, elixir-autogen, elixir-format
+msgid "Not currently but maybe in the future. One of the problem is the need to have a functioning CORS, which if you're a web developer know it's always tricky."
+msgstr "目前不行，但将来也许可以。问题之一是需要正常工作的 CORS，如果您是 Web 开发者，就会知道这一向很棘手。"
+
+#: lib/funkyabx_web/controllers/page_html/faq.html.heex:135
+#, elixir-autogen, elixir-format
+msgid "Please note that as the site is developed for free and on our spare time we have to take into account the time, cost of development, testing and support of any new feature."
+msgstr "请注意，本站是我们利用业余时间免费开发的，因此对于任何新功能，我们都必须考虑所需时间以及开发、测试和支持的成本。"
+
+#: lib/funkyabx_web/controllers/page_html/faq.html.heex:152
+#, elixir-autogen, elixir-format
+msgid "Use the contact form to report it."
+msgstr "请使用联系表单举报。"
+
+#: lib/funkyabx_web/controllers/page_html/faq.html.heex:84
+#, elixir-autogen, elixir-format
+msgid "We worked hard to make the experience with and without an account the same as much as possible."
+msgstr "我们努力让有账户和没有账户的体验尽可能一致。"
+
+#: lib/funkyabx_web/controllers/page_html/faq.html.heex:107
+#, elixir-autogen, elixir-format
+msgid "What count as a \"view\" for my tests?"
+msgstr "我的测试怎样才算一次\"浏览\"？"
+
+#: lib/funkyabx_web/controllers/page_html/faq.html.heex:9
+#, elixir-autogen, elixir-format
+msgid "What is FunkyABX?"
+msgstr "FunkyABX 是什么？"
+
+#: lib/funkyabx_web/controllers/page_html/faq.html.heex:113
+#, elixir-autogen, elixir-format
+msgid "When the visitor plays at least one track."
+msgstr "当访客播放至少一条音轨时。"
+
+#: lib/funkyabx_web/controllers/page_html/faq.html.heex:26
+#, elixir-autogen, elixir-format
+msgid "Where are the audio files stored?"
+msgstr "音频文件存储在哪里？"
+
+#: lib/funkyabx_web/controllers/page_html/faq.html.heex:119
+#, elixir-autogen, elixir-format
+msgid "Would you implement my great feature idea?"
+msgstr "你们会实现我的绝妙功能创意吗？"
+
+#: lib/funkyabx_web/controllers/page_html/faq.html.heex:127
+#, elixir-autogen, elixir-format
+msgid "Yes why not, maybe, it has been done before, try the <a href=\"%{url}\">contact form</a>."
+msgstr "为什么不呢，也许吧，以前也有过先例，请通过<a href=\"%{url}\">联系表单</a>告诉我们。"
+
+#: lib/funkyabx_web/controllers/page_html/faq.html.heex:92
+#, elixir-autogen, elixir-format
+msgid "You can't get an email when someone takes one of your tests"
+msgstr "有人参与您的测试时，您无法收到邮件"
+
+#: lib/funkyabx_web/controllers/page_html/faq.html.heex:94
+#, elixir-autogen, elixir-format
+msgid "You can't get generate and/or send invitations"
+msgstr "您无法生成和/或发送邀请"
+
+#: lib/funkyabx_web/controllers/page_html/faq.html.heex:96
+#, elixir-autogen, elixir-format
+msgid "Your list of tests is limited to the ones created on the same device."
+msgstr "您的测试列表仅限于在同一设备上创建的测试。"

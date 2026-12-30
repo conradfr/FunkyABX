@@ -26,13 +26,15 @@ defmodule FunkyABXWeb.UserLive.Settings do
               <.input
                 field={@email_form[:email]}
                 type="email"
-                label="Email"
+                label={dgettext("user", "Email")}
                 autocomplete="username"
                 required
               />
             </div>
             <div class="mb-3">
-              <.button variant="primary" phx-disable-with="Changing...">Change Email</.button>
+              <.button variant="primary" phx-disable-with={dgettext("site", "Changing...")}>
+                {dgettext("user", "Change Email")}
+              </.button>
             </div>
           </.form>
 
@@ -62,7 +64,7 @@ defmodule FunkyABXWeb.UserLive.Settings do
               <.input
                 field={@password_form[:password]}
                 type="password"
-                label="New password"
+                label={dgettext("user", "New password")}
                 autocomplete="new-password"
                 required
               />
@@ -71,13 +73,13 @@ defmodule FunkyABXWeb.UserLive.Settings do
               <.input
                 field={@password_form[:password_confirmation]}
                 type="password"
-                label="Confirm new password"
+                label={dgettext("user", "Confirm new password")}
                 autocomplete="new-password"
               />
             </div>
             <div class="mb-3">
-              <.button variant="primary" phx-disable-with="Saving...">
-                Save Password
+              <.button variant="primary" phx-disable-with={dgettext("site", "Saving...")}>
+                {dgettext("user", "Save Password")}
               </.button>
             </div>
           </.form>
@@ -117,10 +119,14 @@ defmodule FunkyABXWeb.UserLive.Settings do
     socket =
       case Accounts.update_user_email(socket.assigns.current_scope.user, token) do
         {:ok, _user} ->
-          put_flash(socket, :info, "Email changed successfully.")
+          put_flash(socket, :info, dgettext("user", "Email changed successfully."))
 
         {:error, _} ->
-          put_flash(socket, :error, "Email change link is invalid or it has expired.")
+          put_flash(
+            socket,
+            :error,
+            dgettext("user", "Email change link is invalid or it has expired.")
+          )
       end
 
     {:ok, push_navigate(socket, to: ~p"/users/settings")}

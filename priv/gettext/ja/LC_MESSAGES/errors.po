@@ -91,3 +91,32 @@ msgstr "%{number}以上にしてください"
 
 msgid "must be equal to %{number}"
 msgstr "%{number}にしてください"
+
+## From FunkyABX.Tests.Validators
+msgid "Select at least one option."
+msgstr "オプションを1つ以上選択してください。"
+
+msgid "Password can't be empty"
+msgstr "パスワードを入力してください"
+
+msgid "Ranking only top/worst tracks is only allowed with 10+ tracks"
+msgstr "上位／下位のみのランキングは10トラック以上の場合にのみ利用できます"
+
+msgid "A test needs to have at least %{min} tracks (reference track excluding)."
+msgstr "テストには%{min}つ以上のトラックが必要です（リファレンストラックを除く）。"
+
+msgid "Only one reference track is allowed."
+msgstr "リファレンストラックは1つのみ設定できます。"
+
+msgid "This file could not be downloaded or is not an audio file."
+msgstr "このファイルはダウンロードできなかったか、音声ファイルではありません。"
+
+## From FunkyABX.Accounts.User
+msgid "does not match password"
+msgstr "パスワードと一致しません"
+
+msgid "must have the @ sign and no spaces"
+msgstr "@を含め、スペースを使わずに入力してください"
+
+msgid "did not change"
+msgstr "変更されていません"

@@ -110,3 +110,32 @@ msgstr ""
 
 msgid "must be equal to %{number}"
 msgstr ""
+
+## From FunkyABX.Tests.Validators
+msgid "Select at least one option."
+msgstr ""
+
+msgid "Password can't be empty"
+msgstr ""
+
+msgid "Ranking only top/worst tracks is only allowed with 10+ tracks"
+msgstr ""
+
+msgid "A test needs to have at least %{min} tracks (reference track excluding)."
+msgstr ""
+
+msgid "Only one reference track is allowed."
+msgstr ""
+
+msgid "This file could not be downloaded or is not an audio file."
+msgstr ""
+
+## From FunkyABX.Accounts.User
+msgid "does not match password"
+msgstr ""
+
+msgid "must have the @ sign and no spaces"
+msgstr ""
+
+msgid "did not change"
+msgstr ""

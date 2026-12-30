@@ -5,7 +5,6 @@ defmodule FunkyABXWeb.TestResultRankComponent do
   alias FunkyABX.{Tracks, Ranks, Tests}
   alias FunkyABX.Test
 
-  @sort [{:average, "By average score"}, {:top, "By top votes"}]
   @default_sort :average
 
   # attr is not supported by live components, just act as docs here
@@ -258,12 +257,19 @@ defmodule FunkyABXWeb.TestResultRankComponent do
      )}
   end
 
+  defp sorts() do
+    [
+      {:average, dgettext("test", "By average score")},
+      {:top, dgettext("test", "By top votes")}
+    ]
+  end
+
   def get_current_sort(assign_sort) do
-    List.keyfind(@sort, assign_sort, 0)
+    List.keyfind(sorts(), assign_sort, 0)
   end
 
   def get_rest_sort(assign_sort) do
-    {_, rest} = List.keytake(@sort, assign_sort, 0)
+    {_, rest} = List.keytake(sorts(), assign_sort, 0)
     rest
   end
 end
