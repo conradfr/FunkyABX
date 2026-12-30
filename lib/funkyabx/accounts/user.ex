@@ -10,6 +10,8 @@ defmodule FunkyABX.Accounts.User do
     field :hashed_password, :string, redact: true
     field :confirmed_at, :utc_datetime
     field :authenticated_at, :utc_datetime, virtual: true
+    # last known language of the user, used for the emails
+    field :locale, :string
     has_one(:account, Account)
     has_many(:tests, Test)
     timestamps(type: :utc_datetime)

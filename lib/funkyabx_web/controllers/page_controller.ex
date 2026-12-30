@@ -1,6 +1,8 @@
 defmodule FunkyABXWeb.PageController do
   use FunkyABXWeb, :controller
 
+  alias FunkyABX.Accounts
+  alias FunkyABX.Accounts.Scope
   alias FunkyABX.Contact
   alias FunkyABX.Tests
   alias FunkyABX.Utils
@@ -21,6 +23,10 @@ defmodule FunkyABXWeb.PageController do
           "/" <> _ = path -> path
           _ -> "/"
         end
+
+      with %Scope{user: %Accounts.User{} = user} <- conn.assigns.current_scope do
+        Accounts.update_user_locale(user, locale)
+      end
 
       conn
       |> put_resp_cookie(@locale_cookie, locale,

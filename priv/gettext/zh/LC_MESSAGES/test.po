@@ -66,7 +66,7 @@ msgid "ABX"
 msgstr "ABX"
 
 #: lib/funkyabx_web/live/local_test_form_live.ex:71
-#: lib/funkyabx_web/live/test_form_live.ex:561
+#: lib/funkyabx_web/live/test_form_live.ex:564
 #, elixir-autogen, elixir-format
 msgid "ABX test"
 msgstr "ABX 测试"
@@ -77,29 +77,29 @@ msgstr "ABX 测试"
 msgid "Actions"
 msgstr "操作"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:310
-#: lib/funkyabx_web/live/test_form_live.ex:890
+#: lib/funkyabx_web/live/local_test_form_live.ex:312
+#: lib/funkyabx_web/live/test_form_live.ex:896
 #, elixir-autogen, elixir-format
 msgid "Add"
 msgstr "添加"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:273
-#: lib/funkyabx_web/live/test_form_live.ex:852
+#: lib/funkyabx_web/live/local_test_form_live.ex:275
+#: lib/funkyabx_web/live/test_form_live.ex:858
 #, elixir-autogen, elixir-format
 msgid "Add file from url:"
 msgstr "从网址添加文件："
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:241
+#: lib/funkyabx_web/live/local_test_form_live.ex:243
 #, elixir-autogen, elixir-format
 msgid "Add:"
 msgstr "添加："
 
-#: lib/funkyabx_web/live/test_form_live.ex:683
+#: lib/funkyabx_web/live/test_form_live.ex:686
 #, elixir-autogen, elixir-format
 msgid "Allow a visitor to take the test multiple times"
 msgstr "允许访客多次参与测试"
 
-#: lib/funkyabx_web/live/test_form_live.ex:629
+#: lib/funkyabx_web/live/test_form_live.ex:632
 #, elixir-autogen, elixir-format
 msgid "Allow comments"
 msgstr "允许评论"
@@ -114,7 +114,7 @@ msgstr "如果输入有效的邮箱地址，将发送邮件；否则将生成邀
 msgid "An invitation link will be generated. Use \",\" to separate multiple names."
 msgstr "将生成邀请链接。使用\",\"分隔多个名称。"
 
-#: lib/funkyabx_web/live/test_form_live.ex:800
+#: lib/funkyabx_web/live/test_form_live.ex:806
 #, elixir-autogen, elixir-format
 msgid "Enable EBU R128 loudness normalization by default on test player (can be disabled by visitor)"
 msgstr "在测试播放器上默认启用 EBU R128 响度标准化（访客可关闭）"
@@ -124,8 +124,8 @@ msgstr "在测试播放器上默认启用 EBU R128 响度标准化（访客可�
 msgid "Are you sure you want to check the results? You won't be able to participate afterwards."
 msgstr "确定要查看结果吗？之后您将无法再参与测试。"
 
-#: lib/funkyabx_web/live/test_form_live.ex:647
-#: lib/funkyabx_web/live/test_form_live.ex:661
+#: lib/funkyabx_web/live/test_form_live.ex:650
+#: lib/funkyabx_web/live/test_form_live.ex:664
 #, elixir-autogen, elixir-format
 msgid "Available only for logged in users"
 msgstr "仅限已登录用户使用"
@@ -136,7 +136,7 @@ msgstr "仅限已登录用户使用"
 msgid "Blind test"
 msgstr "盲测"
 
-#: lib/funkyabx_web/controllers/page_html/index.html.heex:115
+#: lib/funkyabx_web/controllers/page_html/index.html.heex:116
 #: lib/funkyabx_web/live/gallery_live.ex:82
 #: lib/funkyabx_web/live/test_live.ex:68
 #: lib/funkyabx_web/live/test_results_live.ex:40
@@ -159,17 +159,17 @@ msgstr "已点击"
 msgid "Close the test"
 msgstr "关闭测试"
 
-#: lib/funkyabx_web/live/test_form_live.ex:737
+#: lib/funkyabx_web/live/test_form_live.ex:740
 #, elixir-autogen, elixir-format
 msgid "Close the test at date/time"
 msgstr "在指定日期/时间关闭测试"
 
-#: lib/funkyabx_web/live/test_form_live.ex:632
+#: lib/funkyabx_web/live/test_form_live.ex:635
 #, elixir-autogen, elixir-format
 msgid "Comments are displayed on the results page (except for listening tests)"
 msgstr "评论显示在结果页面上（试听测试除外）"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1428
+#: lib/funkyabx_web/live/test_form_live.ex:1434
 #, elixir-autogen, elixir-format
 msgid "Copied to clipboard"
 msgstr "已复制到剪贴板"
@@ -191,12 +191,12 @@ msgstr "创建新的本地测试"
 msgid "Create a new test"
 msgstr "创建新测试"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:414
+#: lib/funkyabx_web/live/local_test_form_live.ex:416
 #, elixir-autogen, elixir-format
 msgid "Create local test"
 msgstr "创建本地测试"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1224
+#: lib/funkyabx_web/live/test_form_live.ex:1230
 #, elixir-autogen, elixir-format
 msgid "Create test"
 msgstr "创建测试"
@@ -221,7 +221,7 @@ msgstr "选段终点"
 msgid "Cue start"
 msgstr "选段起点"
 
-#: lib/funkyabx_web/live/test_form_live.ex:716
+#: lib/funkyabx_web/live/test_form_live.ex:719
 #, elixir-autogen, elixir-format
 msgid "Current:"
 msgstr "当前："
@@ -247,8 +247,8 @@ msgstr "删除测试"
 msgid "Description"
 msgstr "描述"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:145
-#: lib/funkyabx_web/live/test_form_live.ex:497
+#: lib/funkyabx_web/live/local_test_form_live.ex:148
+#: lib/funkyabx_web/live/test_form_live.ex:500
 #, elixir-autogen, elixir-format
 msgid "Each track will have a 1-5 star rating (usually NOT the best choice !)"
 msgstr "每条音轨将获得 1-5 星评分（通常不是最佳选择！）"
@@ -258,7 +258,7 @@ msgstr "每条音轨将获得 1-5 星评分（通常不是最佳选择！）"
 msgid "Edit a test"
 msgstr "编辑测试"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1158
+#: lib/funkyabx_web/live/test_form_live.ex:1164
 #, elixir-autogen, elixir-format
 msgid "Edit test - %{title}"
 msgstr "编辑测试 - %{title}"
@@ -268,7 +268,7 @@ msgstr "编辑测试 - %{title}"
 msgid "Embed"
 msgstr "嵌入"
 
-#: lib/funkyabx_web/live/test_form_live.ex:727
+#: lib/funkyabx_web/live/test_form_live.ex:730
 #, elixir-autogen, elixir-format
 msgid "Enter new password"
 msgstr "输入新密码"
@@ -278,8 +278,8 @@ msgstr "输入新密码"
 msgid "Error"
 msgstr "错误"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:361
-#: lib/funkyabx_web/live/test_form_live.ex:1007
+#: lib/funkyabx_web/live/local_test_form_live.ex:363
+#: lib/funkyabx_web/live/test_form_live.ex:1013
 #, elixir-autogen, elixir-format
 msgid "File:"
 msgstr "文件："
@@ -299,7 +299,7 @@ msgstr "生成邀请"
 msgid "Generate invitations"
 msgstr "生成邀请"
 
-#: lib/funkyabx_web/live/test_form_live.ex:672
+#: lib/funkyabx_web/live/test_form_live.ex:675
 #, elixir-autogen, elixir-format
 msgid "Global results and stats of the test will be hidden (even for you)"
 msgstr "测试的总体结果和统计数据将被隐藏（对您也是如此）"
@@ -332,8 +332,8 @@ msgstr "隐藏详情"
 msgid "Hide titles and shuffle tracks"
 msgstr "隐藏标题并打乱音轨顺序"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:220
-#: lib/funkyabx_web/live/test_form_live.ex:585
+#: lib/funkyabx_web/live/local_test_form_live.ex:223
+#: lib/funkyabx_web/live/test_form_live.ex:588
 #, elixir-autogen, elixir-format
 msgid "Hide tracks' title"
 msgstr "隐藏音轨标题"
@@ -379,7 +379,7 @@ msgstr "图片："
 msgid "Infos"
 msgstr "信息"
 
-#: lib/funkyabx_web/live/test_form_live.ex:618
+#: lib/funkyabx_web/live/test_form_live.ex:621
 #, elixir-autogen, elixir-format
 msgid "It will be published in the gallery 15 minutes after its creation"
 msgstr "测试将在创建 15 分钟后发布到测试库"
@@ -405,14 +405,14 @@ msgid "Loading tracks..."
 msgstr "正在加载音轨..."
 
 #: lib/funkyabx_web/live/components/player.ex:90
-#: lib/funkyabx_web/live/local_test_form_live.ex:406
-#: lib/funkyabx_web/live/test_form_live.ex:1085
+#: lib/funkyabx_web/live/local_test_form_live.ex:408
+#: lib/funkyabx_web/live/test_form_live.ex:1091
 #, elixir-autogen, elixir-format
 msgid "Loading..."
 msgstr "正在加载..."
 
 #: lib/funkyabx_web/live/local_test_form_live.ex:27
-#: lib/funkyabx_web/live/local_test_form_live.ex:448
+#: lib/funkyabx_web/live/local_test_form_live.ex:450
 #: lib/funkyabx_web/live/test_live.ex:65
 #: lib/funkyabx_web/live/test_live.ex:342
 #: lib/funkyabx_web/live/test_results_live.ex:37
@@ -435,8 +435,8 @@ msgstr "循环"
 msgid "Minimum correct answers to be considered better than random guesses: <strong>%{minimum}</strong> <small class=\"text-extra-muted\">(<a href=\"https://en.wikipedia.org/wiki/ABX_test#Confidence\" class=\"text-extra-muted\">source</a>)</small>"
 msgstr "被视为优于随机猜测所需的最少正确答案数：<strong>%{minimum}</strong> <small class=\"text-extra-muted\">(<a href=\"https://en.wikipedia.org/wiki/ABX_test#Confidence\" class=\"text-extra-muted\">来源</a>)</small>"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:210
-#: lib/funkyabx_web/live/test_form_live.ex:575
+#: lib/funkyabx_web/live/local_test_form_live.ex:213
+#: lib/funkyabx_web/live/test_form_live.ex:578
 #, elixir-autogen, elixir-format
 msgid "Must be between be 1 to 10"
 msgstr "必须介于 1 到 10 之间"
@@ -451,8 +451,8 @@ msgstr "名称"
 msgid "Name or email"
 msgstr "名称或邮箱"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:350
-#: lib/funkyabx_web/live/test_form_live.ex:976
+#: lib/funkyabx_web/live/local_test_form_live.ex:352
+#: lib/funkyabx_web/live/test_form_live.ex:982
 #, elixir-autogen, elixir-format
 msgid "Name:*"
 msgstr "名称：*"
@@ -488,7 +488,7 @@ msgid "No test taken ... yet!"
 msgstr "还没有人参与测试！"
 
 #: lib/funkyabx_web/live/local_test_form_live.ex:88
-#: lib/funkyabx_web/live/test_form_live.ex:601
+#: lib/funkyabx_web/live/test_form_live.ex:604
 #, elixir-autogen, elixir-format
 msgid "No test, only listening"
 msgstr "无测试，仅试听"
@@ -503,18 +503,20 @@ msgstr "还没有选择音轨！"
 msgid "No tracks guesses ... yet!"
 msgstr "还没有音轨猜测！"
 
-#: lib/funkyabx_web/live/test_form_live.ex:644
+#: lib/funkyabx/notifier/email.ex:31
+#: lib/funkyabx_web/live/test_form_live.ex:647
 #, elixir-autogen, elixir-format
 msgid "Notify me by email when a test is taken"
 msgstr "有人参与测试时通过邮件通知我"
 
-#: lib/funkyabx_web/live/test_form_live.ex:657
+#: lib/funkyabx/notifier/email.ex:78
+#: lib/funkyabx_web/live/test_form_live.ex:660
 #, elixir-autogen, elixir-format
 msgid "Notify me by email when someone post a comment on a test"
 msgstr "有人在测试上发表评论时通过邮件通知我"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:203
-#: lib/funkyabx_web/live/test_form_live.ex:568
+#: lib/funkyabx_web/live/local_test_form_live.ex:206
+#: lib/funkyabx_web/live/test_form_live.ex:571
 #, elixir-autogen, elixir-format
 msgid "Number of rounds:"
 msgstr "轮数："
@@ -529,29 +531,29 @@ msgstr "一条或多条音轨无法加载。如果您刷新了页面，则需要
 msgid "One or more tracks couldn't be loaded. Please refresh the page to try again."
 msgstr "一条或多条音轨无法加载。请刷新页面重试。"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:182
-#: lib/funkyabx_web/live/test_form_live.ex:534
+#: lib/funkyabx_web/live/local_test_form_live.ex:185
+#: lib/funkyabx_web/live/test_form_live.ex:537
 #, elixir-autogen, elixir-format
 msgid "Only for tests with 10+ tracks"
 msgstr "仅适用于包含 10 条以上音轨的测试"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:174
-#: lib/funkyabx_web/live/test_form_live.ex:526
+#: lib/funkyabx_web/live/local_test_form_live.ex:177
+#: lib/funkyabx_web/live/test_form_live.ex:529
 #, elixir-autogen, elixir-format
 msgid "Only rank the top/bottom three tracks"
 msgstr "仅对最佳/最差的三条音轨排名"
 
-#: lib/funkyabx_web/live/test_form_live.ex:609
+#: lib/funkyabx_web/live/test_form_live.ex:612
 #, elixir-autogen, elixir-format
 msgid "Options"
 msgstr "选项"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:260
+#: lib/funkyabx_web/live/local_test_form_live.ex:262
 #, elixir-autogen, elixir-format
 msgid "Or drag and drop files here"
 msgstr "或将文件拖放到此处"
 
-#: lib/funkyabx_web/live/test_form_live.ex:704
+#: lib/funkyabx_web/live/test_form_live.ex:707
 #, elixir-autogen, elixir-format
 msgid "Password protected"
 msgstr "密码保护"
@@ -567,24 +569,24 @@ msgstr "密码："
 msgid "Pause"
 msgstr "暂停"
 
-#: lib/funkyabx_web/live/test_form_live.ex:520
+#: lib/funkyabx_web/live/test_form_live.ex:523
 #, elixir-autogen, elixir-format
 msgid "People will be asked to rank the tracks"
 msgstr "参与者需要对音轨进行排名"
 
 #: lib/funkyabx_web/live/local_test_form_live.ex:74
-#: lib/funkyabx_web/live/test_form_live.ex:564
+#: lib/funkyabx_web/live/test_form_live.ex:567
 #, elixir-autogen, elixir-format
 msgid "People will have to guess which track is cloned for n rounds"
 msgstr "参与者需要在 n 轮中猜出哪条音轨是重复的"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:195
-#: lib/funkyabx_web/live/test_form_live.ex:547
+#: lib/funkyabx_web/live/local_test_form_live.ex:198
+#: lib/funkyabx_web/live/test_form_live.ex:550
 #, elixir-autogen, elixir-format
 msgid "People will have to identify the anonymized tracks"
 msgstr "参与者需要识别匿名音轨"
 
-#: lib/funkyabx_web/live/test_form_live.ex:477
+#: lib/funkyabx_web/live/test_form_live.ex:480
 #, elixir-autogen, elixir-format
 msgid "People will have to pick their preferred track"
 msgstr "参与者需要选出自己最喜欢的音轨"
@@ -601,8 +603,8 @@ msgid_plural "Picked %{count} times"
 msgstr[0] "被选中 %{count} 次"
 
 #: lib/funkyabx_web/live/components/result/result_pick.ex:32
-#: lib/funkyabx_web/live/local_test_form_live.ex:122
-#: lib/funkyabx_web/live/test_form_live.ex:474
+#: lib/funkyabx_web/live/local_test_form_live.ex:125
+#: lib/funkyabx_web/live/test_form_live.ex:477
 #, elixir-autogen, elixir-format
 msgid "Picking"
 msgstr "选择"
@@ -629,44 +631,44 @@ msgstr "仅播放器"
 msgid "Please take the test before checking the results."
 msgstr "请先参与测试再查看结果。"
 
-#: lib/funkyabx_web/live/test_form_live.ex:904
+#: lib/funkyabx_web/live/test_form_live.ex:910
 #, elixir-autogen, elixir-format
 msgid "Please use <strong>descriptive names</strong> (not A/B/C or 1/2/3) to have <u>relevant results</u> for visitors. Tracks are <u>anonymized</u> and <u>randomized</u> on the test page."
 msgstr "请使用<strong>描述性名称</strong>（而不是 A/B/C 或 1/2/3），以便为访客提供<u>有意义的结果</u>。音轨在测试页面上会<u>匿名显示</u>并<u>随机排序</u>。"
 
-#: lib/funkyabx_web/live/test_form_live.ex:919
+#: lib/funkyabx_web/live/test_form_live.ex:925
 #, elixir-autogen, elixir-format
 msgid "Please use descriptive names."
 msgstr "请使用描述性名称。"
 
 #: lib/funkyabx_web/live/components/result/result_rank.ex:34
-#: lib/funkyabx_web/live/local_test_form_live.ex:165
-#: lib/funkyabx_web/live/test_form_live.ex:517
+#: lib/funkyabx_web/live/local_test_form_live.ex:168
+#: lib/funkyabx_web/live/test_form_live.ex:520
 #, elixir-autogen, elixir-format
 msgid "Ranking"
 msgstr "排名"
 
 #: lib/funkyabx_web/live/components/result/result_star.ex:31
-#: lib/funkyabx_web/live/local_test_form_live.ex:105
-#: lib/funkyabx_web/live/test_form_live.ex:457
+#: lib/funkyabx_web/live/local_test_form_live.ex:108
+#: lib/funkyabx_web/live/test_form_live.ex:460
 #, elixir-autogen, elixir-format
 msgid "Rating"
 msgstr "评分"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:191
-#: lib/funkyabx_web/live/test_form_live.ex:543
+#: lib/funkyabx_web/live/local_test_form_live.ex:194
+#: lib/funkyabx_web/live/test_form_live.ex:546
 #, elixir-autogen, elixir-format
 msgid "Recognition test"
 msgstr "识别测试"
 
 #: lib/funkyabx_web/live/components/player.ex:331
-#: lib/funkyabx_web/live/local_test_form_live.ex:384
-#: lib/funkyabx_web/live/test_form_live.ex:1059
+#: lib/funkyabx_web/live/local_test_form_live.ex:386
+#: lib/funkyabx_web/live/test_form_live.ex:1065
 #, elixir-autogen, elixir-format
 msgid "Reference"
 msgstr "参考"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:391
+#: lib/funkyabx_web/live/local_test_form_live.ex:393
 #, elixir-autogen, elixir-format
 msgid "Reference / unprocessed track that will not be part of the test but playable alongside the others."
 msgstr "参考/未处理的音轨，不参与测试，但可与其他音轨一同播放。"
@@ -691,7 +693,7 @@ msgstr "显示音轨标题"
 msgid "Round %{current_round} / %{nb_of_rounds}"
 msgstr "第 %{current_round} / %{nb_of_rounds} 轮"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1094
+#: lib/funkyabx_web/live/test_form_live.ex:1100
 #, elixir-autogen, elixir-format
 msgid "Save test"
 msgstr "保存测试"
@@ -708,17 +710,17 @@ msgstr "得分"
 msgid "Select an output device"
 msgstr "选择输出设备"
 
-#: lib/funkyabx_web/live/test_form_live.ex:827
+#: lib/funkyabx_web/live/test_form_live.ex:833
 #, elixir-autogen, elixir-format
 msgid "Select file(s) to upload:"
 msgstr "选择要上传的文件："
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:245
+#: lib/funkyabx_web/live/local_test_form_live.ex:247
 #, elixir-autogen, elixir-format
 msgid "Select files (audio or zip)"
 msgstr "选择文件（音频或 zip）"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:253
+#: lib/funkyabx_web/live/local_test_form_live.ex:255
 #, elixir-autogen, elixir-format
 msgid "Select folder"
 msgstr "选择文件夹"
@@ -728,20 +730,20 @@ msgstr "选择文件夹"
 msgid "Share:"
 msgstr "分享："
 
-#: lib/funkyabx_web/live/test_form_live.ex:1259
+#: lib/funkyabx_web/live/test_form_live.ex:1265
 #, elixir-autogen, elixir-format
 msgid "Someone just commented on this test!"
 msgstr "刚刚有人评论了此测试！"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1252
+#: lib/funkyabx_web/live/test_form_live.ex:1258
 #: lib/funkyabx_web/live/test_live.ex:489
 #: lib/funkyabx_web/live/test_results_live.ex:520
 #, elixir-autogen, elixir-format
 msgid "Someone just took this test!"
 msgstr "刚刚有人参与了此测试！"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:142
-#: lib/funkyabx_web/live/test_form_live.ex:494
+#: lib/funkyabx_web/live/local_test_form_live.ex:145
+#: lib/funkyabx_web/live/test_form_live.ex:497
 #, elixir-autogen, elixir-format
 msgid "Stars"
 msgstr "星级"
@@ -761,7 +763,7 @@ msgstr "停止"
 msgid "Submit my choices"
 msgstr "提交我的选择"
 
-#: lib/funkyabx_web/live/test_form_live.ex:780
+#: lib/funkyabx_web/live/test_form_live.ex:783
 #, elixir-autogen, elixir-format
 msgid "Supported formats: wav, mp3, aac, flac ... "
 msgstr "支持的格式：wav、mp3、aac、flac... "
@@ -788,7 +790,7 @@ msgstr "已参与"
 msgid "Test"
 msgstr "测试"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1180
+#: lib/funkyabx_web/live/test_form_live.ex:1186
 #, elixir-autogen, elixir-format
 msgid "Test authentication failed. Please log in or check your link."
 msgstr "测试验证失败。请登录或检查您的链接。"
@@ -868,7 +870,7 @@ msgstr "测试类型"
 msgid "Test type can't be changed once at least one person has taken the test."
 msgstr "一旦有人参与过测试，就无法更改测试类型。"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:288
+#: lib/funkyabx_web/live/local_test_form_live.ex:290
 #, elixir-autogen, elixir-format
 msgid "The file will be downloaded once you submit, not served from the original url"
 msgstr "文件将在您提交后下载，而不是从原始网址直接提供"
@@ -878,22 +880,22 @@ msgstr "文件将在您提交后下载，而不是从原始网址直接提供"
 msgid "The page has been reloaded because the test has been updated by its creator."
 msgstr "测试已被创建者更新，页面已重新加载。"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1272
+#: lib/funkyabx_web/live/test_form_live.ex:1278
 #, elixir-autogen, elixir-format
 msgid "The test has been opened from an invitation."
 msgstr "有人通过邀请打开了测试。"
 
-#: lib/funkyabx_web/live/test_form_live.ex:615
+#: lib/funkyabx_web/live/test_form_live.ex:618
 #, elixir-autogen, elixir-format
 msgid "The test is public"
 msgstr "测试是公开的"
 
-#: lib/funkyabx_web/live/test_form_live.ex:707
+#: lib/funkyabx_web/live/test_form_live.ex:710
 #, elixir-autogen, elixir-format
 msgid "The test will require a password to be taken (public tests will be modified as private)"
 msgstr "参与测试需要密码（公开测试将改为私密）"
 
-#: lib/funkyabx_web/live/test_form_live.ex:740
+#: lib/funkyabx_web/live/test_form_live.ex:743
 #, elixir-autogen, elixir-format
 msgid "The test won't be able to be taken after this date/time, but results will still be available"
 msgstr "在此日期/时间之后将无法参与测试，但仍可查看结果"
@@ -965,13 +967,13 @@ msgstr "标题"
 msgid "Title*"
 msgstr "标题*"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1753
+#: lib/funkyabx_web/live/test_form_live.ex:1759
 #, elixir-autogen, elixir-format
 msgid "Too large"
 msgstr "文件过大"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:346
-#: lib/funkyabx_web/live/test_form_live.ex:972
+#: lib/funkyabx_web/live/local_test_form_live.ex:348
+#: lib/funkyabx_web/live/test_form_live.ex:978
 #, elixir-autogen, elixir-format
 msgid "Track #%{track_index}"
 msgstr "音轨 #%{track_index}"
@@ -986,30 +988,30 @@ msgstr "音轨 %{guess}"
 msgid "Track %{track_index}"
 msgstr "音轨 %{track_index}"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:231
-#: lib/funkyabx_web/live/test_form_live.ex:768
+#: lib/funkyabx_web/live/local_test_form_live.ex:233
+#: lib/funkyabx_web/live/test_form_live.ex:771
 #, elixir-autogen, elixir-format
 msgid "Tracks"
 msgstr "音轨"
 
-#: lib/funkyabx_web/live/test_form_live.ex:773
+#: lib/funkyabx_web/live/test_form_live.ex:776
 #, elixir-autogen, elixir-format
 msgid "Tracks can't be added or removed once at least one person has taken the test."
 msgstr "一旦有人参与过测试，就无法添加或移除音轨。"
 
 #: lib/funkyabx_web/live/components/player.ex:172
 #: lib/funkyabx_web/live/components/player.ex:173
-#: lib/funkyabx_web/live/test_form_live.ex:809
+#: lib/funkyabx_web/live/test_form_live.ex:815
 #, elixir-autogen, elixir-format
 msgid "True Peak -1dB, target -18dB"
 msgstr "True Peak -1dB，目标 -18dB"
 
-#: lib/funkyabx_web/live/test_form_live.ex:766
+#: lib/funkyabx_web/live/test_form_live.ex:769
 #, elixir-autogen, elixir-format
 msgid "Two tracks minimum"
 msgstr "至少两条音轨"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1103
+#: lib/funkyabx_web/live/test_form_live.ex:1109
 #, elixir-autogen, elixir-format
 msgid "Update test"
 msgstr "更新测试"
@@ -1019,7 +1021,7 @@ msgstr "更新测试"
 msgid "Updated on <time datetime=\"%{updated_at}\">%{updated_at_format}</time>"
 msgstr "更新于 <time datetime=\"%{updated_at}\">%{updated_at_format}</time>"
 
-#: lib/funkyabx_web/live/test_form_live.ex:987
+#: lib/funkyabx_web/live/test_form_live.ex:993
 #, elixir-autogen, elixir-format
 msgid "Upload"
 msgstr "上传"
@@ -1056,12 +1058,12 @@ msgstr "浏览量"
 msgid "Visit the gallery"
 msgstr "访问测试库"
 
-#: lib/funkyabx_web/live/test_form_live.ex:669
+#: lib/funkyabx_web/live/test_form_live.ex:672
 #, elixir-autogen, elixir-format
 msgid "Visitors can only see their own test results."
 msgstr "访客只能看到自己的测试结果。"
 
-#: lib/funkyabx_web/live/test_form_live.ex:786
+#: lib/funkyabx_web/live/test_form_live.ex:789
 #, elixir-autogen, elixir-format
 msgid "Wav files are converted to flac (16bits 48k)."
 msgstr "Wav 文件会转换为 flac（16 位 48k）。"
@@ -1088,12 +1090,12 @@ msgstr "您已参与过此测试（或选择了不参与）。<a href=\"%{result
 msgid "You have already taken this test (or chosen to not take it). What do you to do? <a href=\"%{results_url}\">Check the results</a> or <a href=\"#\" phx-click='[[\"dispatch\",{\"event\":\"delete_test\",\"to\":\"#test-header\"}]]'>delete your previous test and take it again</a>."
 msgstr "您已参与过此测试（或选择了不参与）。您想做什么？<a href=\"%{results_url}\">查看结果</a>或<a href=\"#\" phx-click='[[\"dispatch\",{\"event\":\"delete_test\",\"to\":\"#test-header\"}]]'>删除之前的测试并重新参与</a>。"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1757
+#: lib/funkyabx_web/live/test_form_live.ex:1763
 #, elixir-autogen, elixir-format
 msgid "You have selected an unacceptable file type"
 msgstr "您选择了不支持的文件类型"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1754
+#: lib/funkyabx_web/live/test_form_live.ex:1760
 #, elixir-autogen, elixir-format
 msgid "You have selected too many files"
 msgstr "您选择的文件过多"
@@ -1124,12 +1126,12 @@ msgstr "您对此音轨的排名：%{rank}"
 msgid "You rated this track:"
 msgstr "您对此音轨的评分："
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:168
+#: lib/funkyabx_web/live/local_test_form_live.ex:171
 #, elixir-autogen, elixir-format
 msgid "You will be asked to rank the tracks"
 msgstr "您需要对音轨进行排名"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:125
+#: lib/funkyabx_web/live/local_test_form_live.ex:128
 #, elixir-autogen, elixir-format
 msgid "You will have to pick their preferred track"
 msgstr "您需要选出自己最喜欢的音轨"
@@ -1165,22 +1167,22 @@ msgstr "您的提交已登记！"
 msgid "Your test can't be submitted. Please try again or reload the page"
 msgstr "无法提交您的测试。请重试或重新加载页面"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1406
+#: lib/funkyabx_web/live/test_form_live.ex:1412
 #, elixir-autogen, elixir-format
 msgid "Your test has been successfully created!"
 msgstr "您的测试已成功创建！"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1533
+#: lib/funkyabx_web/live/test_form_live.ex:1539
 #, elixir-autogen, elixir-format
 msgid "Your test has been successfully deleted."
 msgstr "您的测试已成功删除。"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1333
+#: lib/funkyabx_web/live/test_form_live.ex:1339
 #, elixir-autogen, elixir-format
 msgid "Your test has been successfully updated!"
 msgstr "您的测试已成功更新！"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1505
+#: lib/funkyabx_web/live/test_form_live.ex:1511
 #, elixir-autogen, elixir-format
 msgid "Your test has been successfully updated."
 msgstr "您的测试已成功更新。"
@@ -1232,7 +1234,7 @@ msgid ", files downloaded <strong>%{count}</strong> time"
 msgid_plural ", files downloaded <strong>%{count}</strong> times"
 msgstr[0] "，文件已下载 <strong>%{count}</strong> 次"
 
-#: lib/funkyabx_web/live/test_form_live.ex:692
+#: lib/funkyabx_web/live/test_form_live.ex:695
 #, elixir-autogen, elixir-format
 msgid "Allow visitors to download the audio files (after taking the test)"
 msgstr "允许访客下载音频文件（参与测试后）"
@@ -1273,7 +1275,7 @@ msgstr "将此音轨排除在轮换之外"
 msgid "Tracks in the test are in random order"
 msgstr "测试中的音轨按随机顺序排列"
 
-#: lib/funkyabx_web/live/test_form_live.ex:967
+#: lib/funkyabx_web/live/test_form_live.ex:973
 #, elixir-autogen, elixir-format
 msgid "Drag to reorder"
 msgstr "拖动以重新排序"
@@ -1354,7 +1356,7 @@ msgstr "按平均得分"
 msgid "By top votes"
 msgstr "按第一名票数"
 
-#: lib/funkyabx_web/live/test_form_live.ex:786
+#: lib/funkyabx_web/live/test_form_live.ex:789
 #, elixir-autogen, elixir-format
 msgid "(html5 audio)"
 msgstr "（html5 音频）"

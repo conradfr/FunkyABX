@@ -26,8 +26,8 @@ msgstr "すべてのテスト、結果、音声ファイルが削除されます
 msgid "Already registered?"
 msgstr "登録済みの方"
 
-#: lib/funkyabx_web/live/user_live/settings.ex:177
-#: lib/funkyabx_web/live/user_live/settings.ex:187
+#: lib/funkyabx_web/live/user_live/settings.ex:181
+#: lib/funkyabx_web/live/user_live/settings.ex:191
 #, elixir-autogen, elixir-format
 msgid "An error occurred. Your email address has NOT been updated."
 msgstr "エラーが発生しました。メールアドレスは更新されていません。"
@@ -52,7 +52,7 @@ msgstr "パスワード変更"
 msgid "Confirm password"
 msgstr "パスワード確認"
 
-#: lib/funkyabx_web/live/user_live/registration.ex:53
+#: lib/funkyabx_web/live/user_live/registration.ex:56
 #, elixir-autogen, elixir-format
 msgid "Create an account"
 msgstr "アカウント作成"
@@ -85,13 +85,13 @@ msgstr "登録済みのメールアドレスであれば、ログイン手順を
 msgid "Invalid email or password"
 msgstr "メールまたはパスワードが無効です"
 
-#: lib/funkyabx_web/live/user_live/confirmation.ex:36
+#: lib/funkyabx_web/live/user_live/confirmation.ex:39
 #, elixir-autogen, elixir-format
 msgid "Keep me logged in on this device"
 msgstr "このデバイスでログインを維持"
 
 #: lib/funkyabx_web/components/layouts/_user_menu.html.heex:53
-#: lib/funkyabx_web/live/user_live/confirmation.ex:27
+#: lib/funkyabx_web/live/user_live/confirmation.ex:30
 #: lib/funkyabx_web/live/user_live/login.ex:10
 #: lib/funkyabx_web/live/user_live/login.ex:59
 #, elixir-autogen, elixir-format
@@ -108,7 +108,7 @@ msgstr "ログインはこちら"
 msgid "Log in with link in email"
 msgstr "メールのリンクでログイン"
 
-#: lib/funkyabx_web/live/user_live/confirmation.ex:39
+#: lib/funkyabx_web/live/user_live/confirmation.ex:45
 #, elixir-autogen, elixir-format
 msgid "Log me in only this time"
 msgstr "今回のみログイン"
@@ -169,7 +169,7 @@ msgstr "ようこそ %{email}"
 msgid "Your account has been successfully marked for deletion. An email will be sent once confirmed."
 msgstr "アカウントの削除を受け付けました。確認後にメールが送信されます。"
 
-#: lib/funkyabx_web/live/user_live/settings.ex:170
+#: lib/funkyabx_web/live/user_live/settings.ex:174
 #, elixir-autogen, elixir-format
 msgid "Your email address has been updated."
 msgstr "メールアドレスを更新しました。"
@@ -189,12 +189,12 @@ msgstr "ようこそ！"
 msgid "Password updated successfully!"
 msgstr "パスワードを更新しました！"
 
-#: lib/funkyabx_web/live/user_live/confirmation.ex:59
+#: lib/funkyabx_web/live/user_live/confirmation.ex:65
 #, elixir-autogen, elixir-format
 msgid "Magic link is invalid or it has expired."
 msgstr "ログインリンクが無効か、有効期限が切れています。"
 
-#: lib/funkyabx_web/live/user_live/registration.ex:89
+#: lib/funkyabx_web/live/user_live/registration.ex:92
 #, elixir-autogen, elixir-format
 msgid "Your account has been registered"
 msgstr "アカウントが登録されました"
@@ -224,56 +224,18 @@ msgstr "パスワードを保存"
 msgid "Email changed successfully."
 msgstr "メールアドレスを変更しました。"
 
-#: lib/funkyabx_web/live/user_live/settings.ex:125
+#: lib/funkyabx_web/live/user_live/settings.ex:128
 #, elixir-autogen, elixir-format
 msgid "Email change link is invalid or it has expired."
 msgstr "メールアドレス変更リンクが無効か、有効期限が切れています。"
 
-#: lib/funkyabx_web/user_auth.ex:227
-#: lib/funkyabx_web/user_auth.ex:276
+#: lib/funkyabx_web/user_auth.ex:240
+#: lib/funkyabx_web/user_auth.ex:293
 #, elixir-autogen, elixir-format
 msgid "You must log in to access this page."
 msgstr "このページにアクセスするにはログインが必要です。"
 
-#: lib/funkyabx_web/user_auth.ex:242
+#: lib/funkyabx_web/user_auth.ex:258
 #, elixir-autogen, elixir-format
 msgid "You must re-authenticate to access this page."
 msgstr "このページにアクセスするには再度ログインが必要です。"
-
-#: lib/funkyabx/accounts/user_notifier.ex:28
-#: lib/funkyabx/accounts/user_notifier.ex:42
-#, elixir-autogen, elixir-format
-msgid "Log in instructions"
-msgstr "ログイン方法のご案内"
-
-#: lib/funkyabx/accounts/user_notifier.ex:29
-#: lib/funkyabx/accounts/user_notifier.ex:43
-#, elixir-autogen, elixir-format
-msgid "Hi %{email},"
-msgstr "%{email} 様"
-
-#: lib/funkyabx/accounts/user_notifier.ex:31
-#, elixir-autogen, elixir-format
-msgid "Your account on FunkyABX has been registered."
-msgstr "FunkyABXのアカウントが登録されました。"
-
-#: lib/funkyabx/accounts/user_notifier.ex:33
-#, elixir-autogen, elixir-format
-msgid "You can log in using your email and password, or use the link below:"
-msgstr "メールアドレスとパスワード、または以下のリンクからログインできます:"
-
-#: lib/funkyabx/accounts/user_notifier.ex:45
-#, elixir-autogen, elixir-format
-msgid "You can log into your account by visiting the URL below:"
-msgstr "以下のURLからアカウントにログインできます:"
-
-#: lib/funkyabx/accounts/user_notifier.ex:49
-#, elixir-autogen, elixir-format
-msgid "If you didn't request this email, please ignore this."
-msgstr "このメールに心当たりがない場合は、無視してください。"
-
-#: lib/funkyabx/accounts/user_notifier.ex:36
-#: lib/funkyabx/accounts/user_notifier.ex:51
-#, elixir-autogen, elixir-format
-msgid "Regards,"
-msgstr "よろしくお願いいたします。"

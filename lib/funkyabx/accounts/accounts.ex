@@ -76,13 +76,23 @@ defmodule FunkyABX.Accounts do
       {:error, %Ecto.Changeset{}}
 
   """
-  def register_user(attrs) do
+  def register_user(attrs, locale \\ nil) do
     account = %Account{role: :user}
 
-    %User{}
+    %User{locale: locale}
     |> User.registration_changeset(attrs)
     |> Ecto.Changeset.put_assoc(:account, account)
     |> Repo.insert()
+  end
+
+  @doc """
+  Saves the language of the user, used when sending them emails.
+  """
+  def update_user_locale(%User{locale: locale}, locale), do: :ok
+
+  def update_user_locale(%User{id: id}, locale) when is_binary(locale) do
+    Repo.update_all(from(u in User, where: u.id == ^id), set: [locale: locale])
+    :ok
   end
 
   ## Settings

@@ -16,7 +16,7 @@ defmodule FunkyABX.DeleteUserWorker do
       # Anonymize the account
       case Accounts.delete_account(user, %{"email" => UUID.generate()}) do
         {:ok, user} ->
-          UserNotifier.deliver_account_deleted(old_email)
+          UserNotifier.deliver_account_deleted(old_email, user.locale)
           # Delete audio tracks
           user = Repo.preload(user, :tests)
 

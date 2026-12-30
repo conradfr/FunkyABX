@@ -26,8 +26,8 @@ msgstr ""
 msgid "Already registered?"
 msgstr ""
 
-#: lib/funkyabx_web/live/user_live/settings.ex:177
-#: lib/funkyabx_web/live/user_live/settings.ex:187
+#: lib/funkyabx_web/live/user_live/settings.ex:181
+#: lib/funkyabx_web/live/user_live/settings.ex:191
 #, elixir-autogen, elixir-format
 msgid "An error occurred. Your email address has NOT been updated."
 msgstr ""
@@ -52,7 +52,7 @@ msgstr ""
 msgid "Confirm password"
 msgstr ""
 
-#: lib/funkyabx_web/live/user_live/registration.ex:53
+#: lib/funkyabx_web/live/user_live/registration.ex:56
 #, elixir-autogen, elixir-format
 msgid "Create an account"
 msgstr ""
@@ -85,13 +85,13 @@ msgstr ""
 msgid "Invalid email or password"
 msgstr ""
 
-#: lib/funkyabx_web/live/user_live/confirmation.ex:36
+#: lib/funkyabx_web/live/user_live/confirmation.ex:39
 #, elixir-autogen, elixir-format
 msgid "Keep me logged in on this device"
 msgstr ""
 
 #: lib/funkyabx_web/components/layouts/_user_menu.html.heex:53
-#: lib/funkyabx_web/live/user_live/confirmation.ex:27
+#: lib/funkyabx_web/live/user_live/confirmation.ex:30
 #: lib/funkyabx_web/live/user_live/login.ex:10
 #: lib/funkyabx_web/live/user_live/login.ex:59
 #, elixir-autogen, elixir-format
@@ -108,7 +108,7 @@ msgstr ""
 msgid "Log in with link in email"
 msgstr ""
 
-#: lib/funkyabx_web/live/user_live/confirmation.ex:39
+#: lib/funkyabx_web/live/user_live/confirmation.ex:45
 #, elixir-autogen, elixir-format
 msgid "Log me in only this time"
 msgstr ""
@@ -169,7 +169,7 @@ msgstr ""
 msgid "Your account has been successfully marked for deletion. An email will be sent once confirmed."
 msgstr ""
 
-#: lib/funkyabx_web/live/user_live/settings.ex:170
+#: lib/funkyabx_web/live/user_live/settings.ex:174
 #, elixir-autogen, elixir-format
 msgid "Your email address has been updated."
 msgstr ""
@@ -189,12 +189,12 @@ msgstr ""
 msgid "Password updated successfully!"
 msgstr ""
 
-#: lib/funkyabx_web/live/user_live/confirmation.ex:59
+#: lib/funkyabx_web/live/user_live/confirmation.ex:65
 #, elixir-autogen, elixir-format
 msgid "Magic link is invalid or it has expired."
 msgstr ""
 
-#: lib/funkyabx_web/live/user_live/registration.ex:89
+#: lib/funkyabx_web/live/user_live/registration.ex:92
 #, elixir-autogen, elixir-format
 msgid "Your account has been registered"
 msgstr ""
@@ -224,56 +224,18 @@ msgstr ""
 msgid "Email changed successfully."
 msgstr ""
 
-#: lib/funkyabx_web/live/user_live/settings.ex:125
+#: lib/funkyabx_web/live/user_live/settings.ex:128
 #, elixir-autogen, elixir-format
 msgid "Email change link is invalid or it has expired."
 msgstr ""
 
-#: lib/funkyabx_web/user_auth.ex:227
-#: lib/funkyabx_web/user_auth.ex:276
+#: lib/funkyabx_web/user_auth.ex:240
+#: lib/funkyabx_web/user_auth.ex:293
 #, elixir-autogen, elixir-format
 msgid "You must log in to access this page."
 msgstr ""
 
-#: lib/funkyabx_web/user_auth.ex:242
+#: lib/funkyabx_web/user_auth.ex:258
 #, elixir-autogen, elixir-format
 msgid "You must re-authenticate to access this page."
-msgstr ""
-
-#: lib/funkyabx/accounts/user_notifier.ex:28
-#: lib/funkyabx/accounts/user_notifier.ex:42
-#, elixir-autogen, elixir-format
-msgid "Log in instructions"
-msgstr ""
-
-#: lib/funkyabx/accounts/user_notifier.ex:29
-#: lib/funkyabx/accounts/user_notifier.ex:43
-#, elixir-autogen, elixir-format
-msgid "Hi %{email},"
-msgstr ""
-
-#: lib/funkyabx/accounts/user_notifier.ex:31
-#, elixir-autogen, elixir-format
-msgid "Your account on FunkyABX has been registered."
-msgstr ""
-
-#: lib/funkyabx/accounts/user_notifier.ex:33
-#, elixir-autogen, elixir-format
-msgid "You can log in using your email and password, or use the link below:"
-msgstr ""
-
-#: lib/funkyabx/accounts/user_notifier.ex:45
-#, elixir-autogen, elixir-format
-msgid "You can log into your account by visiting the URL below:"
-msgstr ""
-
-#: lib/funkyabx/accounts/user_notifier.ex:49
-#, elixir-autogen, elixir-format
-msgid "If you didn't request this email, please ignore this."
-msgstr ""
-
-#: lib/funkyabx/accounts/user_notifier.ex:36
-#: lib/funkyabx/accounts/user_notifier.ex:51
-#, elixir-autogen, elixir-format
-msgid "Regards,"
 msgstr ""

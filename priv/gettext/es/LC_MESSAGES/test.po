@@ -67,7 +67,7 @@ msgid "ABX"
 msgstr "ABX"
 
 #: lib/funkyabx_web/live/local_test_form_live.ex:71
-#: lib/funkyabx_web/live/test_form_live.ex:561
+#: lib/funkyabx_web/live/test_form_live.ex:564
 #, elixir-autogen, elixir-format
 msgid "ABX test"
 msgstr "Test ABX"
@@ -78,29 +78,29 @@ msgstr "Test ABX"
 msgid "Actions"
 msgstr "Acciones"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:310
-#: lib/funkyabx_web/live/test_form_live.ex:890
+#: lib/funkyabx_web/live/local_test_form_live.ex:312
+#: lib/funkyabx_web/live/test_form_live.ex:896
 #, elixir-autogen, elixir-format
 msgid "Add"
 msgstr "Añadir"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:273
-#: lib/funkyabx_web/live/test_form_live.ex:852
+#: lib/funkyabx_web/live/local_test_form_live.ex:275
+#: lib/funkyabx_web/live/test_form_live.ex:858
 #, elixir-autogen, elixir-format
 msgid "Add file from url:"
 msgstr "Añadir archivo desde URL:"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:241
+#: lib/funkyabx_web/live/local_test_form_live.ex:243
 #, elixir-autogen, elixir-format
 msgid "Add:"
 msgstr "Añadir:"
 
-#: lib/funkyabx_web/live/test_form_live.ex:683
+#: lib/funkyabx_web/live/test_form_live.ex:686
 #, elixir-autogen, elixir-format
 msgid "Allow a visitor to take the test multiple times"
 msgstr "Permitir que un visitante realice el test varias veces"
 
-#: lib/funkyabx_web/live/test_form_live.ex:629
+#: lib/funkyabx_web/live/test_form_live.ex:632
 #, elixir-autogen, elixir-format
 msgid "Allow comments"
 msgstr "Permitir comentarios"
@@ -115,7 +115,7 @@ msgstr "Se enviará un correo si introduces una dirección válida; de lo contra
 msgid "An invitation link will be generated. Use \",\" to separate multiple names."
 msgstr "Se generará un enlace de invitación. Usa \",\" para separar varios nombres."
 
-#: lib/funkyabx_web/live/test_form_live.ex:800
+#: lib/funkyabx_web/live/test_form_live.ex:806
 #, elixir-autogen, elixir-format
 msgid "Enable EBU R128 loudness normalization by default on test player (can be disabled by visitor)"
 msgstr "Activar por defecto la normalización de volumen EBU R128 en el reproductor del test (el visitante puede desactivarla)"
@@ -125,8 +125,8 @@ msgstr "Activar por defecto la normalización de volumen EBU R128 en el reproduc
 msgid "Are you sure you want to check the results? You won't be able to participate afterwards."
 msgstr "¿Estás seguro de que quieres consultar los resultados? No podrás participar después."
 
-#: lib/funkyabx_web/live/test_form_live.ex:647
-#: lib/funkyabx_web/live/test_form_live.ex:661
+#: lib/funkyabx_web/live/test_form_live.ex:650
+#: lib/funkyabx_web/live/test_form_live.ex:664
 #, elixir-autogen, elixir-format
 msgid "Available only for logged in users"
 msgstr "Disponible solo para usuarios registrados"
@@ -137,7 +137,7 @@ msgstr "Disponible solo para usuarios registrados"
 msgid "Blind test"
 msgstr "Test ciego"
 
-#: lib/funkyabx_web/controllers/page_html/index.html.heex:115
+#: lib/funkyabx_web/controllers/page_html/index.html.heex:116
 #: lib/funkyabx_web/live/gallery_live.ex:82
 #: lib/funkyabx_web/live/test_live.ex:68
 #: lib/funkyabx_web/live/test_results_live.ex:40
@@ -160,17 +160,17 @@ msgstr "Clicado"
 msgid "Close the test"
 msgstr "Cerrar el test"
 
-#: lib/funkyabx_web/live/test_form_live.ex:737
+#: lib/funkyabx_web/live/test_form_live.ex:740
 #, elixir-autogen, elixir-format
 msgid "Close the test at date/time"
 msgstr "Cerrar el test en fecha/hora"
 
-#: lib/funkyabx_web/live/test_form_live.ex:632
+#: lib/funkyabx_web/live/test_form_live.ex:635
 #, elixir-autogen, elixir-format
 msgid "Comments are displayed on the results page (except for listening tests)"
 msgstr "Los comentarios se muestran en la página de resultados (excepto para los tests de escucha)"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1428
+#: lib/funkyabx_web/live/test_form_live.ex:1434
 #, elixir-autogen, elixir-format
 msgid "Copied to clipboard"
 msgstr "Copiado al portapapeles"
@@ -192,12 +192,12 @@ msgstr "Crear un nuevo test local"
 msgid "Create a new test"
 msgstr "Crear un nuevo test"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:414
+#: lib/funkyabx_web/live/local_test_form_live.ex:416
 #, elixir-autogen, elixir-format
 msgid "Create local test"
 msgstr "Crear test local"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1224
+#: lib/funkyabx_web/live/test_form_live.ex:1230
 #, elixir-autogen, elixir-format
 msgid "Create test"
 msgstr "Crear test"
@@ -222,7 +222,7 @@ msgstr "Fin del cue"
 msgid "Cue start"
 msgstr "Inicio del cue"
 
-#: lib/funkyabx_web/live/test_form_live.ex:716
+#: lib/funkyabx_web/live/test_form_live.ex:719
 #, elixir-autogen, elixir-format
 msgid "Current:"
 msgstr "Actual:"
@@ -248,8 +248,8 @@ msgstr "Eliminar el test"
 msgid "Description"
 msgstr "Descripción"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:145
-#: lib/funkyabx_web/live/test_form_live.ex:497
+#: lib/funkyabx_web/live/local_test_form_live.ex:148
+#: lib/funkyabx_web/live/test_form_live.ex:500
 #, elixir-autogen, elixir-format
 msgid "Each track will have a 1-5 star rating (usually NOT the best choice !)"
 msgstr "Cada pista tendrá una valoración de 1 a 5 estrellas (¡generalmente NO es la mejor opción!)"
@@ -259,7 +259,7 @@ msgstr "Cada pista tendrá una valoración de 1 a 5 estrellas (¡generalmente NO
 msgid "Edit a test"
 msgstr "Editar un test"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1158
+#: lib/funkyabx_web/live/test_form_live.ex:1164
 #, elixir-autogen, elixir-format
 msgid "Edit test - %{title}"
 msgstr "Editar test - %{title}"
@@ -269,7 +269,7 @@ msgstr "Editar test - %{title}"
 msgid "Embed"
 msgstr "Incrustar"
 
-#: lib/funkyabx_web/live/test_form_live.ex:727
+#: lib/funkyabx_web/live/test_form_live.ex:730
 #, elixir-autogen, elixir-format
 msgid "Enter new password"
 msgstr "Introduce la nueva contraseña"
@@ -279,8 +279,8 @@ msgstr "Introduce la nueva contraseña"
 msgid "Error"
 msgstr "Error"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:361
-#: lib/funkyabx_web/live/test_form_live.ex:1007
+#: lib/funkyabx_web/live/local_test_form_live.ex:363
+#: lib/funkyabx_web/live/test_form_live.ex:1013
 #, elixir-autogen, elixir-format
 msgid "File:"
 msgstr "Archivo:"
@@ -300,7 +300,7 @@ msgstr "Generar invitación"
 msgid "Generate invitations"
 msgstr "Generar invitaciones"
 
-#: lib/funkyabx_web/live/test_form_live.ex:672
+#: lib/funkyabx_web/live/test_form_live.ex:675
 #, elixir-autogen, elixir-format
 msgid "Global results and stats of the test will be hidden (even for you)"
 msgstr "Los resultados globales y estadísticas del test estarán ocultos (incluso para ti)"
@@ -333,8 +333,8 @@ msgstr "Ocultar detalles"
 msgid "Hide titles and shuffle tracks"
 msgstr "Ocultar títulos y mezclar pistas"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:220
-#: lib/funkyabx_web/live/test_form_live.ex:585
+#: lib/funkyabx_web/live/local_test_form_live.ex:223
+#: lib/funkyabx_web/live/test_form_live.ex:588
 #, elixir-autogen, elixir-format
 msgid "Hide tracks' title"
 msgstr "Ocultar el título de las pistas"
@@ -380,7 +380,7 @@ msgstr "Imagen:"
 msgid "Infos"
 msgstr "Información"
 
-#: lib/funkyabx_web/live/test_form_live.ex:618
+#: lib/funkyabx_web/live/test_form_live.ex:621
 #, elixir-autogen, elixir-format
 msgid "It will be published in the gallery 15 minutes after its creation"
 msgstr "Se publicará en la galería 15 minutos después de su creación"
@@ -406,14 +406,14 @@ msgid "Loading tracks..."
 msgstr "Cargando pistas..."
 
 #: lib/funkyabx_web/live/components/player.ex:90
-#: lib/funkyabx_web/live/local_test_form_live.ex:406
-#: lib/funkyabx_web/live/test_form_live.ex:1085
+#: lib/funkyabx_web/live/local_test_form_live.ex:408
+#: lib/funkyabx_web/live/test_form_live.ex:1091
 #, elixir-autogen, elixir-format
 msgid "Loading..."
 msgstr "Cargando..."
 
 #: lib/funkyabx_web/live/local_test_form_live.ex:27
-#: lib/funkyabx_web/live/local_test_form_live.ex:448
+#: lib/funkyabx_web/live/local_test_form_live.ex:450
 #: lib/funkyabx_web/live/test_live.ex:65
 #: lib/funkyabx_web/live/test_live.ex:342
 #: lib/funkyabx_web/live/test_results_live.ex:37
@@ -436,8 +436,8 @@ msgstr "Bucle"
 msgid "Minimum correct answers to be considered better than random guesses: <strong>%{minimum}</strong> <small class=\"text-extra-muted\">(<a href=\"https://en.wikipedia.org/wiki/ABX_test#Confidence\" class=\"text-extra-muted\">source</a>)</small>"
 msgstr "Mínimo de respuestas correctas para considerarse mejor que el azar: <strong>%{minimum}</strong> <small class=\"text-extra-muted\">(<a href=\"https://en.wikipedia.org/wiki/ABX_test#Confidence\" class=\"text-extra-muted\">fuente</a>)</small>"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:210
-#: lib/funkyabx_web/live/test_form_live.ex:575
+#: lib/funkyabx_web/live/local_test_form_live.ex:213
+#: lib/funkyabx_web/live/test_form_live.ex:578
 #, elixir-autogen, elixir-format
 msgid "Must be between be 1 to 10"
 msgstr "Debe estar entre 1 y 10"
@@ -452,8 +452,8 @@ msgstr "Nombre"
 msgid "Name or email"
 msgstr "Nombre o correo electrónico"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:350
-#: lib/funkyabx_web/live/test_form_live.ex:976
+#: lib/funkyabx_web/live/local_test_form_live.ex:352
+#: lib/funkyabx_web/live/test_form_live.ex:982
 #, elixir-autogen, elixir-format
 msgid "Name:*"
 msgstr "Nombre:*"
@@ -489,7 +489,7 @@ msgid "No test taken ... yet!"
 msgstr "Ningún test realizado... ¡aún!"
 
 #: lib/funkyabx_web/live/local_test_form_live.ex:88
-#: lib/funkyabx_web/live/test_form_live.ex:601
+#: lib/funkyabx_web/live/test_form_live.ex:604
 #, elixir-autogen, elixir-format
 msgid "No test, only listening"
 msgstr "Sin test, solo escucha"
@@ -504,18 +504,20 @@ msgstr "Ninguna pista seleccionada... ¡aún!"
 msgid "No tracks guesses ... yet!"
 msgstr "Ninguna pista identificada... ¡aún!"
 
-#: lib/funkyabx_web/live/test_form_live.ex:644
+#: lib/funkyabx/notifier/email.ex:31
+#: lib/funkyabx_web/live/test_form_live.ex:647
 #, elixir-autogen, elixir-format
 msgid "Notify me by email when a test is taken"
 msgstr "Notificarme por correo cuando se realice un test"
 
-#: lib/funkyabx_web/live/test_form_live.ex:657
+#: lib/funkyabx/notifier/email.ex:78
+#: lib/funkyabx_web/live/test_form_live.ex:660
 #, elixir-autogen, elixir-format
 msgid "Notify me by email when someone post a comment on a test"
 msgstr "Notificarme por correo cuando alguien publique un comentario en un test"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:203
-#: lib/funkyabx_web/live/test_form_live.ex:568
+#: lib/funkyabx_web/live/local_test_form_live.ex:206
+#: lib/funkyabx_web/live/test_form_live.ex:571
 #, elixir-autogen, elixir-format
 msgid "Number of rounds:"
 msgstr "Número de rondas:"
@@ -530,29 +532,29 @@ msgstr "Una o más pistas no se pudieron cargar. Si has actualizado la página, 
 msgid "One or more tracks couldn't be loaded. Please refresh the page to try again."
 msgstr "Una o más pistas no se pudieron cargar. Por favor, actualiza la página para volver a intentarlo."
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:182
-#: lib/funkyabx_web/live/test_form_live.ex:534
+#: lib/funkyabx_web/live/local_test_form_live.ex:185
+#: lib/funkyabx_web/live/test_form_live.ex:537
 #, elixir-autogen, elixir-format
 msgid "Only for tests with 10+ tracks"
 msgstr "Solo para tests con 10 o más pistas"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:174
-#: lib/funkyabx_web/live/test_form_live.ex:526
+#: lib/funkyabx_web/live/local_test_form_live.ex:177
+#: lib/funkyabx_web/live/test_form_live.ex:529
 #, elixir-autogen, elixir-format
 msgid "Only rank the top/bottom three tracks"
 msgstr "Solo clasificar las tres pistas mejor/peor valoradas"
 
-#: lib/funkyabx_web/live/test_form_live.ex:609
+#: lib/funkyabx_web/live/test_form_live.ex:612
 #, elixir-autogen, elixir-format
 msgid "Options"
 msgstr "Opciones"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:260
+#: lib/funkyabx_web/live/local_test_form_live.ex:262
 #, elixir-autogen, elixir-format
 msgid "Or drag and drop files here"
 msgstr "O arrastra y suelta archivos aquí"
 
-#: lib/funkyabx_web/live/test_form_live.ex:704
+#: lib/funkyabx_web/live/test_form_live.ex:707
 #, elixir-autogen, elixir-format
 msgid "Password protected"
 msgstr "Protegido con contraseña"
@@ -568,24 +570,24 @@ msgstr "Contraseña:"
 msgid "Pause"
 msgstr "Pausar"
 
-#: lib/funkyabx_web/live/test_form_live.ex:520
+#: lib/funkyabx_web/live/test_form_live.ex:523
 #, elixir-autogen, elixir-format
 msgid "People will be asked to rank the tracks"
 msgstr "Se pedirá a los participantes que clasifiquen las pistas"
 
 #: lib/funkyabx_web/live/local_test_form_live.ex:74
-#: lib/funkyabx_web/live/test_form_live.ex:564
+#: lib/funkyabx_web/live/test_form_live.ex:567
 #, elixir-autogen, elixir-format
 msgid "People will have to guess which track is cloned for n rounds"
 msgstr "Los participantes tendrán que adivinar qué pista es clonada durante n rondas"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:195
-#: lib/funkyabx_web/live/test_form_live.ex:547
+#: lib/funkyabx_web/live/local_test_form_live.ex:198
+#: lib/funkyabx_web/live/test_form_live.ex:550
 #, elixir-autogen, elixir-format
 msgid "People will have to identify the anonymized tracks"
 msgstr "Los participantes tendrán que identificar las pistas anonimizadas"
 
-#: lib/funkyabx_web/live/test_form_live.ex:477
+#: lib/funkyabx_web/live/test_form_live.ex:480
 #, elixir-autogen, elixir-format
 msgid "People will have to pick their preferred track"
 msgstr "Los participantes tendrán que elegir su pista preferida"
@@ -603,8 +605,8 @@ msgstr[0] "Elegida %{count} vez"
 msgstr[1] "Elegida %{count} veces"
 
 #: lib/funkyabx_web/live/components/result/result_pick.ex:32
-#: lib/funkyabx_web/live/local_test_form_live.ex:122
-#: lib/funkyabx_web/live/test_form_live.ex:474
+#: lib/funkyabx_web/live/local_test_form_live.ex:125
+#: lib/funkyabx_web/live/test_form_live.ex:477
 #, elixir-autogen, elixir-format
 msgid "Picking"
 msgstr "Selección"
@@ -631,44 +633,44 @@ msgstr "Solo reproductor"
 msgid "Please take the test before checking the results."
 msgstr "Por favor, realiza el test antes de consultar los resultados."
 
-#: lib/funkyabx_web/live/test_form_live.ex:904
+#: lib/funkyabx_web/live/test_form_live.ex:910
 #, elixir-autogen, elixir-format
 msgid "Please use <strong>descriptive names</strong> (not A/B/C or 1/2/3) to have <u>relevant results</u> for visitors. Tracks are <u>anonymized</u> and <u>randomized</u> on the test page."
 msgstr "Por favor, usa <strong>nombres descriptivos</strong> (no A/B/C ni 1/2/3) para obtener <u>resultados relevantes</u> para los visitantes. Las pistas se <u>anonimizan</u> y se presentan en <u>orden aleatorio</u> en la página del test."
 
-#: lib/funkyabx_web/live/test_form_live.ex:919
+#: lib/funkyabx_web/live/test_form_live.ex:925
 #, elixir-autogen, elixir-format
 msgid "Please use descriptive names."
 msgstr "Por favor, usa nombres descriptivos."
 
 #: lib/funkyabx_web/live/components/result/result_rank.ex:34
-#: lib/funkyabx_web/live/local_test_form_live.ex:165
-#: lib/funkyabx_web/live/test_form_live.ex:517
+#: lib/funkyabx_web/live/local_test_form_live.ex:168
+#: lib/funkyabx_web/live/test_form_live.ex:520
 #, elixir-autogen, elixir-format
 msgid "Ranking"
 msgstr "Clasificación"
 
 #: lib/funkyabx_web/live/components/result/result_star.ex:31
-#: lib/funkyabx_web/live/local_test_form_live.ex:105
-#: lib/funkyabx_web/live/test_form_live.ex:457
+#: lib/funkyabx_web/live/local_test_form_live.ex:108
+#: lib/funkyabx_web/live/test_form_live.ex:460
 #, elixir-autogen, elixir-format
 msgid "Rating"
 msgstr "Valoración"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:191
-#: lib/funkyabx_web/live/test_form_live.ex:543
+#: lib/funkyabx_web/live/local_test_form_live.ex:194
+#: lib/funkyabx_web/live/test_form_live.ex:546
 #, elixir-autogen, elixir-format
 msgid "Recognition test"
 msgstr "Test de reconocimiento"
 
 #: lib/funkyabx_web/live/components/player.ex:331
-#: lib/funkyabx_web/live/local_test_form_live.ex:384
-#: lib/funkyabx_web/live/test_form_live.ex:1059
+#: lib/funkyabx_web/live/local_test_form_live.ex:386
+#: lib/funkyabx_web/live/test_form_live.ex:1065
 #, elixir-autogen, elixir-format
 msgid "Reference"
 msgstr "Referencia"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:391
+#: lib/funkyabx_web/live/local_test_form_live.ex:393
 #, elixir-autogen, elixir-format
 msgid "Reference / unprocessed track that will not be part of the test but playable alongside the others."
 msgstr "Pista de referencia / sin procesar que no formará parte del test pero se puede reproducir junto a las demás."
@@ -693,7 +695,7 @@ msgstr "Revelar títulos de las pistas"
 msgid "Round %{current_round} / %{nb_of_rounds}"
 msgstr "Ronda %{current_round} / %{nb_of_rounds}"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1094
+#: lib/funkyabx_web/live/test_form_live.ex:1100
 #, elixir-autogen, elixir-format
 msgid "Save test"
 msgstr "Guardar test"
@@ -710,17 +712,17 @@ msgstr "Puntuado"
 msgid "Select an output device"
 msgstr "Seleccionar un dispositivo de salida"
 
-#: lib/funkyabx_web/live/test_form_live.ex:827
+#: lib/funkyabx_web/live/test_form_live.ex:833
 #, elixir-autogen, elixir-format
 msgid "Select file(s) to upload:"
 msgstr "Seleccionar archivo(s) para subir:"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:245
+#: lib/funkyabx_web/live/local_test_form_live.ex:247
 #, elixir-autogen, elixir-format
 msgid "Select files (audio or zip)"
 msgstr "Seleccionar archivos (audio o zip)"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:253
+#: lib/funkyabx_web/live/local_test_form_live.ex:255
 #, elixir-autogen, elixir-format
 msgid "Select folder"
 msgstr "Seleccionar carpeta"
@@ -730,20 +732,20 @@ msgstr "Seleccionar carpeta"
 msgid "Share:"
 msgstr "Compartir:"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1259
+#: lib/funkyabx_web/live/test_form_live.ex:1265
 #, elixir-autogen, elixir-format
 msgid "Someone just commented on this test!"
 msgstr "¡Alguien acaba de comentar en este test!"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1252
+#: lib/funkyabx_web/live/test_form_live.ex:1258
 #: lib/funkyabx_web/live/test_live.ex:489
 #: lib/funkyabx_web/live/test_results_live.ex:520
 #, elixir-autogen, elixir-format
 msgid "Someone just took this test!"
 msgstr "¡Alguien acaba de realizar este test!"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:142
-#: lib/funkyabx_web/live/test_form_live.ex:494
+#: lib/funkyabx_web/live/local_test_form_live.ex:145
+#: lib/funkyabx_web/live/test_form_live.ex:497
 #, elixir-autogen, elixir-format
 msgid "Stars"
 msgstr "Estrellas"
@@ -763,7 +765,7 @@ msgstr "Detener"
 msgid "Submit my choices"
 msgstr "Enviar mis respuestas"
 
-#: lib/funkyabx_web/live/test_form_live.ex:780
+#: lib/funkyabx_web/live/test_form_live.ex:783
 #, elixir-autogen, elixir-format
 msgid "Supported formats: wav, mp3, aac, flac ... "
 msgstr "Formatos compatibles: wav, mp3, aac, flac ... "
@@ -790,7 +792,7 @@ msgstr "Realizado"
 msgid "Test"
 msgstr "Test"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1180
+#: lib/funkyabx_web/live/test_form_live.ex:1186
 #, elixir-autogen, elixir-format
 msgid "Test authentication failed. Please log in or check your link."
 msgstr "La autenticación del test falló. Por favor, inicia sesión o comprueba tu enlace."
@@ -874,7 +876,7 @@ msgstr "Tipo de test"
 msgid "Test type can't be changed once at least one person has taken the test."
 msgstr "El tipo de test no se puede cambiar una vez que al menos una persona lo ha realizado."
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:288
+#: lib/funkyabx_web/live/local_test_form_live.ex:290
 #, elixir-autogen, elixir-format
 msgid "The file will be downloaded once you submit, not served from the original url"
 msgstr "El archivo se descargará una vez que lo envíes, no se servirá desde la URL original"
@@ -884,22 +886,22 @@ msgstr "El archivo se descargará una vez que lo envíes, no se servirá desde l
 msgid "The page has been reloaded because the test has been updated by its creator."
 msgstr "La página se ha recargado porque el test ha sido actualizado por su creador."
 
-#: lib/funkyabx_web/live/test_form_live.ex:1272
+#: lib/funkyabx_web/live/test_form_live.ex:1278
 #, elixir-autogen, elixir-format
 msgid "The test has been opened from an invitation."
 msgstr "El test se ha abierto desde una invitación."
 
-#: lib/funkyabx_web/live/test_form_live.ex:615
+#: lib/funkyabx_web/live/test_form_live.ex:618
 #, elixir-autogen, elixir-format
 msgid "The test is public"
 msgstr "El test es público"
 
-#: lib/funkyabx_web/live/test_form_live.ex:707
+#: lib/funkyabx_web/live/test_form_live.ex:710
 #, elixir-autogen, elixir-format
 msgid "The test will require a password to be taken (public tests will be modified as private)"
 msgstr "El test requerirá una contraseña para realizarse (los tests públicos pasarán a ser privados)"
 
-#: lib/funkyabx_web/live/test_form_live.ex:740
+#: lib/funkyabx_web/live/test_form_live.ex:743
 #, elixir-autogen, elixir-format
 msgid "The test won't be able to be taken after this date/time, but results will still be available"
 msgstr "El test no se podrá realizar después de esta fecha/hora, pero los resultados seguirán disponibles"
@@ -971,13 +973,13 @@ msgstr "Título"
 msgid "Title*"
 msgstr "Título*"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1753
+#: lib/funkyabx_web/live/test_form_live.ex:1759
 #, elixir-autogen, elixir-format
 msgid "Too large"
 msgstr "Demasiado grande"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:346
-#: lib/funkyabx_web/live/test_form_live.ex:972
+#: lib/funkyabx_web/live/local_test_form_live.ex:348
+#: lib/funkyabx_web/live/test_form_live.ex:978
 #, elixir-autogen, elixir-format
 msgid "Track #%{track_index}"
 msgstr "Pista #%{track_index}"
@@ -992,30 +994,30 @@ msgstr "Pista %{guess}"
 msgid "Track %{track_index}"
 msgstr "Pista %{track_index}"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:231
-#: lib/funkyabx_web/live/test_form_live.ex:768
+#: lib/funkyabx_web/live/local_test_form_live.ex:233
+#: lib/funkyabx_web/live/test_form_live.ex:771
 #, elixir-autogen, elixir-format
 msgid "Tracks"
 msgstr "Pistas"
 
-#: lib/funkyabx_web/live/test_form_live.ex:773
+#: lib/funkyabx_web/live/test_form_live.ex:776
 #, elixir-autogen, elixir-format
 msgid "Tracks can't be added or removed once at least one person has taken the test."
 msgstr "Las pistas no se pueden añadir o eliminar una vez que al menos una persona ha realizado el test."
 
 #: lib/funkyabx_web/live/components/player.ex:172
 #: lib/funkyabx_web/live/components/player.ex:173
-#: lib/funkyabx_web/live/test_form_live.ex:809
+#: lib/funkyabx_web/live/test_form_live.ex:815
 #, elixir-autogen, elixir-format
 msgid "True Peak -1dB, target -18dB"
 msgstr "True Peak -1dB, objetivo -18dB"
 
-#: lib/funkyabx_web/live/test_form_live.ex:766
+#: lib/funkyabx_web/live/test_form_live.ex:769
 #, elixir-autogen, elixir-format
 msgid "Two tracks minimum"
 msgstr "Mínimo dos pistas"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1103
+#: lib/funkyabx_web/live/test_form_live.ex:1109
 #, elixir-autogen, elixir-format
 msgid "Update test"
 msgstr "Actualizar test"
@@ -1025,7 +1027,7 @@ msgstr "Actualizar test"
 msgid "Updated on <time datetime=\"%{updated_at}\">%{updated_at_format}</time>"
 msgstr "Actualizado el <time datetime=\"%{updated_at}\">%{updated_at_format}</time>"
 
-#: lib/funkyabx_web/live/test_form_live.ex:987
+#: lib/funkyabx_web/live/test_form_live.ex:993
 #, elixir-autogen, elixir-format
 msgid "Upload"
 msgstr "Subir"
@@ -1062,12 +1064,12 @@ msgstr "Visitas"
 msgid "Visit the gallery"
 msgstr "Visitar la galería"
 
-#: lib/funkyabx_web/live/test_form_live.ex:669
+#: lib/funkyabx_web/live/test_form_live.ex:672
 #, elixir-autogen, elixir-format
 msgid "Visitors can only see their own test results."
 msgstr "Los visitantes solo pueden ver sus propios resultados del test."
 
-#: lib/funkyabx_web/live/test_form_live.ex:786
+#: lib/funkyabx_web/live/test_form_live.ex:789
 #, elixir-autogen, elixir-format
 msgid "Wav files are converted to flac (16bits 48k)."
 msgstr "Los archivos Wav se convierten a flac (16bits 48k)."
@@ -1094,12 +1096,12 @@ msgstr "Ya has realizado este test (o elegido no realizarlo). <a href=\"%{result
 msgid "You have already taken this test (or chosen to not take it). What do you to do? <a href=\"%{results_url}\">Check the results</a> or <a href=\"#\" phx-click='[[\"dispatch\",{\"event\":\"delete_test\",\"to\":\"#test-header\"}]]'>delete your previous test and take it again</a>."
 msgstr "Ya has realizado este test (o elegido no realizarlo). ¿Qué quieres hacer? <a href=\"%{results_url}\">Consultar los resultados</a> o <a href=\"#\" phx-click='[[\"dispatch\",{\"event\":\"delete_test\",\"to\":\"#test-header\"}]]'>eliminar tu test anterior y volver a realizarlo</a>."
 
-#: lib/funkyabx_web/live/test_form_live.ex:1757
+#: lib/funkyabx_web/live/test_form_live.ex:1763
 #, elixir-autogen, elixir-format
 msgid "You have selected an unacceptable file type"
 msgstr "Has seleccionado un tipo de archivo no admitido"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1754
+#: lib/funkyabx_web/live/test_form_live.ex:1760
 #, elixir-autogen, elixir-format
 msgid "You have selected too many files"
 msgstr "Has seleccionado demasiados archivos"
@@ -1130,12 +1132,12 @@ msgstr "Clasificaste esta pista: %{rank}"
 msgid "You rated this track:"
 msgstr "Valoraste esta pista:"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:168
+#: lib/funkyabx_web/live/local_test_form_live.ex:171
 #, elixir-autogen, elixir-format
 msgid "You will be asked to rank the tracks"
 msgstr "Se te pedirá que clasifiques las pistas"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:125
+#: lib/funkyabx_web/live/local_test_form_live.ex:128
 #, elixir-autogen, elixir-format
 msgid "You will have to pick their preferred track"
 msgstr "Tendrás que elegir tu pista preferida"
@@ -1171,22 +1173,22 @@ msgstr "¡Tu respuesta ha sido registrada!"
 msgid "Your test can't be submitted. Please try again or reload the page"
 msgstr "Tu test no se puede enviar. Por favor, vuelve a intentarlo o recarga la página"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1406
+#: lib/funkyabx_web/live/test_form_live.ex:1412
 #, elixir-autogen, elixir-format
 msgid "Your test has been successfully created!"
 msgstr "¡Tu test ha sido creado con éxito!"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1533
+#: lib/funkyabx_web/live/test_form_live.ex:1539
 #, elixir-autogen, elixir-format
 msgid "Your test has been successfully deleted."
 msgstr "Tu test ha sido eliminado con éxito."
 
-#: lib/funkyabx_web/live/test_form_live.ex:1333
+#: lib/funkyabx_web/live/test_form_live.ex:1339
 #, elixir-autogen, elixir-format
 msgid "Your test has been successfully updated!"
 msgstr "¡Tu test ha sido actualizado con éxito!"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1505
+#: lib/funkyabx_web/live/test_form_live.ex:1511
 #, elixir-autogen, elixir-format
 msgid "Your test has been successfully updated."
 msgstr "Tu test ha sido actualizado con éxito."
@@ -1239,7 +1241,7 @@ msgid_plural ", files downloaded <strong>%{count}</strong> times"
 msgstr[0] ", archivos descargados <strong>%{count}</strong> vez"
 msgstr[1] ", archivos descargados <strong>%{count}</strong> veces"
 
-#: lib/funkyabx_web/live/test_form_live.ex:692
+#: lib/funkyabx_web/live/test_form_live.ex:695
 #, elixir-autogen, elixir-format
 msgid "Allow visitors to download the audio files (after taking the test)"
 msgstr "Permitir a los visitantes descargar los archivos de audio (después de realizar el test)"
@@ -1280,7 +1282,7 @@ msgstr "Excluir la pista de la rotación"
 msgid "Tracks in the test are in random order"
 msgstr "El orden de las pistas en el test es aleatorio"
 
-#: lib/funkyabx_web/live/test_form_live.ex:967
+#: lib/funkyabx_web/live/test_form_live.ex:973
 #, elixir-autogen, elixir-format
 msgid "Drag to reorder"
 msgstr "Arrastrar para reordenar"
@@ -1361,7 +1363,7 @@ msgstr "Por puntuación media"
 msgid "By top votes"
 msgstr "Por votos al primer puesto"
 
-#: lib/funkyabx_web/live/test_form_live.ex:786
+#: lib/funkyabx_web/live/test_form_live.ex:789
 #, elixir-autogen, elixir-format
 msgid "(html5 audio)"
 msgstr "(audio html5)"

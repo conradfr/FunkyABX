@@ -1,10 +1,13 @@
 defmodule FunkyABX.Notifier.Email do
   import Swoosh.Email
   use FunkyABXWeb, :verified_routes
+  use Gettext, backend: FunkyABXWeb.Gettext
 
   alias FunkyABX.{Repo, Mailer}
   alias FunkyABX.{Test, Contact, Invitation, Comment}
   alias FunkyABX.Accounts.User
+
+  @default_locale "en"
 
   # todo queue etc
 
@@ -14,22 +17,24 @@ defmodule FunkyABX.Notifier.Email do
          %User{} = user <- test.user do
       url = FunkyABXWeb.Endpoint.url() <> ~p"/results/#{test.slug}"
 
-      deliver(
-        user.email,
-        "Test taken - " <> test.title,
-        """
-        Hi #{user.email},
+      with_locale(user.locale, fn ->
+        deliver(
+          user.email,
+          dgettext("email", "Test taken - %{title}", title: test.title),
+          """
+          #{dgettext("email", "Hi %{email},", email: user.email)}
 
-        Someone completed your test #{test.title}!
+          #{dgettext("email", "Someone completed your test %{title}!", title: test.title)}
 
-        You can check the results here: #{url}
+          #{dgettext("email", "You can check the results here: %{url}", url: url)}
 
-        If you don't want to receive this email you can uncheck the "Notify me by email when a test is taken" option when editing the test.
+          #{dgettext("email", "If you don't want to receive this email you can uncheck the \"%{option}\" option when editing the test.", option: dgettext("test", "Notify me by email when a test is taken"))}
 
-        Regards,
-        FunkyABX
-        """
-      )
+          #{dgettext("email", "Regards,")}
+          FunkyABX
+          """
+        )
+      end)
     else
       _ -> false
     end
@@ -49,32 +54,34 @@ defmodule FunkyABX.Notifier.Email do
           FunkyABXWeb.Endpoint.url() <> ~p"/results/#{test.slug}"
         end
 
-      deliver(
-        user.email,
-        "Comment posted - " <> test.title,
-        """
-        Hi #{user.email},
+      with_locale(user.locale, fn ->
+        deliver(
+          user.email,
+          dgettext("email", "Comment posted - %{title}", title: test.title),
+          """
+          #{dgettext("email", "Hi %{email},", email: user.email)}
 
-        Someone posted a comment on your test #{test.title}!
+          #{dgettext("email", "Someone posted a comment on your test %{title}!", title: test.title)}
 
-        ----------
+          ----------
 
-        Name:
-        #{comment.author}
+          #{dgettext("email", "Name:")}
+          #{comment.author}
 
-        Comment:
-        #{comment.comment}
+          #{dgettext("email", "Comment:")}
+          #{comment.comment}
 
-        ----------
+          ----------
 
-        You can check the comments here: #{url}
+          #{dgettext("email", "You can check the comments here: %{url}", url: url)}
 
-        If you don't want to receive this email you can uncheck the "Notify me by email when someone post a comment on a test" option when editing the test.
+          #{dgettext("email", "If you don't want to receive this email you can uncheck the \"%{option}\" option when editing the test.", option: dgettext("test", "Notify me by email when someone post a comment on a test"))}
 
-        Regards,
-        FunkyABX
-        """
-      )
+          #{dgettext("email", "Regards,")}
+          FunkyABX
+          """
+        )
+      end)
     else
       _ -> false
     end
@@ -87,20 +94,23 @@ defmodule FunkyABX.Notifier.Email do
       FunkyABXWeb.Endpoint.url() <>
         ~p"/test/#{invitation.test.slug}?i=#{ShortUUID.encode!(invitation.id)}"
 
-    deliver(
-      invitation.name_or_email,
-      "Blind test invitation : " <> test.title,
-      """
-      Hi #{invitation.name_or_email},
+    # the language of the invitee is unknown, use the one of the test creator
+    with_locale(test.user.locale, fn ->
+      deliver(
+        invitation.name_or_email,
+        dgettext("email", "Blind test invitation: %{title}", title: test.title),
+        """
+        #{dgettext("email", "Hi %{email},", email: invitation.name_or_email)}
 
-      You have been invited by #{test.user.email} to take the blind audio test: #{test.title}
+        #{dgettext("email", "You have been invited by %{inviter} to take the blind audio test: %{title}", inviter: test.user.email, title: test.title)}
 
-      Click here to take the test: #{test_url}
+        #{dgettext("email", "Click here to take the test: %{url}", url: test_url)}
 
-      Regards,
-      FunkyABX
-      """
-    )
+        #{dgettext("email", "Regards,")}
+        FunkyABX
+        """
+      )
+    end)
   end
 
   def test_restored(%Test{} = test) do
@@ -108,20 +118,22 @@ defmodule FunkyABX.Notifier.Email do
          %User{} = user <- test.user do
       url = FunkyABXWeb.Endpoint.url() <> ~p"/test/#{test.slug}"
 
-      deliver(
-        user.email,
-        "Test restored - " <> test.title,
-        """
-        Hi #{user.email},
+      with_locale(user.locale, fn ->
+        deliver(
+          user.email,
+          dgettext("email", "Test restored - %{title}", title: test.title),
+          """
+          #{dgettext("email", "Hi %{email},", email: user.email)}
 
-        Your test #{test.title} has been restored from the archive, following a request by you or someone else.
+          #{dgettext("email", "Your test %{title} has been restored from the archive, following a request by you or someone else.", title: test.title)}
 
-        Your test is now accessible again, at #{url}
+          #{dgettext("email", "Your test is now accessible again, at %{url}", url: url)}
 
-        Regards,
-        FunkyABX
-        """
-      )
+          #{dgettext("email", "Regards,")}
+          FunkyABX
+          """
+        )
+      end)
     else
       _ -> false
     end
@@ -148,6 +160,10 @@ defmodule FunkyABX.Notifier.Email do
       "FunkyABX - Contact form",
       message
     )
+  end
+
+  def with_locale(locale, fun) do
+    Gettext.with_locale(FunkyABXWeb.Gettext, locale || @default_locale, fun)
   end
 
   defp get_from() do

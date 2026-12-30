@@ -35,7 +35,7 @@ msgstr "À propos"
 #: lib/funkyabx_web/live/test_form_live.ex:334
 #: lib/funkyabx_web/live/test_form_live.ex:346
 #: lib/funkyabx_web/live/test_form_live.ex:359
-#: lib/funkyabx_web/live/test_form_live.ex:1031
+#: lib/funkyabx_web/live/test_form_live.ex:1037
 #, elixir-autogen, elixir-format
 msgid "Are you sure?"
 msgstr "Êtes-vous sûr?"
@@ -60,8 +60,8 @@ msgstr "Voir les résultats"
 msgid "Choose the best kind of test for you:<br>stars, ranking, recognition, abx..."
 msgstr "Choisissez le meilleur type de test pour vous: étoiles, classements, identification, abx ..."
 
-#: lib/funkyabx_web/components/core_components.ex:85
-#: lib/funkyabx_web/components/layouts/_navbar.html.heex:29
+#: lib/funkyabx_web/components/core_components.ex:86
+#: lib/funkyabx_web/components/layouts/_navbar.html.heex:33
 #: lib/funkyabx_web/live/components/bs_modal.ex:21
 #: lib/funkyabx_web/live/components/bs_modal.ex:33
 #, elixir-autogen, elixir-format
@@ -73,7 +73,7 @@ msgstr "Fermer"
 msgid "Comments, ideas, suggestions, bot spam..."
 msgstr "Commentaires, idéés, suggestions, spam bot ..."
 
-#: lib/funkyabx_web/components/layouts/_navbar.html.heex:75
+#: lib/funkyabx_web/components/layouts/_navbar.html.heex:81
 #: lib/funkyabx_web/controllers/page_html/contact.html.heex:2
 #, elixir-autogen, elixir-format
 msgid "Contact"
@@ -140,7 +140,7 @@ msgstr "Email"
 msgid "Email:"
 msgstr "Courriel:"
 
-#: lib/funkyabx_web/components/layouts/_navbar.html.heex:66
+#: lib/funkyabx_web/components/layouts/_navbar.html.heex:72
 #, elixir-autogen, elixir-format
 msgid "FAQ"
 msgstr "FAQ"
@@ -165,7 +165,7 @@ msgstr "FunkyABX est un service gratuit mais héberger les fichiers audio a un c
 msgid "FunkyABX is a independent website to make audio blind tests, made in Paris, France by <a target=\"_blank\" href=\"http://www.funkybits.fr/\">Funkybits</a>."
 msgstr "FunkyABX est un site indépendant pour réaliser des tests audio à l'aveugle, créer depuis Paris en France par <a target=\"_blank\" href=\"http://www.funkybits.fr/\">Funkybits</a>."
 
-#: lib/funkyabx_web/components/layouts/_navbar.html.heex:46
+#: lib/funkyabx_web/components/layouts/_navbar.html.heex:52
 #: lib/funkyabx_web/live/gallery_live.ex:171
 #, elixir-autogen, elixir-format
 msgid "Public tests"
@@ -176,11 +176,6 @@ msgstr "Test publics"
 #, elixir-autogen, elixir-format
 msgid "Got spare change?"
 msgstr "Vous avez de la monnaie ?"
-
-#: lib/funkyabx_web/components/layouts/_navbar.html.heex:35
-#, elixir-autogen, elixir-format
-msgid "Home"
-msgstr "Accueil"
 
 #: lib/funkyabx_web/controllers/page_html/donate.html.heex:13
 #, elixir-autogen, elixir-format
@@ -212,7 +207,7 @@ msgstr "Test locaux"
 msgid "Local tests are ephemeral tests that can't be shared and are using your files locally."
 msgstr "Les tests locaux sont des tests éphémères qui ne peuvent être partagés et utilisent vos fichiers locaux."
 
-#: lib/funkyabx_web/components/layouts/_navbar.html.heex:23
+#: lib/funkyabx_web/components/layouts/_navbar.html.heex:27
 #, elixir-autogen, elixir-format
 msgid "Menu"
 msgstr "Menu"
@@ -222,7 +217,7 @@ msgstr "Menu"
 msgid "Message*:"
 msgstr "Message*:"
 
-#: lib/funkyabx_web/components/layouts/_navbar.html.heex:62
+#: lib/funkyabx_web/components/layouts/_navbar.html.heex:68
 #, elixir-autogen, elixir-format
 msgid "More"
 msgstr "Plus"
@@ -244,12 +239,12 @@ msgstr "Nom ou email"
 msgid "Name*:"
 msgstr "Nom*:"
 
-#: lib/funkyabx_web/components/layouts/_navbar.html.heex:42
+#: lib/funkyabx_web/components/layouts/_navbar.html.heex:48
 #, elixir-autogen, elixir-format
 msgid "New local test"
 msgstr "Nouveau test local"
 
-#: lib/funkyabx_web/components/layouts/_navbar.html.heex:38
+#: lib/funkyabx_web/components/layouts/_navbar.html.heex:44
 #: lib/funkyabx_web/components/menu/user_tests_menu.ex:110
 #, elixir-autogen, elixir-format
 msgid "New test"
@@ -280,7 +275,7 @@ msgstr "Ouvrir dans un nouvel onglet"
 msgid "Optional"
 msgstr "Optionnel"
 
-#: lib/funkyabx_web/live/test_form_live.ex:839
+#: lib/funkyabx_web/live/test_form_live.ex:845
 #, elixir-autogen, elixir-format
 msgid "Or drag and drop files here"
 msgstr "Ou glissez-déposez vos fichiers ici"
@@ -291,7 +286,7 @@ msgstr "Ou glissez-déposez vos fichiers ici"
 msgid "Previous"
 msgstr "Précédent"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1064
+#: lib/funkyabx_web/live/test_form_live.ex:1070
 #, elixir-autogen, elixir-format
 msgid "Reference / unprocessed track that will not be part of the test but playable alongside the others."
 msgstr "Piste de référence (sans traitement) qui ne fera pas partie du test mais sera jouable en parallèle de celles du test."
@@ -301,7 +296,7 @@ msgstr "Piste de référence (sans traitement) qui ne fera pas partie du test ma
 msgid "Send"
 msgstr "Envoyer"
 
-#: lib/funkyabx_web/live/test_form_live.ex:1112
+#: lib/funkyabx_web/live/test_form_live.ex:1118
 #, elixir-autogen, elixir-format
 msgid "Send an invitation"
 msgstr "Envoyer une invitation"
@@ -311,7 +306,7 @@ msgstr "Envoyer une invitation"
 msgid "Source code of this project is available <a target=\"_blank\" href=\"https://github.com/conradfr/FunkyABX\">on Github</a>."
 msgstr "Le code source de ce projet est disponible <a target=\"_blank\" href=\"https://github.com/conradfr/FunkyABX\">sur Github</a>."
 
-#: lib/funkyabx_web/components/layouts/_navbar.html.heex:70
+#: lib/funkyabx_web/components/layouts/_navbar.html.heex:76
 #, elixir-autogen, elixir-format
 msgid "Support the site"
 msgstr "Aider le site"
@@ -321,7 +316,7 @@ msgstr "Aider le site"
 msgid "Take the demo test"
 msgstr "Essayer le test démo"
 
-#: lib/funkyabx_web/controllers/page_html/index.html.heex:143
+#: lib/funkyabx_web/controllers/page_html/index.html.heex:145
 #, elixir-autogen, elixir-format
 msgid "Take the test"
 msgstr "Passez le test"
@@ -341,7 +336,7 @@ msgstr "Type de test"
 msgid "Tests pagination"
 msgstr "Pagination des tests"
 
-#: lib/funkyabx_web/live/test_form_live.ex:868
+#: lib/funkyabx_web/live/test_form_live.ex:874
 #, elixir-autogen, elixir-format
 msgid "The file will be downloaded once you submit, not served from the original url"
 msgstr "Le fichier sera téléchargé une fois soumis, et non utilisé depuis son url"
@@ -356,14 +351,14 @@ msgstr "Cette page n'existe pas ou a été supprimée."
 msgid "Track %{choice}"
 msgstr "Piste %{choice}"
 
-#: lib/funkyabx_web/controllers/page_html/index.html.heex:136
+#: lib/funkyabx_web/controllers/page_html/index.html.heex:138
 #: lib/funkyabx_web/live/gallery_live.ex:94
 #, elixir-autogen, elixir-format
 msgid "Tracks:"
 msgstr "Pistes:"
 
-#: lib/funkyabx_web/live/local_test_form_live.ex:411
-#: lib/funkyabx_web/live/test_form_live.ex:1100
+#: lib/funkyabx_web/live/local_test_form_live.ex:413
+#: lib/funkyabx_web/live/test_form_live.ex:1106
 #, elixir-autogen, elixir-format
 msgid "Updating ..."
 msgstr "Mise à jour ..."
@@ -383,7 +378,7 @@ msgstr "Utilisez vos fichiers locaux pour créer un test éphémère en quelques
 msgid "View test"
 msgstr "Voir le test"
 
-#: lib/funkyabx_web/controllers/page_controller.ex:66
+#: lib/funkyabx_web/controllers/page_controller.ex:72
 #, elixir-autogen, elixir-format
 msgid "Your message has been sent."
 msgstr "Votre message a bien été envoyé."
@@ -441,7 +436,7 @@ msgstr "éditer"
 msgid "results"
 msgstr "résultats"
 
-#: lib/funkyabx_web/components/layouts/_navbar.html.heex:4
+#: lib/funkyabx_web/components/layouts/_navbar.html.heex:6
 #, elixir-autogen, elixir-format
 msgid "Peace"
 msgstr "Paix"
@@ -462,15 +457,15 @@ msgstr "Tests ABX et tests audio à l'aveugle"
 msgid "Internal server error :("
 msgstr "Erreur interne du serveur :("
 
-#: lib/funkyabx_web/controllers/page_controller.ex:70
-#: lib/funkyabx_web/controllers/page_controller.ex:75
-#: lib/funkyabx_web/controllers/page_controller.ex:79
+#: lib/funkyabx_web/controllers/page_controller.ex:78
+#: lib/funkyabx_web/controllers/page_controller.ex:86
+#: lib/funkyabx_web/controllers/page_controller.ex:91
 #, elixir-autogen, elixir-format
 msgid "Sorry, an error has occurred. Please try again."
 msgstr "Désolé, une erreur est survenue. Veuillez réessayer."
 
 #: lib/funkyabx_web/live/components/comments.ex:126
-#: lib/funkyabx_web/live/test_form_live.ex:1091
+#: lib/funkyabx_web/live/test_form_live.ex:1097
 #: lib/funkyabx_web/live/user_live/settings.ex:81
 #, elixir-autogen, elixir-format
 msgid "Saving..."
@@ -481,14 +476,14 @@ msgstr "Enregistrement..."
 msgid "Changing..."
 msgstr "Modification..."
 
-#: lib/funkyabx_web/live/user_live/confirmation.ex:26
-#: lib/funkyabx_web/live/user_live/confirmation.ex:33
-#: lib/funkyabx_web/live/user_live/confirmation.ex:38
+#: lib/funkyabx_web/live/user_live/confirmation.ex:27
+#: lib/funkyabx_web/live/user_live/confirmation.ex:36
+#: lib/funkyabx_web/live/user_live/confirmation.ex:42
 #, elixir-autogen, elixir-format
 msgid "Logging in..."
 msgstr "Connexion..."
 
-#: lib/funkyabx_web/live/user_live/registration.ex:52
+#: lib/funkyabx_web/live/user_live/registration.ex:53
 #, elixir-autogen, elixir-format
 msgid "Creating account..."
 msgstr "Création du compte..."

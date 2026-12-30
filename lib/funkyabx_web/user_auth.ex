@@ -112,11 +112,22 @@ defmodule FunkyABXWeb.UserAuth do
   defp create_or_extend_session(conn, user, params) do
     token = Accounts.generate_user_session_token(user)
     remember_me = get_session(conn, :user_remember_me)
+    save_user_locale(conn, user)
 
     conn
     |> renew_session(user)
     |> put_token_in_session(token)
     |> maybe_write_remember_me_cookie(token, params, remember_me)
+  end
+
+  # The locale cookie is only set when a language has been explicitly chosen, otherwise the current locale
+  # comes from the browser and should not replace the one we already have.
+  defp save_user_locale(conn, user) do
+    chosen_locale = fetch_cookies(conn).cookies["locale"]
+
+    if user.locale == nil or chosen_locale != nil do
+      Accounts.update_user_locale(user, Gettext.get_locale(FunkyABXWeb.Gettext))
+    end
   end
 
   # Do not renew session if the user is already logged in

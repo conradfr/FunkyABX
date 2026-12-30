@@ -11,23 +11,23 @@ msgstr ""
 "Language: zh\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: lib/funkyabx_web/components/core_components.ex:381
+#: lib/funkyabx_web/components/core_components.ex:382
 #, elixir-autogen, elixir-format
 msgid "Actions"
 msgstr "操作"
 
-#: lib/funkyabx_web/components/layouts.ex:105
-#: lib/funkyabx_web/components/layouts.ex:117
+#: lib/funkyabx_web/components/layouts.ex:126
+#: lib/funkyabx_web/components/layouts.ex:139
 #, elixir-autogen, elixir-format
 msgid "Attempting to reconnect"
 msgstr "正在尝试重新连接"
 
-#: lib/funkyabx_web/components/layouts.ex:112
+#: lib/funkyabx_web/components/layouts.ex:134
 #, elixir-autogen, elixir-format
 msgid "Something went wrong!"
 msgstr "出了点问题！"
 
-#: lib/funkyabx_web/components/layouts.ex:100
+#: lib/funkyabx_web/components/layouts.ex:121
 #, elixir-autogen, elixir-format
 msgid "We can't find the internet"
 msgstr "无法连接到网络"

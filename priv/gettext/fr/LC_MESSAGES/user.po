@@ -26,8 +26,8 @@ msgstr "Tous vos tests, résultats et fichiers audio seront supprimés."
 msgid "Already registered?"
 msgstr "Déjà enregistrés ?"
 
-#: lib/funkyabx_web/live/user_live/settings.ex:177
-#: lib/funkyabx_web/live/user_live/settings.ex:187
+#: lib/funkyabx_web/live/user_live/settings.ex:181
+#: lib/funkyabx_web/live/user_live/settings.ex:191
 #, elixir-autogen, elixir-format
 msgid "An error occurred. Your email address has NOT been updated."
 msgstr "Une erreur est survenue. Votre courriel n'a PAS été mis à jour."
@@ -52,7 +52,7 @@ msgstr "Changer le mot de passe"
 msgid "Confirm password"
 msgstr "Confirmer le mot de passe"
 
-#: lib/funkyabx_web/live/user_live/registration.ex:53
+#: lib/funkyabx_web/live/user_live/registration.ex:56
 #, elixir-autogen, elixir-format
 msgid "Create an account"
 msgstr "Créer un compte"
@@ -85,13 +85,13 @@ msgstr "Si votre courriel est dans notre système vous allez recevoir un email d
 msgid "Invalid email or password"
 msgstr "Courriel ou mot de passe invalide"
 
-#: lib/funkyabx_web/live/user_live/confirmation.ex:36
+#: lib/funkyabx_web/live/user_live/confirmation.ex:39
 #, elixir-autogen, elixir-format
 msgid "Keep me logged in on this device"
 msgstr "Me garder connecté sur cet appareil"
 
 #: lib/funkyabx_web/components/layouts/_user_menu.html.heex:53
-#: lib/funkyabx_web/live/user_live/confirmation.ex:27
+#: lib/funkyabx_web/live/user_live/confirmation.ex:30
 #: lib/funkyabx_web/live/user_live/login.ex:10
 #: lib/funkyabx_web/live/user_live/login.ex:59
 #, elixir-autogen, elixir-format
@@ -108,7 +108,7 @@ msgstr "Se connecter à votre compte maintenant"
 msgid "Log in with link in email"
 msgstr "Se connecter avec un lien dans un courriel"
 
-#: lib/funkyabx_web/live/user_live/confirmation.ex:39
+#: lib/funkyabx_web/live/user_live/confirmation.ex:45
 #, elixir-autogen, elixir-format
 msgid "Log me in only this time"
 msgstr "Me connecter seulement cette fois"
@@ -169,7 +169,7 @@ msgstr "Bienvenue %{email}"
 msgid "Your account has been successfully marked for deletion. An email will be sent once confirmed."
 msgstr "La suppression de votre compte a bien été prise en compte. Un courriel de confirmation vous sera envoyé."
 
-#: lib/funkyabx_web/live/user_live/settings.ex:170
+#: lib/funkyabx_web/live/user_live/settings.ex:174
 #, elixir-autogen, elixir-format
 msgid "Your email address has been updated."
 msgstr "Votre courriel a été mis à jour."
@@ -189,12 +189,12 @@ msgstr "Bienvenue !"
 msgid "Password updated successfully!"
 msgstr "Mot de passe mis à jour avec succès !"
 
-#: lib/funkyabx_web/live/user_live/confirmation.ex:59
+#: lib/funkyabx_web/live/user_live/confirmation.ex:65
 #, elixir-autogen, elixir-format
 msgid "Magic link is invalid or it has expired."
 msgstr "Le lien de connexion est invalide ou a expiré."
 
-#: lib/funkyabx_web/live/user_live/registration.ex:89
+#: lib/funkyabx_web/live/user_live/registration.ex:92
 #, elixir-autogen, elixir-format
 msgid "Your account has been registered"
 msgstr "Votre compte a été enregistré"
@@ -224,56 +224,18 @@ msgstr "Enregistrer le mot de passe"
 msgid "Email changed successfully."
 msgstr "Courriel modifié avec succès."
 
-#: lib/funkyabx_web/live/user_live/settings.ex:125
+#: lib/funkyabx_web/live/user_live/settings.ex:128
 #, elixir-autogen, elixir-format
 msgid "Email change link is invalid or it has expired."
 msgstr "Le lien de changement de courriel est invalide ou a expiré."
 
-#: lib/funkyabx_web/user_auth.ex:227
-#: lib/funkyabx_web/user_auth.ex:276
+#: lib/funkyabx_web/user_auth.ex:240
+#: lib/funkyabx_web/user_auth.ex:293
 #, elixir-autogen, elixir-format
 msgid "You must log in to access this page."
 msgstr "Vous devez vous connecter pour accéder à cette page."
 
-#: lib/funkyabx_web/user_auth.ex:242
+#: lib/funkyabx_web/user_auth.ex:258
 #, elixir-autogen, elixir-format
 msgid "You must re-authenticate to access this page."
 msgstr "Vous devez vous reconnecter pour accéder à cette page."
-
-#: lib/funkyabx/accounts/user_notifier.ex:28
-#: lib/funkyabx/accounts/user_notifier.ex:42
-#, elixir-autogen, elixir-format
-msgid "Log in instructions"
-msgstr "Instructions de connexion"
-
-#: lib/funkyabx/accounts/user_notifier.ex:29
-#: lib/funkyabx/accounts/user_notifier.ex:43
-#, elixir-autogen, elixir-format
-msgid "Hi %{email},"
-msgstr "Bonjour %{email},"
-
-#: lib/funkyabx/accounts/user_notifier.ex:31
-#, elixir-autogen, elixir-format
-msgid "Your account on FunkyABX has been registered."
-msgstr "Votre compte sur FunkyABX a été enregistré."
-
-#: lib/funkyabx/accounts/user_notifier.ex:33
-#, elixir-autogen, elixir-format
-msgid "You can log in using your email and password, or use the link below:"
-msgstr "Vous pouvez vous connecter avec votre courriel et votre mot de passe, ou utiliser le lien ci-dessous :"
-
-#: lib/funkyabx/accounts/user_notifier.ex:45
-#, elixir-autogen, elixir-format
-msgid "You can log into your account by visiting the URL below:"
-msgstr "Vous pouvez vous connecter à votre compte en visitant le lien ci-dessous :"
-
-#: lib/funkyabx/accounts/user_notifier.ex:49
-#, elixir-autogen, elixir-format
-msgid "If you didn't request this email, please ignore this."
-msgstr "Si vous n'avez pas demandé ce courriel, veuillez l'ignorer."
-
-#: lib/funkyabx/accounts/user_notifier.ex:36
-#: lib/funkyabx/accounts/user_notifier.ex:51
-#, elixir-autogen, elixir-format
-msgid "Regards,"
-msgstr "Cordialement,"

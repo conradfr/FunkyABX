@@ -25,30 +25,30 @@ defmodule FunkyABX.Accounts.UserNotifier do
   Deliver instructions to log in with a magic link.
   """
   def deliver_login_instructions(user, url) do
-    Email.deliver(user.email, dgettext("user", "Log in instructions"), """
-      #{dgettext("user", "Hi %{email},", email: user.email)}
+    Email.deliver(user.email, dgettext("email", "Log in instructions"), """
+      #{dgettext("email", "Hi %{email},", email: user.email)}
 
-      #{dgettext("user", "Your account on FunkyABX has been registered.")}
+      #{dgettext("email", "Your account on FunkyABX has been registered.")}
 
-      #{dgettext("user", "You can log in using your email and password, or use the link below:")}
+      #{dgettext("email", "You can log in using your email and password, or use the link below:")}
       #{url}
 
-      #{dgettext("user", "Regards,")}
+      #{dgettext("email", "Regards,")}
       FunkyABX
     """)
   end
 
   def deliver_magic_link_instructions(user, url) do
-    Email.deliver(user.email, dgettext("user", "Log in instructions"), """
-      #{dgettext("user", "Hi %{email},", email: user.email)}
+    Email.deliver(user.email, dgettext("email", "Log in instructions"), """
+      #{dgettext("email", "Hi %{email},", email: user.email)}
 
-      #{dgettext("user", "You can log into your account by visiting the URL below:")}
+      #{dgettext("email", "You can log into your account by visiting the URL below:")}
 
       #{url}
 
-      #{dgettext("user", "If you didn't request this email, please ignore this.")}
+      #{dgettext("email", "If you didn't request this email, please ignore this.")}
 
-      #{dgettext("user", "Regards,")}
+      #{dgettext("email", "Regards,")}
       FunkyABX
     """)
   end
@@ -71,14 +71,16 @@ defmodule FunkyABX.Accounts.UserNotifier do
   @doc """
   Deliver account deleted email
   """
-  def deliver_account_deleted(email) do
-    Email.deliver(email, "FunkyABX - Account deleted", """
-      Hi #{email},
+  def deliver_account_deleted(email, locale) do
+    Email.with_locale(locale, fn ->
+      Email.deliver(email, dgettext("email", "FunkyABX - Account deleted"), """
+        #{dgettext("email", "Hi %{email},", email: email)}
 
-      As requested, your account has been successfully deleted.
+        #{dgettext("email", "As requested, your account has been successfully deleted.")}
 
-      Regards,
-      FunkyABX
-    """)
+        #{dgettext("email", "Regards,")}
+        FunkyABX
+      """)
+    end)
   end
 end

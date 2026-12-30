@@ -77,7 +77,7 @@ defmodule FunkyABXWeb.UserLive.Registration do
 
   @impl true
   def handle_event("save", %{"user" => user_params}, socket) do
-    case Accounts.register_user(user_params) do
+    case Accounts.register_user(user_params, Gettext.get_locale(FunkyABXWeb.Gettext)) do
       {:ok, user} ->
         {:ok, _} =
           Accounts.deliver_login_instructions(

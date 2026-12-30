@@ -1,0 +1,146 @@
+## This file is a PO Template file.
+##
+## "msgid"s here are often extracted from source code.
+## Add new messages manually only if they're dynamic
+## messages that can't be statically extracted.
+##
+## Run "mix gettext.extract" to bring this file up to
+## date. Leave "msgstr"s empty as changing them here has no
+## effect: edit them in PO (.po) files instead.
+#
+msgid ""
+msgstr ""
+
+#: lib/funkyabx/accounts/user_notifier.ex:28
+#: lib/funkyabx/accounts/user_notifier.ex:42
+#, elixir-autogen, elixir-format
+msgid "Log in instructions"
+msgstr ""
+
+#: lib/funkyabx/accounts/user_notifier.ex:29
+#: lib/funkyabx/accounts/user_notifier.ex:43
+#: lib/funkyabx/accounts/user_notifier.ex:77
+#: lib/funkyabx/notifier/email.ex:25
+#: lib/funkyabx/notifier/email.ex:62
+#: lib/funkyabx/notifier/email.ex:103
+#: lib/funkyabx/notifier/email.ex:126
+#, elixir-autogen, elixir-format
+msgid "Hi %{email},"
+msgstr ""
+
+#: lib/funkyabx/accounts/user_notifier.ex:31
+#, elixir-autogen, elixir-format
+msgid "Your account on FunkyABX has been registered."
+msgstr ""
+
+#: lib/funkyabx/accounts/user_notifier.ex:33
+#, elixir-autogen, elixir-format
+msgid "You can log in using your email and password, or use the link below:"
+msgstr ""
+
+#: lib/funkyabx/accounts/user_notifier.ex:36
+#: lib/funkyabx/accounts/user_notifier.ex:51
+#: lib/funkyabx/accounts/user_notifier.ex:81
+#: lib/funkyabx/notifier/email.ex:33
+#: lib/funkyabx/notifier/email.ex:80
+#: lib/funkyabx/notifier/email.ex:109
+#: lib/funkyabx/notifier/email.ex:132
+#, elixir-autogen, elixir-format
+msgid "Regards,"
+msgstr ""
+
+#: lib/funkyabx/accounts/user_notifier.ex:45
+#, elixir-autogen, elixir-format
+msgid "You can log into your account by visiting the URL below:"
+msgstr ""
+
+#: lib/funkyabx/accounts/user_notifier.ex:49
+#, elixir-autogen, elixir-format
+msgid "If you didn't request this email, please ignore this."
+msgstr ""
+
+#: lib/funkyabx/accounts/user_notifier.ex:76
+#, elixir-autogen, elixir-format
+msgid "FunkyABX - Account deleted"
+msgstr ""
+
+#: lib/funkyabx/accounts/user_notifier.ex:79
+#, elixir-autogen, elixir-format
+msgid "As requested, your account has been successfully deleted."
+msgstr ""
+
+#: lib/funkyabx/notifier/email.ex:23
+#, elixir-autogen, elixir-format
+msgid "Test taken - %{title}"
+msgstr ""
+
+#: lib/funkyabx/notifier/email.ex:27
+#, elixir-autogen, elixir-format
+msgid "Someone completed your test %{title}!"
+msgstr ""
+
+#: lib/funkyabx/notifier/email.ex:29
+#, elixir-autogen, elixir-format
+msgid "You can check the results here: %{url}"
+msgstr ""
+
+#: lib/funkyabx/notifier/email.ex:31
+#: lib/funkyabx/notifier/email.ex:78
+#, elixir-autogen, elixir-format
+msgid "If you don't want to receive this email you can uncheck the \"%{option}\" option when editing the test."
+msgstr ""
+
+#: lib/funkyabx/notifier/email.ex:60
+#, elixir-autogen, elixir-format
+msgid "Comment posted - %{title}"
+msgstr ""
+
+#: lib/funkyabx/notifier/email.ex:64
+#, elixir-autogen, elixir-format
+msgid "Someone posted a comment on your test %{title}!"
+msgstr ""
+
+#: lib/funkyabx/notifier/email.ex:68
+#, elixir-autogen, elixir-format
+msgid "Name:"
+msgstr ""
+
+#: lib/funkyabx/notifier/email.ex:71
+#, elixir-autogen, elixir-format
+msgid "Comment:"
+msgstr ""
+
+#: lib/funkyabx/notifier/email.ex:76
+#, elixir-autogen, elixir-format
+msgid "You can check the comments here: %{url}"
+msgstr ""
+
+#: lib/funkyabx/notifier/email.ex:101
+#, elixir-autogen, elixir-format
+msgid "Blind test invitation: %{title}"
+msgstr ""
+
+#: lib/funkyabx/notifier/email.ex:105
+#, elixir-autogen, elixir-format
+msgid "You have been invited by %{inviter} to take the blind audio test: %{title}"
+msgstr ""
+
+#: lib/funkyabx/notifier/email.ex:107
+#, elixir-autogen, elixir-format
+msgid "Click here to take the test: %{url}"
+msgstr ""
+
+#: lib/funkyabx/notifier/email.ex:124
+#, elixir-autogen, elixir-format
+msgid "Test restored - %{title}"
+msgstr ""
+
+#: lib/funkyabx/notifier/email.ex:128
+#, elixir-autogen, elixir-format
+msgid "Your test %{title} has been restored from the archive, following a request by you or someone else."
+msgstr ""
+
+#: lib/funkyabx/notifier/email.ex:130
+#, elixir-autogen, elixir-format
+msgid "Your test is now accessible again, at %{url}"
+msgstr ""
