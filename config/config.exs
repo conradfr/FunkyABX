@@ -91,6 +91,8 @@ config :logger, :default_formatter,
 # Use Jason for JSON parsing in Phoenix
 config :phoenix, :json_library, Jason
 
+config :mdex, parser: MDExPure
+
 config :funkyabx, FunkyABXWeb.Gettext,
   default_locale: "en",
   locales: ~w(en fr es ja zh)
