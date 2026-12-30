@@ -654,7 +654,7 @@ defmodule FunkyABXWeb.TestLive do
          tracks <- socket.assigns.tracks,
          choices <- socket.assigns.choices_taken,
          true <- Tests.is_valid?(test, current_round, choices) do
-      Logger.info("Local test taken")
+      Logger.info("Test taken (local)")
 
       choices_cleaned =
         choices

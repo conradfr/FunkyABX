@@ -193,14 +193,14 @@ defmodule CommentsComponent do
     insert =
       case is_edit do
         false ->
-          Logger.info("Comment posted (#{test.slug})")
+          Logger.info("Test comment posted (#{test.slug})")
 
           socket.assigns.comment
           |> Comment.changeset(comment_params)
           |> Repo.insert()
 
         true ->
-          Logger.info("Comment updated (#{test.slug})")
+          Logger.info("Test comment updated (#{test.slug})")
 
           socket.assigns.comment
           |> Comment.changeset(comment_params)
@@ -276,7 +276,7 @@ defmodule CommentsComponent do
         {:put_flash, [:success, dgettext("comments", "Your comment has been deleted.")]}
       )
 
-      Logger.info("Comment deleted")
+      Logger.info("Test comment deleted")
 
       {:noreply, assign(socket, :comments, Comments.get_comments(socket.assigns.test))}
     else

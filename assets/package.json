@@ -5,7 +5,7 @@
   "main": "index.js",
   "dependencies": {
     "@audio/loudness": "^1.2.3",
-    "bootstrap": "^5.3.8",
+    "bootstrap": "^5.3.9",
     "browser-fs-access": "^0.38.0",
     "eventemitter3": "^5.0.1",
     "jszip": "^3.10.1",
@@ -15,9 +15,9 @@
     "sortablejs": "^1.15.7"
   },
   "devDependencies": {
-    "esbuild": "^0.25.11",
-    "esbuild-sass-plugin": "^3.3.1",
-    "oxlint": "^1.26.0",
+    "esbuild": "^0.27.0",
+    "esbuild-sass-plugin": "^3.7.0",
+    "oxlint": "^1.100.0",
     "sass": "^1.93.2"
   },
   "scripts": {
