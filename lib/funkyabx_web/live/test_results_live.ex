@@ -157,7 +157,7 @@ defmodule FunkyABXWeb.TestResultsLive do
 
         <%= if Tests.can_have_player_on_results_page?(@test)
           and @tracks != nil and @tracks_order != nil and @is_another_session == false do %>
-          <div class="fs-8 mt-3 cursor-link text-body-secondary" phx-click="toggle_test_tracks">
+          <div class="fs-7 mt-3 cursor-link" phx-click="toggle_test_tracks">
             <%= if @view_test_tracks == false do %>
               {dgettext("test", "View your test")}
             <% else %>

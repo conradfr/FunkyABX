@@ -21,7 +21,11 @@ defmodule FunkyABXWeb.TestTrackRankComponent do
       <div class=" p-0 p-md-3 flex-fill">
         <form phx-change="change_ranking" phx-target={@myself}>
           <input name="track[id]" type="hidden" value={@track.id} />
-          <select class="form-select" name="rank" disabled={@test_already_taken == true or @results_mode == true}>
+          <select
+            class="form-select"
+            name="rank"
+            disabled={@test_already_taken == true or @results_mode == true}
+          >
             {options_for_select(ranking_choices(@test), Map.get(@ranked, @track.id, ""))}
           </select>
         </form>

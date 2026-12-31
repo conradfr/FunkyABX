@@ -436,8 +436,7 @@ defmodule FunkyABXWeb.PlayerComponent do
 
     {:ok,
      socket
-     |> assign(assigns)
-     |> assign(normalization: assigns.test.normalization == true)
+     |> assign(init_player_settings(assigns, socket))
      |> assign(tracks_loaded: socket.assigns.tracks_loaded)
      |> assign(choices_modules: choices_modules)
      |> assign_new(:choices_taken, fn ->
@@ -447,6 +446,14 @@ defmodule FunkyABXWeb.PlayerComponent do
        Tests.get_test_params(assigns.test)
      end)}
   end
+
+  # Already initialized: keep the settings chosen by the user
+  defp init_player_settings(assigns, %{assigns: %{test: _test}}),
+    do: Map.drop(assigns, [:loop, :rotate])
+
+  # First update: use the settings from the test and the parent
+  defp init_player_settings(assigns, _socket),
+    do: Map.put(assigns, :normalization, assigns.test.normalization == true)
 
   # ---------- PLAYER CLIENT ----------
 
