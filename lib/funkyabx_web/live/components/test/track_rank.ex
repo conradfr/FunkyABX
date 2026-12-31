@@ -13,7 +13,7 @@ defmodule FunkyABXWeb.TestTrackRankComponent do
 
     ~H"""
     <div class="p-2 d-flex flex-row align-items-center flex-grow-1 flex-md-grow-0">
-      <div class="me-auto flex-grow-1 flex-md-grow-0">
+      <div :if={@results_mode == false} class="me-auto flex-grow-1 flex-md-grow-0">
         <span class="me-3 text-body-secondary small">
           {dgettext("test", "I rank this track...")}
         </span>
@@ -21,7 +21,7 @@ defmodule FunkyABXWeb.TestTrackRankComponent do
       <div class=" p-0 p-md-3 flex-fill">
         <form phx-change="change_ranking" phx-target={@myself}>
           <input name="track[id]" type="hidden" value={@track.id} />
-          <select class="form-select" name="rank" disabled={@test_already_taken == true}>
+          <select class="form-select" name="rank" disabled={@test_already_taken == true or @results_mode == true}>
             {options_for_select(ranking_choices(@test), Map.get(@ranked, @track.id, ""))}
           </select>
         </form>

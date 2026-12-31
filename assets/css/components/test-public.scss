@@ -17,38 +17,38 @@
 
     &:last-child {
       margin-bottom: 5px;
+    }
   }
 }
 
-  .btn-play {
-    letter-spacing: 0.08rem;
-  }
+.btn-play {
+  letter-spacing: 0.08rem;
+}
 
-  .test-pick-chosen {
-    color: $track-picked-color;
-  }
+.test-pick-chosen {
+  color: $track-picked-color;
+}
 
-  .test-starring {
-    i {
-      cursor: pointer;
+.test-starring {
+  i {
+    cursor: pointer;
 
-      &:hover {
-        color: $track-star-hover;
-      }
-    }
-
-    i.bi-star-fill {
-      color: $track-star-rated;
-
-      &:hover {
-        color: $track-star-rated-hover;
-      }
+    &:hover {
+      color: $track-star-hover;
     }
   }
 
-  .test-starring-result {
-    i.bi-star-fill {
-      color: $track-star-rated;
+  i.bi-star-fill {
+    color: $track-star-rated;
+
+    &:hover {
+      color: $track-star-rated-hover;
     }
+  }
+}
+
+.test-starring-result {
+  i.bi-star-fill {
+    color: $track-star-rated;
   }
 }

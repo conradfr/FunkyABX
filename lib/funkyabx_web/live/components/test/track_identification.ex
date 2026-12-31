@@ -15,14 +15,21 @@ defmodule FunkyABXWeb.TestTrackIdentificationComponent do
     ~H"""
     <div class="p-2 d-flex flex-row align-items-center flex-grow-1 flex-md-grow-0">
       <div class="me-auto ms-0 ms-md-3 flex-fill text-start text-md-end">
-        <span class="me-2 text-body-secondary small">
+        <span :if={@results_mode == false} class="me-2 text-body-secondary small">
           {dgettext("test", "I think this is...")}
         </span>
+        <%= if @results_mode == true do %>
+          <%= if correct?(@identified, @track) do %>
+            <i class="bi bi-check color-correct"></i>
+          <% else %>
+            <i class="bi bi-x color-incorrect"></i>
+          <% end %>
+        <% end %>
       </div>
       <div class="me-auto p-0 p-md-3 ps-0 flex-grow-1 flex-md-grow-0">
         <form phx-change="change_identification" phx-target={@myself}>
           <input name="track[id]" type="hidden" value={@track.id} />
-          <select class="form-select" name="guess" disabled={@test_already_taken == true}>
+          <select class="form-select" name="guess" disabled={@test_already_taken == true or @results_mode == true}>
             {options_for_select(
               identification_choices(@tracks),
               Map.get(@identified, @track.fake_id, "")
@@ -89,4 +96,7 @@ defmodule FunkyABXWeb.TestTrackIdentificationComponent do
         fn x -> {x.title, x.fake_id} end
       )
   end
+
+  # a guess is correct when the track fake_id points to itself
+  defp correct?(identified, track), do: Map.get(identified, track.fake_id) == track.fake_id
 end

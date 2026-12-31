@@ -10,8 +10,14 @@ defmodule FunkyABXWeb.TestTrackStarComponent do
       end)
 
     ~H"""
-    <div class="p-2 d-flex flex-row align-items-center flex-grow-1 flex-md-grow-0 test-starring">
-      <div class="me-auto flex-grow-1 flex-md-grow-0">
+    <div class={[
+      "p-2 d-flex flex-row align-items-center flex-grow-1 flex-md-grow-0",
+      if(@test_already_taken == true or @results_mode == true,
+        do: "test-starring-result",
+        else: "test-starring"
+      )
+    ]}>
+      <div :if={@results_mode == false} class="me-auto flex-grow-1 flex-md-grow-0">
         <span class="me-3 text-body-secondary small">
           {dgettext("test", "I rate this track...")}
         </span>
@@ -41,6 +47,14 @@ defmodule FunkyABXWeb.TestTrackStarComponent do
         "star_track",
         _picking_params,
         %{assigns: %{test_already_taken: true}} = socket
+      ),
+      do: {:noreply, socket}
+
+  @impl true
+  def handle_event(
+        "star_track",
+        _picking_params,
+        %{assigns: %{results_mode: true}} = socket
       ),
       do: {:noreply, socket}
 

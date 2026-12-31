@@ -10,6 +10,13 @@
   padding-bottom: 4px !important;
 }
 
+// identification check / cross icons
+.bi.color-correct, .bi.color-incorrect {
+  font-size: 1.5em;
+  line-height: 1;
+  vertical-align: middle;
+}
+
 .color-correct {
   color: green;
 }

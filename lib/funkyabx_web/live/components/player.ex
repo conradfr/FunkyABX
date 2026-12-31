@@ -13,9 +13,9 @@ defmodule FunkyABXWeb.PlayerComponent do
   attr :user, User, required: false, default: nil
   attr :current_round, :integer, required: false, default: 1
   attr :choices_taken, :map, required: false, default: %{}
-  attr :test_already_taken, :boolean, required: false, default: false
   attr :increment_view_counter, :boolean, default: true
-  attr :display_track_name_tooltip, :boolean, default: false
+  attr :test_already_taken, :boolean, required: false, default: false
+  attr :results_mode, :boolean, default: false
   attr :loop, :boolean, default: true
   attr :rotate, :boolean, default: true
 
@@ -271,7 +271,7 @@ defmodule FunkyABXWeb.PlayerComponent do
                 </button>
               <% end %>
             </div>
-            <%= if @test.anonymized_track_title == false do %>
+            <%= if @test.anonymized_track_title == false or @results_mode == true do %>
               <div
                 class="p-2 d-flex justify-content-between align-self-center text-truncate cursor-link"
                 style="width: 300px;"
@@ -331,18 +331,6 @@ defmodule FunkyABXWeb.PlayerComponent do
                 <div :if={track.reference_track == true}>{dgettext("test", "Reference")}</div>
                 <div :if={track.reference_track != true} class="text-truncate" style="min-width: 0">
                   {dgettext("test", "Track %{track_index}", track_index: i)}
-                  <span :if={@display_track_name_tooltip == true}>
-                    &nbsp;&nbsp;
-                    <small>
-                      <i
-                        class="bi bi-info-circle"
-                        title={track.title}
-                        role="button"
-                        data-bs-toggle="tooltip"
-                        data-bs-title={track.title}
-                      ></i>
-                    </small>
-                  </span>
                 </div>
                 <div
                   :if={
@@ -409,6 +397,7 @@ defmodule FunkyABXWeb.PlayerComponent do
                   test={@test}
                   tracks={@tracks}
                   choices_taken={@choices_taken}
+                  results_mode={@results_mode}
                   round={@current_round}
                   test_already_taken={@test_already_taken}
                 />

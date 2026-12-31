@@ -124,10 +124,8 @@ defmodule FunkyABXWeb.TestResultIdentificationComponent do
                   <div class="p-1 ps-0 text-end text-truncate">
                     <i class={[
                       "bi",
-                      identification.track_id == guess["track_guessed_id"] && "bi-check" &&
-                        "color-correct",
-                      identification.track_id != guess["track_guessed_id"] && "bi-x" &&
-                        "color-incorrect"
+                      identification.track_id == guess["track_guessed_id"] && "bi-check color-correct",
+                      identification.track_id != guess["track_guessed_id"] && "bi-x color-incorrect"
                     ]}></i> {guess["title"]}
                   </div>
                   <div class="p-1 ps-0 text-end text-body-secondary">
@@ -149,12 +147,9 @@ defmodule FunkyABXWeb.TestResultIdentificationComponent do
                   <div class="p-1 ps-0 text-end text-truncate">
                     <i class={[
                       "bi",
-                      identification.track_id == guess["track_guessed_id"] && "bi-check" &&
-                        "color-correct",
-                      identification.track_id != guess["track_guessed_id"] && "bi-x" &&
-                        "color-incorrect"
-                    ]}>
-                    </i>{guess["title"]}
+                      identification.track_id == guess["track_guessed_id"] && "bi-check color-correct",
+                      identification.track_id != guess["track_guessed_id"] && "bi-x color-incorrect"
+                    ]}></i> {guess["title"]}
                   </div>
                   <div class="p-1 ps-0 text-end text-body-secondary">
                     <small>{dgettext("test", "at")}</small>

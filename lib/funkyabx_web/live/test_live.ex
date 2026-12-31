@@ -191,6 +191,7 @@ defmodule FunkyABXWeb.TestLive do
           current_round={@current_round}
           choices_taken={@choices_taken}
           test_already_taken={@test_already_taken}
+          results_mode={@results_mode}
         />
 
         <%= if @test.type != :listening or @embed != :player do %>
@@ -239,11 +240,20 @@ defmodule FunkyABXWeb.TestLive do
                   </div>
                   <div class="order-2 text-end px-1">
                     <button
+                      :if={@results_mode == false}
                       phx-click="submit"
                       class={"btn btn-primary#{unless (@valid == true), do: " disabled"}"}
                     >
                       {dgettext("test", "Submit my choices")}
                     </button>
+                    <.link
+                      :if={@results_mode == true}
+                      navigate={~p"/local_test/#{@test_data}"}
+                      replace={true}
+                      class="btn btn-secondary"
+                    >
+                      {dgettext("test", "Take the test again")}
+                    </.link>
                   </div>
                 <% else %>
                   <div class="text-end px-1 flex-fill">
@@ -350,6 +360,7 @@ defmodule FunkyABXWeb.TestLive do
        choices_taken: %{},
        valid: false,
        test_already_taken: false,
+       results_mode: false,
        view_tracklist: false,
        test_closed: false,
        rotate_init: true,
@@ -431,6 +442,7 @@ defmodule FunkyABXWeb.TestLive do
        flag_display: false,
        test_taken_times: Tests.get_how_many_taken(test),
        test_already_taken: test_already_taken,
+       results_mode: false,
        view_tracklist: test.description == nil,
        embed: embed,
        invitation_id: invitation_id,
@@ -646,7 +658,24 @@ defmodule FunkyABXWeb.TestLive do
     end
   end
 
-  # Local test
+  # Local test (not abx): display player in results mode instead of going to the results page
+  @impl true
+  def handle_event(
+        "submit",
+        _params,
+        %{assigns: %{test: test, current_round: current_round, choices_taken: choices}} = socket
+      )
+      when test.local == true and test.type != :abx do
+    if Tests.is_valid?(test, current_round, choices) do
+      Logger.info("Test taken (local)")
+
+      {:noreply, assign(socket, results_mode: true)}
+    else
+      {:noreply, socket}
+    end
+  end
+
+  # Local abx test
   @impl true
   def handle_event("submit", _params, %{assigns: %{current_round: current_round}} = socket)
       when socket.assigns.test.local == true do
@@ -662,25 +691,7 @@ defmodule FunkyABXWeb.TestLive do
         |> Jason.encode!()
         |> Base.url_encode64()
 
-      tracks_order =
-        if test.type == :regular do
-          tracks
-          |> Enum.with_index(1)
-          |> Enum.reduce(%{}, fn {track, i}, acc ->
-            Map.put(acc, track.id, i)
-          end)
-          |> Jason.encode!()
-          |> Base.url_encode64()
-        end
-
-      url =
-        ~p"/local_test/results/#{socket.assigns.test_data}/#{choices_cleaned}"
-        |> then(fn url ->
-          case tracks_order do
-            nil -> url
-            _ -> url <> "/" <> tracks_order
-          end
-        end)
+      url = ~p"/local_test/results/#{socket.assigns.test_data}/#{choices_cleaned}"
 
       {:noreply,
        socket

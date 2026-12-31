@@ -17,12 +17,13 @@ defmodule FunkyABXWeb.TestTrackPickComponent do
         </span>
       <% else %>
         <button
+          :if={@results_mode == false}
           class="btn btn-secondary"
           name="pick"
           phx-click="pick_track"
           phx-value-track_id={@track.id}
           phx-target={@myself}
-          disabled={@test_already_taken == true}
+          disabled={@test_already_taken == true or @results_mode == true}
         >
           {dgettext("test", "Pick this track as favorite")}
         </button>
